@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "updated": "2026-12-17",
   "language": "fr",
   "notice": "Formation indépendante non agréée ; exemples et QCM originaux, données fictives. Ne remplace pas un cours certifiant ni la documentation officielle. Toute modification d'un processus de sécurité exige les autorisations et validations applicables.",
@@ -661,7 +661,17 @@
         "why": "Croise pièces et opérateurs, masque les lectures précédentes et randomise l’ordre. Distingue la part de variance de la part d’écart-type. Une bonne précision ne garantit pas la justesse.",
         "fr": "",
         "method": "Crossed Gage R&R"
-      }
+      },
+      "drills": [
+        {
+          "title": "Deux contrôleurs d’accord peuvent se tromper",
+          "prompt": "Sur 100 dossiers de maintenance relus à l’aveugle, A et B rejettent ensemble 12 dossiers et en acceptent ensemble 78. A seul en rejette 8 et B seul 2. Mesure leur accord et explique ce qui manque pour autoriser le classement automatique.",
+          "work": "Accord observé Po = (12 + 78)/100 = 0,90. A rejette 20 %, B rejette 14 %. Sous indépendance des décisions avec les mêmes marges, accord attendu Pe = 0,20 × 0,14 + 0,80 × 0,86 = 0,716. Le kappa de Cohen rapporte l’accord au-delà du hasard au maximum encore possible. κ = (Po − Pe)/(1 − Pe) = 0,184/0,284 ≈ 0,648. L’accord ne mesure pas l’exactitude. Comparer ensuite chaque lecteur à des dossiers de référence arbitrés et séparer faux rejets et fausses acceptations.",
+          "change": "Sur 100 dossiers tous acceptés par les deux agents, Po = Pe = 1. Le quotient devient 0/0. Il faut introduire des cas discriminants, puis préciser la prévalence utilisée avant de comparer deux études.",
+          "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+          "label": "NIST · 2.4 · contexte R&R, κ illustratif"
+        }
+      ]
     },
     {
       "id": "M10",
@@ -966,7 +976,17 @@
         "why": "Compare variation expliquée par les ateliers et variation résiduelle en tenant compte des degrés de liberté. Un rejet global appelle des contrastes planifiés ou des comparaisons ajustées.",
         "fr": "",
         "method": "One-way ANOVA"
-      }
+      },
+      "drills": [
+        {
+          "title": "Quel atelier explique la variation ?",
+          "prompt": "Les délais en heures de trois ateliers indépendants sont A (2, 3, 4), B (5, 6, 7), C (8, 9, 10). Construis le rapport F de l’ANOVA à un facteur et interprète-le avec un seuil critique fourni de 5,14.",
+          "work": "Les moyennes sont 3, 6 et 9. La moyenne générale est 54/9 = 6. Variation entre ateliers = 3 × [(3 − 6)² + (6 − 6)² + (9 − 6)²] = 54. Variation interne = 3 × (1 + 0 + 1) = 6. Degrés de liberté respectifs = 3 − 1 = 2 et 9 − 3 = 6. Carrés moyens = 54/2 = 27 et 6/6 = 1. F = 27/1 = 27 dépasse 5,14. Sous indépendance, erreurs normales et variance commune, on rejette l’égalité globale. Des comparaisons ajustées restent nécessaires pour localiser les écarts.",
+          "change": "Si les mêmes trois machines passent dans chaque atelier, les mesures sont liées. Bloquer par machine, examiner les effets d’ordre et reconsidérer le modèle. Trois données par groupe renseignent très peu sur la normalité.",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "label": "NIST · 7.4.3.3"
+        }
+      ]
     },
     {
       "id": "A07",
@@ -995,7 +1015,33 @@
         "why": "Classe les traitements à l’intérieur de chaque bloc puis compare les sommes de rangs. Les blocs doivent être indépendants entre eux. Un test pour groupes indépendants perdrait la structure du plan.",
         "fr": "",
         "method": "Friedman test"
-      }
+      },
+      "drills": [
+        {
+          "title": "Kruskal-Wallis et rangs globaux",
+          "prompt": "Trois groupes indépendants de délais donnent A (1, 4), B (2, 3), C (5, 6). Quelle statistique H obtient-on sans ex æquo ? Pourquoi ne pas classer chaque atelier séparément ?",
+          "work": "Réunir les N = 6 délais. Leurs valeurs coïncident ici avec leurs rangs. Les sommes R sont 5, 5 et 11. Leur somme doit valoir N(N+1)/2 = 21. Avec nᵢ observations par groupe, calculer Σ(Rᵢ²/nᵢ) = 25/2 + 25/2 + 121/2 = 85,5. Alors H = 12 × 85,5/(6 × 7) − 3 × 7 ≈ 3,429. Un classement interne donnerait 1 et 2 partout et détruirait l’information recherchée.",
+          "change": "Avec deux observations par groupe, préférer une permutation exacte sous échangeabilité à l’approximation du khi-deux. Les ex æquo exigent des rangs moyens et une correction. Des distributions de formes différentes compliquent toute conclusion sur les seules médianes.",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc41.htm",
+          "label": "NIST · 7.4.1"
+        },
+        {
+          "title": "Friedman et effet de bloc",
+          "prompt": "Chaque technicien teste trois écrans A, B et C dans un ordre randomisé. Temps par technicien en secondes (10,12,14), (22,20,24), (4,5,6). Les différences de vitesse individuelle sont fortes. Classe les interfaces dans chaque bloc.",
+          "work": "Un bloc regroupe les trois mesures d’une même personne. Attribuer le rang 1 au temps le plus court. Les lignes deviennent (1,2,3), (2,1,3), (1,2,3). Cumuls par écran 4, 5 et 9. Pour b = 3 blocs et k = 3 interfaces, Q = 12 × ΣR²/[bk(k+1)] − 3b(k+1) = 12 × (16 + 25 + 81)/36 − 36 ≈ 4,667. C finit dernier dans chaque bloc. Sur si peu de blocs, évaluer la significativité par permutation dans chaque ligne sous H0.",
+          "change": "Un technicien abandonne avant le troisième écran. La formule suppose des blocs complets. Examiner la cause de l’abandon et le biais possible avant d’écarter ce bloc. Utiliser une méthode adaptée aux données incomplètes si nécessaire.",
+          "url": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/friedman.htm",
+          "label": "NIST · Dataplot · Friedman"
+        },
+        {
+          "title": "Wilcoxon et signes des écarts",
+          "prompt": "On soustrait le délai initial du délai final de cinq ordres comparables appariés. Écarts en minutes −4, +1, −2, −5, +3. Calcule les deux sommes de rangs et distingue-les d’un test du signe.",
+          "work": "Vérifier que les paires sont indépendantes entre elles. Classer les amplitudes 1, 2, 3, 4, 5 puis rétablir les signes. W+ = 1 + 3 = 4 et W− = 4 + 2 + 5 = 11 en valeur absolue. Contrôle = 4 + 11 = 15 = 5 × 6/2. Le minimum bilatéral vaut 4. Certains logiciels donnent W+ même en bilatéral. Le test du signe ne retiendrait que 2 hausses sur 5.",
+          "change": "Pour tester un centre nul avec les rangs signés on suppose la symétrie des différences. En cas d’asymétrie forte, revenir au test du signe pour une question de médiane. Déclarer la convention sur les zéros et les ex æquo avant le calcul.",
+          "url": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/signrank.htm",
+          "label": "NIST · Dataplot · Signed Rank"
+        }
+      ]
     },
     {
       "id": "A08",
@@ -1020,7 +1066,17 @@
         "why": "Sous indépendance, calcule chaque effectif attendu par total de ligne multiplié par total de colonne, divisé par le total général. Somme les écarts au carré divisés par les attendus. Inspecte ensuite les cellules influentes.",
         "fr": "",
         "method": "Pearson chi-square"
-      }
+      },
+      "drills": [
+        {
+          "title": "Séparer proportion et effectif attendu",
+          "prompt": "Le dépôt A présente 12 retours sur 60 expéditions et B en présente 8 sur 140. Calcule le khi-deux de Pearson sans correction de continuité pour des expéditions indépendantes.",
+          "work": "Sous indépendance, la proportion commune vaut 20/200 = 0,10. Effectifs attendus E pour retours et autres en A (6,54), en B (14,126). Comparer aux observations O (12,48) et (8,132). Chaque cellule apporte (O−E)²/E. Total = 36/6 + 36/54 + 36/14 + 36/126 ≈ 9,524. Les degrés de liberté valent (2−1)(2−1) = 1. Mesurer aussi l’écart opérationnel, 20 % − 5,71 % ≈ 14,29 points. Une différence de matériel expédié peut expliquer l’association.",
+          "change": "Si A et B contrôlent les mêmes 60 articles, conserver les paires et examiner les discordances avec McNemar. Si les groupes sont indépendants mais les effectifs attendus trop petits, envisager Fisher pour un tableau 2 × 2.",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc45.htm",
+          "label": "NIST · 7.4.5"
+        }
+      ]
     },
     {
       "id": "A09",
@@ -1262,7 +1318,17 @@
         "why": "La pente rapporte la covariation à la variation du prédicteur. Calcule la constante à partir des moyennes puis examine les résidus. Ne prolonge pas la droite au-delà du domaine observé sans justification.",
         "fr": "",
         "method": "Simple linear regression"
-      }
+      },
+      "drills": [
+        {
+          "title": "Réserver un créneau pour un futur ordre",
+          "prompt": "Un modèle prévoit 40 minutes. L’erreur standard de la moyenne ajustée vaut 2 minutes et l’écart-type résiduel 6 minutes. Avec un multiplicateur t fourni de 2, compare les intervalles pour la moyenne et pour un futur ordre indépendant.",
+          "work": "L’intervalle de confiance de la moyenne est 40 ± 2 × 2, soit [36,44]. Un nouvel ordre introduit son propre aléa. Les variances indépendantes s’ajoutent. Erreur de prévision = √(2² + 6²) = √40 ≈ 6,325. L’intervalle de prédiction est 40 ± 12,65, soit environ [27,35 à 52,65] minutes. Pour dimensionner un créneau individuel, examiner la borne de prédiction et le coût du dépassement. Un seuil unilatéral exige le quantile approprié.",
+          "change": "Un graphique en entonnoir montre que les délais deviennent plus variables quand la charge augmente. Une seule variance résiduelle peut sous-estimer le risque en période chargée. Réexaminer la dispersion, la forme du modèle et la validation hors échantillon.",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd132.htm",
+          "label": "NIST · 4.1.3.2"
+        }
+      ]
     },
     {
       "id": "I05",
@@ -1288,7 +1354,17 @@
         "why": "Précise les variables de référence et les interactions avant de lire les coefficients. Des prédicteurs presque redondants rendent les estimations instables. Un ajustement ne supprime pas les facteurs omis.",
         "fr": "",
         "method": "Multiple regression"
-      }
+      },
+      "drills": [
+        {
+          "title": "Transformer avant de prédire",
+          "prompt": "Des temps positifs présentent une variance croissante. Avec la convention Box-Cox non normalisée g(y) = (y^λ − 1)/λ pour λ non nul, transforme 9 et 25 minutes avec λ = 0,5. Que donne la transformation inverse de leur moyenne transformée ?",
+          "work": "Pour 9, (3 − 1)/0,5 = 4. Pour 25, (5 − 1)/0,5 = 8. Moyenne transformée = 6. Inverse y = (1 + λg)^(1/λ) = (1 + 0,5 × 6)² = 16. La moyenne initiale vaut (9 + 25)/2 = 17. L’inversion directe ne conserve donc pas nécessairement la moyenne. Comparer les erreurs sur l’échelle pertinente et examiner les résidus après ajustement.",
+          "change": "À λ = 0, utiliser ln(y) par continuité. Un zéro invalide cette famille standard sur données strictement positives. Vérifier si une saisie à zéro représente un délai nul ou une donnée absente avant de choisir une transformation.",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd452.htm",
+          "label": "NIST · 4.4.5.2"
+        }
+      ]
     },
     {
       "id": "I06",
@@ -1556,7 +1632,25 @@
         "why": "À chaque observation, conserve une fraction de la valeur lissée précédente et ajoute la fraction complémentaire de la nouvelle mesure. Conçois les limites pour le paramètre de lissage choisi.",
         "fr": "",
         "method": "EWMA chart"
-      }
+      },
+      "drills": [
+        {
+          "title": "CUSUM et dérive persistante",
+          "prompt": "Temps cible μ₀ = 20 min. Valeur de référence k = 1 min. Commencer à C₀ = 0. Mesures successives 22, 19, 24, 23, 22. Déclencher dès que C dépasse strictement 5. Quand enquêter ?",
+          "work": "La somme cumulée supérieure suit Cₜ = max(0, C précédent + xₜ − μ₀ − k). Le seuil de contribution positive vaut 21. Les incréments sont +1, −2, +3, +2, +1. Les cumuls deviennent 1, max(0,−1) = 0, 3, 5, 6. Première alerte au point 5 selon la règle donnée. Chercher le changement avant le franchissement et examiner les événements depuis le dernier retour à zéro.",
+          "change": "Avec une règle ≥ 5, le signal arriverait au quatrième point. Documenter la convention. Pour une dérive descendante, suivre une somme distincte. Calibrer k et le seuil selon l’écart visé, la dispersion et la fréquence de fausses alertes acceptable.",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc323.htm",
+          "label": "NIST · 6.3.2.3"
+        },
+        {
+          "title": "EWMA au démarrage",
+          "prompt": "Mesures indépendantes de moyenne cible 50 et d’écart-type connu 3. La moyenne mobile exponentielle Z démarre à 50 avec λ = 0,2. Pour 56 puis 54, compare Z₂ à la limite supérieure à trois écarts-types au deuxième point.",
+          "work": "Z₁ = 0,2 × 56 + 0,8 × 50 = 51,2. Z₂ = 0,2 × 54 + 0,8 × 51,2 = 51,76. La cible initiale étant fixe, les coefficients aléatoires sont 0,2 et 0,16. Variance = 9 × (0,2² + 0,16²) = 0,5904. Écart-type ≈ 0,7684. Limite haute ≈ 50 + 3 × 0,7684 = 52,31. Aucun franchissement à ce point. Vérifier aussi Z₁ contre sa propre limite 50 + 3 × 0,6 = 51,8.",
+          "change": "À long terme, la somme géométrique donne σZ = σ√[λ/(2−λ)] = 3√(0,2/1,8) = 1, donc une limite haute de 53. Des données autocorrélées changent le calcul de variance. Ne pas remplacer une spécification client par cette limite.",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc324.htm",
+          "label": "NIST · 6.3.2.4"
+        }
+      ]
     },
     {
       "id": "C07",
@@ -3014,13 +3108,19 @@
       "kind": "concept",
       "stem": "Pourquoi choisir des pièces couvrant la variation réelle dans une étude R&R ?",
       "options": [
-        "Pour estimer la discrimination et les composantes de variation dans une plage représentative.",
-        "Pour rendre toutes les pièces identiques.",
-        "Pour prouver la conformité de chaque pièce.",
-        "Pour augmenter artificiellement le biais."
+        "Estimer la discrimination sur la plage de travail",
+        "Étalonner le zéro sur chaque niveau de mesure",
+        "Mesurer la stabilité sur plusieurs mois de service",
+        "Isoler la répétabilité sans refaire les mesures"
       ],
       "answer": 0,
-      "explanation": "La variation entre pièces influence l'interprétation de l'étude."
+      "explanation": "Comparer la variation du système à celle des pièces dans la population visée. Une sélection artificiellement extrême peut embellir le résultat.",
+      "reasons": [
+        "Comparer la variation du système à celle des pièces dans la population visée. Une sélection artificiellement extrême peut embellir le résultat.",
+        "L’étalonnage exige une référence connue. La diversité des pièces ne la fournit pas.",
+        "Il faudrait des observations répétées dans le temps sur des références stables.",
+        "La répétabilité exige des répétitions dans les mêmes conditions."
+      ]
     },
     {
       "id": "LSS-086",
@@ -3030,13 +3130,19 @@
       "kind": "concept",
       "stem": "Un contrôleur classe le même dossier différemment à deux lectures. Quel aspect d'un MSA attribut ?",
       "options": [
-        "Accord inter-évaluateurs seulement.",
-        "Cp.",
-        "Capacité de production.",
-        "Accord intra-évaluateur."
+        "Accord entre contrôleurs",
+        "Accord avec le standard",
+        "Prévalence des défauts",
+        "Accord intra-évaluateur"
       ],
       "answer": 3,
-      "explanation": "Le même évaluateur devrait appliquer la même règle de manière reproductible dans le temps."
+      "explanation": "La même personne revoit le même cas. Randomiser les lectures et masquer le premier choix limite l’effet de mémoire.",
+      "reasons": [
+        "Il faudrait comparer au moins deux personnes.",
+        "Il faudrait disposer du classement de référence.",
+        "Il s’agit de la proportion de cas positifs dans la population.",
+        "La même personne revoit le même cas. Randomiser les lectures et masquer le premier choix limite l’effet de mémoire."
+      ]
     },
     {
       "id": "LSS-087",
@@ -3124,15 +3230,21 @@
       "phase": "A",
       "level": "Y",
       "kind": "concept",
-      "stem": "Des taux globaux diffèrent mais les taux par type d'actif sont proches. Quelle explication examiner ?",
+      "stem": "À critères de défaut identiques, deux dépôts ont des taux globaux différents mais des taux très proches par type d’actif. Quelle hypothèse tester en standardisant les poids des catégories ?",
       "options": [
-        "Indépendance automatique des observations.",
-        "Différence de mix ou facteur confondant.",
-        "Causalité certaine de l'équipe.",
-        "Erreur de calcul obligatoire."
+        "Une différence de précision des horloges",
+        "Une différence de composition du parc",
+        "Une moindre efficacité dans chaque strate",
+        "Un changement du seuil de classification"
       ],
       "answer": 1,
-      "explanation": "Un effet agrégé peut provenir d'une composition différente."
+      "explanation": "Le taux global est une moyenne pondérée des taux par catégorie. Recalculer avec des poids identiques.",
+      "reasons": [
+        "Pour un taux de défaut, cette cause suppose un critère temporel non établi.",
+        "Le taux global est une moyenne pondérée des taux par catégorie. Recalculer avec des poids identiques.",
+        "Les taux par strate sont justement proches. Comparer les incertitudes avant de conclure.",
+        "Ce changement pourrait toucher les taux internes. Vérifier d’abord la pondération à définitions constantes."
+      ]
     },
     {
       "id": "LSS-093",
@@ -3174,13 +3286,19 @@
       "kind": "concept",
       "stem": "Rejeter H0 lorsqu'elle est vraie correspond à ?",
       "options": [
-        "Puissance.",
-        "Marge de tolérance.",
-        "Erreur de type I.",
-        "Erreur de type II."
+        "Puissance statistique",
+        "Erreur standard",
+        "Erreur de type I",
+        "Erreur de type II"
       ],
       "answer": 2,
-      "explanation": "Alpha contrôle le risque de type I sous conditions."
+      "explanation": "C’est une fausse alerte sous H0. Le seuil alpha borne sa probabilité pour un test valide.",
+      "reasons": [
+        "Elle mesure la probabilité de rejeter sous une alternative spécifiée.",
+        "Elle décrit la dispersion de l’estimateur d’un échantillon à l’autre.",
+        "C’est une fausse alerte sous H0. Le seuil alpha borne sa probabilité pour un test valide.",
+        "Elle correspond à un non-rejet sous une alternative donnée."
+      ]
     },
     {
       "id": "LSS-096",
@@ -3188,15 +3306,21 @@
       "phase": "A",
       "level": "Y",
       "kind": "concept",
-      "stem": "À effet réel et alpha constants, augmenter la taille d'échantillon tend à ?",
+      "stem": "À effet réel non nul, dispersion et alpha fixes, que favorise généralement l’ajout de mesures indépendantes dans un test de moyenne ?",
       "options": [
-        "Rendre H0 vraie.",
-        "Augmenter la puissance.",
-        "Augmenter nécessairement le biais.",
-        "Réduire la puissance à zéro."
+        "Réduire le niveau alpha",
+        "Augmenter la puissance",
+        "Augmenter la taille d’effet",
+        "Réduire le biais de sélection"
       ],
       "answer": 1,
-      "explanation": "Un échantillon plus grand permet généralement de détecter un effet donné."
+      "explanation": "À dispersion constante et observations indépendantes, une erreur standard plus faible facilite la détection d’un effet réel non nul.",
+      "reasons": [
+        "Ce seuil est fixé par le protocole.",
+        "À dispersion constante et observations indépendantes, une erreur standard plus faible facilite la détection d’un effet réel non nul.",
+        "La quantité mesurée dans la population ne dépend pas du nombre de mesures.",
+        "Un grand échantillon de convenance peut rester systématiquement biaisé."
+      ]
     },
     {
       "id": "LSS-097",
@@ -3254,13 +3378,19 @@
       "kind": "concept",
       "stem": "Quel est le numérateur de F dans une ANOVA classique à un facteur ?",
       "options": [
-        "Carré moyen résiduel.",
-        "Carré moyen entre groupes.",
-        "Somme des moyennes sans pondération.",
-        "Écart-type total."
+        "Carré moyen résiduel",
+        "Carré moyen intergroupes",
+        "Somme des carrés intergroupes",
+        "Variance totale observée"
       ],
       "answer": 1,
-      "explanation": "F compare carré moyen intergroupes au carré moyen intragroupe."
+      "explanation": "Diviser la somme intergroupes par k−1 avant de la comparer à la variance résiduelle.",
+      "reasons": [
+        "Il figure au dénominateur et représente le bruit interne.",
+        "Diviser la somme intergroupes par k−1 avant de la comparer à la variance résiduelle.",
+        "Il manque la division par les degrés de liberté, même si k = 2 peut masquer l’erreur.",
+        "Elle mélange les écarts internes et les écarts entre groupes."
+      ]
     },
     {
       "id": "LSS-101",
@@ -3268,15 +3398,21 @@
       "phase": "A",
       "level": "G",
       "kind": "concept",
-      "stem": "Après ANOVA significative, quelle étape si l'on veut savoir quels groupes diffèrent ?",
+      "stem": "Après une ANOVA significative, comment identifier les paires différentes en maîtrisant le risque global de fausse alerte ?",
       "options": [
-        "Comparaisons post-hoc adaptées avec contrôle de multiplicité.",
-        "Déclarer tous les groupes différents.",
-        "Augmenter alpha après avoir vu les données.",
-        "Remplacer les données par les médianes sans raison."
+        "Comparaisons multiples avec contrôle du risque familial",
+        "Tests t de chaque paire au seuil initial inchangé",
+        "Un test de Levene sur les groupes initiaux",
+        "Une nouvelle ANOVA excluant la moyenne extrême"
       ],
       "answer": 0,
-      "explanation": "Le test global ne localise pas toutes les différences."
+      "explanation": "Le test global ne localise pas les écarts. Pour toutes les paires dans le cadre classique, envisager Tukey.",
+      "reasons": [
+        "Le test global ne localise pas les écarts. Pour toutes les paires dans le cadre classique, envisager Tukey.",
+        "La multiplication des tests augmente le risque d’au moins une fausse alerte.",
+        "Il étudie l’homogénéité des variances et ne localise pas les écarts de moyennes.",
+        "Le retrait guidé par les résultats change la question et peut biaiser l’analyse."
+      ]
     },
     {
       "id": "LSS-102",
@@ -3286,13 +3422,19 @@
       "kind": "concept",
       "stem": "Quel test de rang compare deux groupes indépendants ?",
       "options": [
-        "Friedman.",
-        "Wilcoxon signé pour paires.",
-        "McNemar.",
-        "Mann-Whitney."
+        "Test de Friedman",
+        "Rangs signés de Wilcoxon",
+        "Test de McNemar",
+        "Test de Mann-Whitney"
       ],
       "answer": 3,
-      "explanation": "Mann-Whitney traite deux échantillons indépendants."
+      "explanation": "Il utilise les rangs de deux échantillons indépendants. Une interprétation en décalage de médianes exige des formes comparables.",
+      "reasons": [
+        "Il traite des observations liées en blocs.",
+        "Il classe les écarts absolus de paires en conservant leur signe.",
+        "Il exploite les discordances de réponses binaires appariées.",
+        "Il utilise les rangs de deux échantillons indépendants. Une interprétation en décalage de médianes exige des formes comparables."
+      ]
     },
     {
       "id": "LSS-103",
@@ -3302,13 +3444,19 @@
       "kind": "concept",
       "stem": "Pour deux mesures appariées, on souhaite seulement tester le sens des différences autour de zéro. Quel test simple ?",
       "options": [
-        "ANOVA classique indépendante.",
-        "Carte c.",
-        "Test du signe.",
-        "Kruskal-Wallis indépendant."
+        "Test t apparié",
+        "Rangs signés",
+        "Test du signe",
+        "Test de Mood des médianes"
       ],
       "answer": 2,
-      "explanation": "Le test du signe exploite le nombre de différences positives/négatives."
+      "explanation": "Écarter les écarts nuls selon la convention usuelle et comparer les signes restants à une probabilité de 1/2 sous H0.",
+      "reasons": [
+        "Il utilise les amplitudes et vise la moyenne des différences.",
+        "Ce test tient aussi compte du rang des amplitudes.",
+        "Écarter les écarts nuls selon la convention usuelle et comparer les signes restants à une probabilité de 1/2 sous H0.",
+        "Sa version pour groupes indépendants perdrait la liaison des paires."
+      ]
     },
     {
       "id": "LSS-104",
@@ -3318,13 +3466,19 @@
       "kind": "concept",
       "stem": "Quel test convient à des réponses binaires mesurées avant/après chez les mêmes unités ?",
       "options": [
-        "t indépendant.",
-        "McNemar, sous conditions.",
-        "Deux proportions indépendantes obligatoirement.",
-        "Xbar-R."
+        "Test exact de Fisher",
+        "Test de McNemar",
+        "Test z de deux proportions indépendantes",
+        "Coefficient kappa de Cohen"
       ],
       "answer": 1,
-      "explanation": "McNemar utilise les paires discordantes."
+      "explanation": "Comparer les transitions opposées entre deux états. Utiliser une version exacte si les discordances sont rares.",
+      "reasons": [
+        "La version usuelle pour deux groupes indépendants ne conditionne pas sur les changements individuels.",
+        "Comparer les transitions opposées entre deux états. Utiliser une version exacte si les discordances sont rares.",
+        "Les observations avant et après proviennent des mêmes unités.",
+        "Il mesure l’accord corrigé du hasard, sans tester directement l’égalité des proportions marginales."
+      ]
     },
     {
       "id": "LSS-105",
@@ -3430,13 +3584,19 @@
       "kind": "concept",
       "stem": "Pourquoi un intervalle de prédiction est-il généralement plus large qu'un intervalle de confiance pour la réponse moyenne ?",
       "options": [
-        "Il prouve une cause.",
-        "Il supprime la dispersion.",
-        "Il inclut la variabilité d'une nouvelle observation en plus de l'incertitude de la moyenne.",
-        "Il utilise toujours moins de données."
+        "Il tient compte d’un intervalle plus large de x",
+        "Il utilise plus de degrés de liberté résiduels",
+        "Il intègre le bruit du prochain résultat",
+        "Il corrige automatiquement le biais du modèle"
       ],
       "answer": 2,
-      "explanation": "Une observation individuelle est plus incertaine que la moyenne conditionnelle."
+      "explanation": "La variance de prévision additionne la variance résiduelle indépendante et celle de la moyenne estimée.",
+      "reasons": [
+        "Comparer les deux intervalles au même x et au même niveau.",
+        "Dans le modèle linéaire classique, les deux utilisent le même quantile t.",
+        "La variance de prévision additionne la variance résiduelle indépendante et celle de la moyenne estimée.",
+        "Un modèle mal spécifié peut invalider les deux intervalles."
+      ]
     },
     {
       "id": "LSS-112",
@@ -3446,13 +3606,19 @@
       "kind": "concept",
       "stem": "Un VIF élevé signale potentiellement ?",
       "options": [
-        "Une causalité établie.",
-        "Colinéarité entre prédicteurs.",
-        "Un taux de défaut de zéro.",
-        "Une variable réponse toujours normale."
+        "Une forte autocorrélation des résidus",
+        "Une colinéarité entre prédicteurs",
+        "Une dispersion croissante des résidus",
+        "Une forte influence d’un point isolé"
       ],
       "answer": 1,
-      "explanation": "Des prédicteurs corrélés peuvent rendre les coefficients instables."
+      "explanation": "Une variable s’explique par les autres. La variance de son coefficient augmente et son estimation peut devenir instable.",
+      "reasons": [
+        "Examiner plutôt les résidus dans l’ordre temporel.",
+        "Une variable s’explique par les autres. La variance de son coefficient augmente et son estimation peut devenir instable.",
+        "Chercher une forme d’entonnoir dans le graphique résidus contre ajustements.",
+        "Étudier par exemple la distance de Cook et refaire l’ajustement sans ce point à titre diagnostique."
+      ]
     },
     {
       "id": "LSS-113",
@@ -3620,15 +3786,21 @@
       "phase": "C",
       "level": "G",
       "kind": "concept",
-      "stem": "Dans une EWMA, diminuer λ augmente généralement ?",
+      "stem": "À dispersion et facteur de contrôle constants, que renforce une diminution de λ dans une EWMA sur données indépendantes ?",
       "options": [
-        "Le nombre de groupes obligatoires.",
-        "La taille de tolérance.",
-        "Le poids relatif de l'historique et le lissage.",
-        "Le poids de la dernière observation."
+        "La variance asymptotique de la moyenne lissée",
+        "La contribution immédiate du dernier point",
+        "La mémoire de la série lissée",
+        "La largeur des limites asymptotiques à facteur fixe"
       ],
       "answer": 2,
-      "explanation": "Un λ petit donne davantage de mémoire."
+      "explanation": "Le poids de la valeur lissée précédente vaut 1−λ. La mémoire augmente et la réaction immédiate diminue.",
+      "reasons": [
+        "Pour des données indépendantes de variance constante, le facteur λ/(2−λ) diminue.",
+        "Son coefficient est précisément λ, qui vient de diminuer.",
+        "Le poids de la valeur lissée précédente vaut 1−λ. La mémoire augmente et la réaction immédiate diminue.",
+        "La largeur suit l’écart-type de la moyenne lissée et diminue dans le modèle indépendant."
+      ]
     },
     {
       "id": "LSS-124",
@@ -10166,6 +10338,226 @@
       "phase": "C",
       "kind": "concept",
       "stem": "Une carte de contrôle stable garantit le respect des spécifications."
+    },
+    {
+      "id": "Transfer-M09-1",
+      "lesson": "M09",
+      "level": "G",
+      "answer": 2,
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Deux agents sont d’accord sur 45 des 50 dossiers. Leurs marges donnent Pe = 0,60. Quel est le kappa ?",
+      "options": [
+        "0,90",
+        "0,30",
+        "0,75",
+        "0,40"
+      ],
+      "reasons": [
+        "C’est l’accord brut 45/50.",
+        "C’est l’excédent d’accord avant normalisation.",
+        "(45/50 − 0,60)/(1 − 0,60) = 0,30/0,40.",
+        "C’est la part d’accord encore possible au-delà de Pe."
+      ],
+      "explanation": "(45/50 − 0,60)/(1 − 0,60) = 0,30/0,40."
+    },
+    {
+      "id": "Transfer-A06-2",
+      "lesson": "A06",
+      "level": "G",
+      "answer": 0,
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Quatre équipes indépendantes, 20 observations au total. Sommes des carrés intergroupes 48 et résiduelle 64. Quel F pour l’ANOVA classique ?",
+      "options": [
+        "4",
+        "0,75",
+        "16",
+        "0,25"
+      ],
+      "reasons": [
+        "(48/3)/(64/16) = 16/4.",
+        "Ce rapport ignore les degrés de liberté.",
+        "C’est le carré moyen intergroupes.",
+        "Le dénominateur et le numérateur ont été inversés."
+      ],
+      "explanation": "(48/3)/(64/16) = 16/4."
+    },
+    {
+      "id": "Transfer-A07-3",
+      "lesson": "A07",
+      "level": "G",
+      "answer": 3,
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Trois groupes indépendants de deux observations sans ex æquo ont pour sommes des rangs 3, 7 et 11. Quelle valeur de H à deux décimales ?",
+      "options": [
+        "0,00",
+        "9,14",
+        "25,57",
+        "4,57"
+      ],
+      "reasons": [
+        "Cela correspondrait à trois sommes de rangs identiques.",
+        "Il ne faut pas doubler H pour un test global.",
+        "Le terme de centrage 3(N+1) manque.",
+        "12 × (9 + 49 + 121)/(2 × 6 × 7) − 21 = 4,5714."
+      ],
+      "explanation": "12 × (9 + 49 + 121)/(2 × 6 × 7) − 21 = 4,5714."
+    },
+    {
+      "id": "Transfer-A07-4",
+      "lesson": "A07",
+      "level": "G",
+      "answer": 1,
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Quatre blocs complets classent trois méthodes sans ex æquo. Cumuls des rangs 4, 8 et 12. Quelle statistique de Friedman Q ?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "56"
+      ],
+      "reasons": [
+        "C’est le nombre de blocs.",
+        "12 × (16 + 64 + 144)/(4 × 3 × 4) − 48 = 56 − 48.",
+        "C’est le rang cumulé le plus élevé.",
+        "Il manque le centrage 3 × 4 × 4."
+      ],
+      "explanation": "12 × (16 + 64 + 144)/(4 × 3 × 4) − 48 = 56 − 48."
+    },
+    {
+      "id": "Transfer-A07-5",
+      "lesson": "A07",
+      "level": "G",
+      "answer": 0,
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Écarts appariés +8, −1, −5, +3. Quelle somme W+ des rangs signés positifs ?",
+      "options": [
+        "6",
+        "4",
+        "11",
+        "2"
+      ],
+      "reasons": [
+        "Les valeurs +3 et +8 occupent les rangs 2 et 4.",
+        "C’est la somme absolue des rangs négatifs.",
+        "Cette somme utilise les amplitudes brutes.",
+        "C’est le nombre de signes positifs."
+      ],
+      "explanation": "Les valeurs +3 et +8 occupent les rangs 2 et 4."
+    },
+    {
+      "id": "Transfer-A08-6",
+      "lesson": "A08",
+      "level": "G",
+      "answer": 2,
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Deux magasins indépendants traitent chacun 50 commandes. On compte 15 erreurs dans le premier et 5 dans le second, au plus une par commande. Quel χ² de Pearson sans correction ?",
+      "options": [
+        "2,50",
+        "5,00",
+        "6,25",
+        "12,50"
+      ],
+      "reasons": [
+        "Contribution d’une seule cellule d’erreurs.",
+        "Les deux cellules sans erreur manquent.",
+        "Deux fois (25/10 + 25/40) donne 6,25.",
+        "Les quatre cellules ont été comptées deux fois."
+      ],
+      "explanation": "Deux fois (25/10 + 25/40) donne 6,25."
+    },
+    {
+      "id": "Transfer-I04-7",
+      "lesson": "I04",
+      "level": "G",
+      "answer": 3,
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Prévision 32 min, erreur standard de la moyenne 3 min, écart-type résiduel 4 min et t fourni égal à 2. Quelle borne supérieure de l’intervalle de prédiction bilatéral pour un nouvel ordre indépendant ?",
+      "options": [
+        "38 min",
+        "40 min",
+        "46 min",
+        "42 min"
+      ],
+      "reasons": [
+        "C’est la borne pour la moyenne.",
+        "On oublie l’incertitude de la moyenne estimée.",
+        "On additionne les écarts-types au lieu des variances.",
+        "32 + 2 × √(3² + 4²) = 32 + 10."
+      ],
+      "explanation": "32 + 2 × √(3² + 4²) = 32 + 10."
+    },
+    {
+      "id": "Transfer-I05-8",
+      "lesson": "I05",
+      "level": "G",
+      "answer": 1,
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "La transformation non normalisée (y^λ − 1)/λ donne 10 pour λ = 0,5. Quelle est la valeur initiale y ?",
+      "options": [
+        "25",
+        "36",
+        "100",
+        "121"
+      ],
+      "reasons": [
+        "Le terme +1 a été oublié avant le carré.",
+        "√y = 1 + 0,5 × 10 = 6, donc y = 36.",
+        "Le résultat transformé n’est pas directement la racine.",
+        "Le facteur λ a été omis dans l’inversion."
+      ],
+      "explanation": "√y = 1 + 0,5 × 10 = 6, donc y = 36."
+    },
+    {
+      "id": "Transfer-C06-9",
+      "lesson": "C06",
+      "level": "G",
+      "answer": 0,
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "CUSUM supérieure initiale nulle, cible 10, k = 1. Mesures 13, 8, 12, 14. Quelle valeur finale après remise à zéro des sommes négatives ?",
+      "options": [
+        "4",
+        "3",
+        "7",
+        "1"
+      ],
+      "reasons": [
+        "Les sommes successives sont 2, 0, 1, 4.",
+        "Ce cumul conserve une valeur négative après le deuxième point.",
+        "La somme des écarts à 10 oublie k.",
+        "C’est le cumul avant la dernière mesure."
+      ],
+      "explanation": "Les sommes successives sont 2, 0, 1, 4."
+    },
+    {
+      "id": "Transfer-C06-10",
+      "lesson": "C06",
+      "level": "G",
+      "answer": 2,
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "EWMA initialisée à une cible fixe. Observations indépendantes d’écart-type 4 et λ = 0,5. Quelle variance de Z après deux observations ?",
+      "options": [
+        "4",
+        "5,33",
+        "5",
+        "2,24"
+      ],
+      "reasons": [
+        "C’est la variance après le premier point.",
+        "C’est la variance asymptotique arrondie.",
+        "16 × (0,5² + 0,25²) = 5.",
+        "C’est l’écart-type arrondi, en unités simples."
+      ],
+      "explanation": "16 × (0,5² + 0,25²) = 5."
     }
   ],
   "labs": [

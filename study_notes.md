@@ -808,6 +808,20 @@ Les variances s’ajoutent. GRR vaut √5 et l’écart-type total √21. La con
 
 </details>
 
+#### Deux contrôleurs d’accord peuvent se tromper
+
+Sur 100 dossiers de maintenance relus à l’aveugle, A et B rejettent ensemble 12 dossiers et en acceptent ensemble 78. A seul en rejette 8 et B seul 2. Mesure leur accord et explique ce qui manque pour autoriser le classement automatique.
+
+<details><summary>Solution et variante</summary>
+
+Accord observé Po = (12 + 78)/100 = 0,90. A rejette 20 %, B rejette 14 %. Sous indépendance des décisions avec les mêmes marges, accord attendu Pe = 0,20 × 0,14 + 0,80 × 0,86 = 0,716. Le kappa de Cohen rapporte l’accord au-delà du hasard au maximum encore possible. κ = (Po − Pe)/(1 − Pe) = 0,184/0,284 ≈ 0,648. L’accord ne mesure pas l’exactitude. Comparer ensuite chaque lecteur à des dossiers de référence arbitrés et séparer faux rejets et fausses acceptations.
+
+Sur 100 dossiers tous acceptés par les deux agents, Po = Pe = 1. Le quotient devient 0/0. Il faut introduire des cas discriminants, puis préciser la prévalence utilisée avant de comparer deux études.
+
+[NIST · 2.4 · contexte R&R, κ illustratif](https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm)
+
+</details>
+
 ## M10 · Stabilité, capabilité : Cp, Cpk, Pp, Ppk
 
 **Capabilité et décentrage**
@@ -1202,6 +1216,20 @@ Les degrés de liberté valent 2 et 12. Les carrés moyens valent 24 et 3. F = 8
 
 </details>
 
+#### Quel atelier explique la variation ?
+
+Les délais en heures de trois ateliers indépendants sont A (2, 3, 4), B (5, 6, 7), C (8, 9, 10). Construis le rapport F de l’ANOVA à un facteur et interprète-le avec un seuil critique fourni de 5,14.
+
+<details><summary>Solution et variante</summary>
+
+Les moyennes sont 3, 6 et 9. La moyenne générale est 54/9 = 6. Variation entre ateliers = 3 × [(3 − 6)² + (6 − 6)² + (9 − 6)²] = 54. Variation interne = 3 × (1 + 0 + 1) = 6. Degrés de liberté respectifs = 3 − 1 = 2 et 9 − 3 = 6. Carrés moyens = 54/2 = 27 et 6/6 = 1. F = 27/1 = 27 dépasse 5,14. Sous indépendance, erreurs normales et variance commune, on rejette l’égalité globale. Des comparaisons ajustées restent nécessaires pour localiser les écarts.
+
+Si les mêmes trois machines passent dans chaque atelier, les mesures sont liées. Bloquer par machine, examiner les effets d’ordre et reconsidérer le modèle. Trois données par groupe renseignent très peu sur la normalité.
+
+[NIST · 7.4.3.3](https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm)
+
+</details>
+
 ## A07 · Tests non paramétriques et données ordinales
 
 **Plusieurs traitements appariés**
@@ -1242,6 +1270,48 @@ Cinq signes positifs sur six. Sous équiprobabilité, p bilatérale exacte = 2×
 
 </details>
 
+#### Wilcoxon et signes des écarts
+
+On soustrait le délai initial du délai final de cinq ordres comparables appariés. Écarts en minutes −4, +1, −2, −5, +3. Calcule les deux sommes de rangs et distingue-les d’un test du signe.
+
+<details><summary>Solution et variante</summary>
+
+Vérifier que les paires sont indépendantes entre elles. Classer les amplitudes 1, 2, 3, 4, 5 puis rétablir les signes. W+ = 1 + 3 = 4 et W− = 4 + 2 + 5 = 11 en valeur absolue. Contrôle = 4 + 11 = 15 = 5 × 6/2. Le minimum bilatéral vaut 4. Certains logiciels donnent W+ même en bilatéral. Le test du signe ne retiendrait que 2 hausses sur 5.
+
+Pour tester un centre nul avec les rangs signés on suppose la symétrie des différences. En cas d’asymétrie forte, revenir au test du signe pour une question de médiane. Déclarer la convention sur les zéros et les ex æquo avant le calcul.
+
+[NIST · Dataplot · Signed Rank](https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/signrank.htm)
+
+</details>
+
+#### Friedman et effet de bloc
+
+Chaque technicien teste trois écrans A, B et C dans un ordre randomisé. Temps par technicien en secondes (10,12,14), (22,20,24), (4,5,6). Les différences de vitesse individuelle sont fortes. Classe les interfaces dans chaque bloc.
+
+<details><summary>Solution et variante</summary>
+
+Un bloc regroupe les trois mesures d’une même personne. Attribuer le rang 1 au temps le plus court. Les lignes deviennent (1,2,3), (2,1,3), (1,2,3). Cumuls par écran 4, 5 et 9. Pour b = 3 blocs et k = 3 interfaces, Q = 12 × ΣR²/[bk(k+1)] − 3b(k+1) = 12 × (16 + 25 + 81)/36 − 36 ≈ 4,667. C finit dernier dans chaque bloc. Sur si peu de blocs, évaluer la significativité par permutation dans chaque ligne sous H0.
+
+Un technicien abandonne avant le troisième écran. La formule suppose des blocs complets. Examiner la cause de l’abandon et le biais possible avant d’écarter ce bloc. Utiliser une méthode adaptée aux données incomplètes si nécessaire.
+
+[NIST · Dataplot · Friedman](https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/friedman.htm)
+
+</details>
+
+#### Kruskal-Wallis et rangs globaux
+
+Trois groupes indépendants de délais donnent A (1, 4), B (2, 3), C (5, 6). Quelle statistique H obtient-on sans ex æquo ? Pourquoi ne pas classer chaque atelier séparément ?
+
+<details><summary>Solution et variante</summary>
+
+Réunir les N = 6 délais. Leurs valeurs coïncident ici avec leurs rangs. Les sommes R sont 5, 5 et 11. Leur somme doit valoir N(N+1)/2 = 21. Avec nᵢ observations par groupe, calculer Σ(Rᵢ²/nᵢ) = 25/2 + 25/2 + 121/2 = 85,5. Alors H = 12 × 85,5/(6 × 7) − 3 × 7 ≈ 3,429. Un classement interne donnerait 1 et 2 partout et détruirait l’information recherchée.
+
+Avec deux observations par groupe, préférer une permutation exacte sous échangeabilité à l’approximation du khi-deux. Les ex æquo exigent des rangs moyens et une correction. Des distributions de formes différentes compliquent toute conclusion sur les seules médianes.
+
+[NIST · 7.4.1](https://www.itl.nist.gov/div898/handbook/prc/section4/prc41.htm)
+
+</details>
+
 ## A08 · Proportions, tableaux de contingence et khi-deux
 
 **Association entre catégories**
@@ -1271,6 +1341,20 @@ Les tests et IC de proportions doivent être choisis selon le plan, par exemple 
 <details><summary>Correction</summary>
 
 Sous H0, la proportion groupée vaut 0,18. Les effectifs attendus sont 18 et 82 par groupe. L’erreur-type sous H0 vaut √(0,18×0,82×0,02) = 0,0543. Le z vaut −2,21 et le χ² de Pearson sans correction vaut z² ≈ 4,88 à un degré de liberté. p ≈ 0,027. La différence observée est de 12 points. Pour un intervalle usuel sur la différence, estime séparément les variances.
+
+</details>
+
+#### Séparer proportion et effectif attendu
+
+Le dépôt A présente 12 retours sur 60 expéditions et B en présente 8 sur 140. Calcule le khi-deux de Pearson sans correction de continuité pour des expéditions indépendantes.
+
+<details><summary>Solution et variante</summary>
+
+Sous indépendance, la proportion commune vaut 20/200 = 0,10. Effectifs attendus E pour retours et autres en A (6,54), en B (14,126). Comparer aux observations O (12,48) et (8,132). Chaque cellule apporte (O−E)²/E. Total = 36/6 + 36/54 + 36/14 + 36/126 ≈ 9,524. Les degrés de liberté valent (2−1)(2−1) = 1. Mesurer aussi l’écart opérationnel, 20 % − 5,71 % ≈ 14,29 points. Une différence de matériel expédié peut expliquer l’association.
+
+Si A et B contrôlent les mêmes 60 articles, conserver les paires et examiner les discordances avec McNemar. Si les groupes sont indépendants mais les effectifs attendus trop petits, envisager Fisher pour un tableau 2 × 2.
+
+[NIST · 7.4.5](https://www.itl.nist.gov/div898/handbook/prc/section4/prc45.htm)
 
 </details>
 
@@ -1566,6 +1650,20 @@ Les moyennes valent 2 et 3. La somme des produits centrés vaut 1 et la somme de
 
 </details>
 
+#### Réserver un créneau pour un futur ordre
+
+Un modèle prévoit 40 minutes. L’erreur standard de la moyenne ajustée vaut 2 minutes et l’écart-type résiduel 6 minutes. Avec un multiplicateur t fourni de 2, compare les intervalles pour la moyenne et pour un futur ordre indépendant.
+
+<details><summary>Solution et variante</summary>
+
+L’intervalle de confiance de la moyenne est 40 ± 2 × 2, soit [36,44]. Un nouvel ordre introduit son propre aléa. Les variances indépendantes s’ajoutent. Erreur de prévision = √(2² + 6²) = √40 ≈ 6,325. L’intervalle de prédiction est 40 ± 12,65, soit environ [27,35 à 52,65] minutes. Pour dimensionner un créneau individuel, examiner la borne de prédiction et le coût du dépassement. Un seuil unilatéral exige le quantile approprié.
+
+Un graphique en entonnoir montre que les délais deviennent plus variables quand la charge augmente. Une seule variance résiduelle peut sous-estimer le risque en période chargée. Réexaminer la dispersion, la forme du modèle et la validation hors échantillon.
+
+[NIST · 4.1.3.2](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd132.htm)
+
+</details>
+
 ## I05 · Régression multiple, non-linéarité et transformations
 
 **Association ajustée**
@@ -1597,6 +1695,20 @@ Courbure ou non-linéarité. Le modèle a + bx + cx² est courbe en x mais liné
 <details><summary>Correction</summary>
 
 À charge identique, le rapport des médianes conditionnelles est exp(−0,20) ≈ 0,819 si les erreurs ont une médiane conditionnelle nulle. Soit environ 18,1 % de moins. Pour la moyenne, tenir compte de la retransformation. Box-Cox sur y positif donne (y^λ−1)/λ et ln(y) à λ = 0. Vérifie courbure, variance et ordre des résidus, colinéarité et validation hors échantillon.
+
+</details>
+
+#### Transformer avant de prédire
+
+Des temps positifs présentent une variance croissante. Avec la convention Box-Cox non normalisée g(y) = (y^λ − 1)/λ pour λ non nul, transforme 9 et 25 minutes avec λ = 0,5. Que donne la transformation inverse de leur moyenne transformée ?
+
+<details><summary>Solution et variante</summary>
+
+Pour 9, (3 − 1)/0,5 = 4. Pour 25, (5 − 1)/0,5 = 8. Moyenne transformée = 6. Inverse y = (1 + λg)^(1/λ) = (1 + 0,5 × 6)² = 16. La moyenne initiale vaut (9 + 25)/2 = 17. L’inversion directe ne conserve donc pas nécessairement la moyenne. Comparer les erreurs sur l’échelle pertinente et examiner les résidus après ajustement.
+
+À λ = 0, utiliser ln(y) par continuité. Un zéro invalide cette famille standard sur données strictement positives. Vérifier si une saisie à zéro représente un délai nul ou une donnée absente avant de choisir une transformation.
+
+[NIST · 4.4.5.2](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd452.htm)
 
 </details>
 
@@ -1923,6 +2035,34 @@ Choisis I-MR pour données individuelles continues, Xbar-R/S pour sous-groupes c
 <details><summary>Correction</summary>
 
 Initialise Z₀ = 10. Z₁ = 0,2×12 + 0,8×10 = 10,4 puis Z₂ = 10,52. Initialise C₀ = 0. Cₜ = max(0,C précédent + x−10−0,5), donc 1,5 puis 2. Compare à un seuil h conçu pour le décalage visé. Les limites EWMA dépendent de λ, du temps et de la variabilité. Les limites de la carte I ne conviennent pas directement.
+
+</details>
+
+#### EWMA au démarrage
+
+Mesures indépendantes de moyenne cible 50 et d’écart-type connu 3. La moyenne mobile exponentielle Z démarre à 50 avec λ = 0,2. Pour 56 puis 54, compare Z₂ à la limite supérieure à trois écarts-types au deuxième point.
+
+<details><summary>Solution et variante</summary>
+
+Z₁ = 0,2 × 56 + 0,8 × 50 = 51,2. Z₂ = 0,2 × 54 + 0,8 × 51,2 = 51,76. La cible initiale étant fixe, les coefficients aléatoires sont 0,2 et 0,16. Variance = 9 × (0,2² + 0,16²) = 0,5904. Écart-type ≈ 0,7684. Limite haute ≈ 50 + 3 × 0,7684 = 52,31. Aucun franchissement à ce point. Vérifier aussi Z₁ contre sa propre limite 50 + 3 × 0,6 = 51,8.
+
+À long terme, la somme géométrique donne σZ = σ√[λ/(2−λ)] = 3√(0,2/1,8) = 1, donc une limite haute de 53. Des données autocorrélées changent le calcul de variance. Ne pas remplacer une spécification client par cette limite.
+
+[NIST · 6.3.2.4](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc324.htm)
+
+</details>
+
+#### CUSUM et dérive persistante
+
+Temps cible μ₀ = 20 min. Valeur de référence k = 1 min. Commencer à C₀ = 0. Mesures successives 22, 19, 24, 23, 22. Déclencher dès que C dépasse strictement 5. Quand enquêter ?
+
+<details><summary>Solution et variante</summary>
+
+La somme cumulée supérieure suit Cₜ = max(0, C précédent + xₜ − μ₀ − k). Le seuil de contribution positive vaut 21. Les incréments sont +1, −2, +3, +2, +1. Les cumuls deviennent 1, max(0,−1) = 0, 3, 5, 6. Première alerte au point 5 selon la règle donnée. Chercher le changement avant le franchissement et examiner les événements depuis le dernier retour à zéro.
+
+Avec une règle ≥ 5, le signal arriverait au quatrième point. Documenter la convention. Pour une dérive descendante, suivre une somme distincte. Calibrer k et le seuil selon l’écart visé, la dispersion et la fréquence de fausses alertes acceptable.
+
+[NIST · 6.3.2.3](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc323.htm)
 
 </details>
 

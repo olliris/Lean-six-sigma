@@ -7,7 +7,7 @@ Site d'apprentissage autonome en français. Aucune dépendance externe ni compte
 ## Contenu
 
 - 62 chapitres avec théorie, exemples et exercices corrigés.
-- 431 questions et 62 cas de synthèse corrigés en complément des exercices initiaux.
+- 441 questions et 10 études quantitatives supplémentaires et 62 cas de synthèse corrigés en complément des exercices initiaux.
 - 8 ateliers approfondis, 111 cartes de vocabulaire, 42 formules et 8 calculateurs.
 - Progression locale, favoris, questions ratées, historique, export/import JSON.
 - CSSC standard Yellow et Green, ASQ Yellow CBT et Green CBT, PeopleCert IASSC Yellow et Green. Les quatre points par réponse CSSC sont une convention de simulation.

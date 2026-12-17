@@ -74,3 +74,15 @@ opvar=(6*sum((v-grand)**2 for v in ops)-ms)/6
 partvar=(4*sum((v-grand)**2 for v in parts)/2-ms)/4
 assert (ms,opvar,partvar)==(1.5,1.75,99.625)
 print('GRR',100*sqrt((ms+opvar)/(ms+opvar+partvar)),20*sqrt(ms+opvar),40*sqrt(ms+opvar))
+transfer=[(.9-.6)/.4,48*16/(64*3),round(12*sum((x/2-3.5)**2*2 for x in (3,7,11))/42,2),sum((x-8)**2 for x in (4,8,12))/4,2+4,2*(25/10+25/40),32+2*hypot(3,4),(1+10/2)**2,max(0,14-11,14+12-22,14+12+8-33,14+12+8+13-44),16*(.5**2+.25**2)]
+assert round((.9-.716)/(1-.716),3)==.648 and 54/2/(6/6)==27
+assert round(12*85.5/42-21,3)==3.429 and round(122/3-36,3)==4.667
+assert 1+3==4 and round(sum(36/n for n in (6,54,14,126)),3)==9.524
+assert round(40+2*hypot(2,6),2)==52.65 and ((sqrt(9)+sqrt(25))/2)**2==16
+assert round(50+9*sqrt(.2/1.8*(1-.8**4)),2)==52.31
+from itertools import accumulate
+assert list(accumulate([22,19,24,23,22],lambda c,x:max(0,c+x-21),initial=0))==[0,1,0,3,5,6]
+for q,val in zip([q for q in qs if q['id'].startswith('Transfer-')],transfer,strict=True):
+ hits=[j for j,o in enumerate(q['options']) if abs(val-nums(o)[0]*(-1 if o.startswith('−') else 1))<.00001]
+ assert hits==[q['answer']],(q['id'],val,hits)
+print('10 transfer questions + case checkpoints OK')

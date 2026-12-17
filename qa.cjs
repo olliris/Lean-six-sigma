@@ -26,6 +26,13 @@ function boot(){
 }
 (async()=>{
  let ev=boot();
+ const drills=ls.flatMap(l=>l.drills||[]);
+ assert.equal(drills.length,10);
+ for(const l of ls.filter(l=>l.drills)){
+   ev(lean?`openLesson("${l.id}")`:'openModule("M6")');
+   for(const c of l.drills)assert(ev('root.innerHTML').includes(c.title));
+ }
+ assert.equal(qs.filter(q=>q.id.startsWith("Transfer-")).length,10);
  for(const p of (lean?['Home','Courses','Practice','Exams','Labs','Cards','Formulas','History','Sources']:['Home','Syllabus','Practice','Mock exam','Flashcards','History','Sources']))ev('show("'+p+'")');
  ev(lean?'D.lessons.forEach(l=>{openLesson(l.id);assert(root.innerHTML.includes("Cas de synthèse"))})':'modules().forEach(m=>{openModule(m.id);assert(root.innerHTML.includes("Decision exercise"))})');
  if(lean)ev('Object.values(calcDefs).forEach(c=>assert(c.run(Object.fromEntries(c.fields.map(([k,t,v])=>[k,v])))))');

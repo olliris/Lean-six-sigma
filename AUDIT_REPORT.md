@@ -2,6 +2,14 @@
 
 **Validation partielle.** La correspondance avec les programmes situe les notions et les exercices. Elle ne démontre ni l’équivalence de difficulté ni la réussite à l’examen. Révision initiale 2f2ee300c452cb242b2e670e1172742155180bf8.
 
+## Deuxième passe · v2.2
+
+431 → 441 QCM. 13 anciens QCM révisés et 10 nouveaux calculs Green. 273 corrections par choix ou communes pour les questions binaires. 253/441 réponses correctes parmi les plus longues, égalités incluses. Les chiffres ci-dessous décrivent la première passe.
+
+Dix études supplémentaires accessibles par la recherche du cours. M09 couvre l’accord, A06 les carrés moyens, A07 les rangs indépendants, bloqués et appariés, A08 les effectifs attendus, I04 la prévision, I05 Box-Cox et C06 les deux cartes à mémoire. Chaque étude renvoie à une lecture. Les données et variantes sont fictives. Les exercices de calcul avancés sont réservés au niveau Green dans les examens. Les statuts P restent prudents, en particulier pour les ex æquo, les données manquantes, le choix de λ, Mood et le calibrage des cartes.
+
+Tests de cette passe avec Node sur DOM simulé et Python. Vérification des dix nouveaux résultats de QCM, affichage des études et régression des simulations. Aucun essai physique iOS. Les anciennes tentatives gardent leurs indices, mais leur correction affiche le texte révisé.
+
 ## Lacunes et interventions
 
 - 54 → 62 chapitres, 342 → 431 questions, 63 → 111 cartes, 34 → 42 formules. Conservation des huit ateliers et des huit calculateurs. Les anciens identifiants et les positions des réponses correctes restent stables. Les historiques réaffichent les textes actuels.
