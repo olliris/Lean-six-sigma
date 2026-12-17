@@ -2,11 +2,15 @@
 
 Site d'apprentissage autonome en français. Aucune dépendance externe ni compte utilisateur. Les exemples sont fictifs, les QCM originaux ; il ne s'agit pas d'une formation accréditée ni d'une banque d'examen officielle.
 
+[Audit, matrices et tests](AUDIT_REPORT.md) · [Notes](study_notes.md)
+
 ## Contenu
-- 54 chapitres avec théorie, exemples et exercices corrigés.
-- 342 questions et 54 cas de synthèse corrigés en complément des exercices initiaux.
-- 8 ateliers approfondis, 63 cartes de vocabulaire, 34 formules et 8 calculateurs.
+
+- 62 chapitres avec théorie, exemples et exercices corrigés.
+- 431 questions et 62 cas de synthèse corrigés en complément des exercices initiaux.
+- 8 ateliers approfondis, 111 cartes de vocabulaire, 42 formules et 8 calculateurs.
 - Progression locale, favoris, questions ratées, historique, export/import JSON.
+- CSSC standard Yellow et Green, ASQ Yellow CBT et Green CBT, PeopleCert IASSC Yellow et Green. Les quatre points par réponse CSSC sont une convention de simulation.
 - Examens blancs IASSC Yellow (60, 120 min), Green (100, 180 min) et entraînement de type ASQ Green (100 notées + 10 non notées, 258 min). Questions en français ; l'examen ASQ Green réel est en anglais et son score est calculé selon les règles de l'organisme. Le mode ASQ du site fournit un score brut, pas un verdict de certification.
 - Jeu CSV synthétique pour travailler le nettoyage, les comparaisons avant/après, les effets de mix et les tableaux de bord. Ce jeu est un exercice indépendant ; ses données ne représentent pas un employeur réel ni nécessairement les chiffres de tous les ateliers.
 

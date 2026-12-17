@@ -1,0 +1,76 @@
+"""Recompute the original quantitative series from numbers in the prompts."""
+from pathlib import Path
+import json,re,statistics as st
+from math import ceil,sqrt,hypot,prod
+def expected(j,v):
+ a,b,c,d,e,f=(v+[0]*6)[:6]
+ if j<136:return 1e6*c/(a*b)
+ if j<142:return a*b*c/1e4
+ if j<152:return a/b
+ if j<157:return a*b*c/60
+ if j<163:return st.stdev(v[:3])
+ if j<169:return st.mean(v)
+ if j<180:return a*b/100
+ if j<185:return ceil((a*c/b)**2)
+ if j<190:return a*b*c
+ if j<195:return b-a
+ if j<200:return hypot(a,b)
+ if j<208:return min(c-a,b-c)/(3*d)
+ if j<214:return (b-a)/(6*c)
+ if j<219:return 100*a/b
+ if j<224:return b/sqrt(a)
+ if j<230:return (b-e)*sqrt(a)/c
+ if j<235:return (c/(a-1))/(d/(b-a))
+ if j<240:return b*c/a
+ if j<245:return (a-b)*100/a
+ if j<250:return ceil(a*b*(1+c/100)/d)
+ if j<255:return a*b*c/1e4
+ if j<260:return a+b*c
+ if j<264:return 2**a*b
+ if j<269:return a+b*c
+ if j<274:return b+c*e
+ if j<279:return a+3*sqrt(a*(100-a)/b)
+ if j<284:return a+c*(b-a)
+ return a/b
+qs=json.loads(Path(__file__).with_name('course.json').read_text())['questions']
+def nums(s):return [float(x.replace(',','.')) for x in re.findall(r'\d+(?:,\d+)?',s.replace('\u202f',''))]
+for j in range(128,289):
+ q=next(q for q in qs if q['id']==f'LSS-{j:03}')
+ v=nums(q['stem'])
+ z=expected(j,v)
+ eps=.50001*10**(- (0 if j<136 or 180<=j<190 or 245<=j<250 or 260<=j<264 else 3 if 195<=j<200 or 269<=j<274 else 2))
+ hits=[i for i,o in enumerate(q['options']) if abs(nums(o)[0]-z)<eps and not o.startswith(('-','−'))]
+ assert hits==[q["answer"]], (j,z,v,q["options"],q["answer"])
+print('161 calculations')
+cases={'D04':100*10/120,'D05':5*(3+9),'D08':12/(100*4),'D09':30*8+10*50,'D10':140*60/420,'D12':3+max(6,4+3)+2,'M02':3/6*100,'M03':sum(t-5 for t in [2,4,4,6,9]),'M04':10*.1*.9,'M05':round(100*20/(36+20)),'M08':(5-1)/(90-10),'M09':round(100*6*sqrt(5)/30,1),'M10':10/(3*4),'M11':(1-.05**.001)*100,'M12':8*7*6,'A02':12/sqrt(144),'A03':100-80,'A05':3/(8/4),'A06':round(100*48/84,1),'A08':100-36/2,'A09':(90+80-85-70)/2,'A10':5/20,'A11':.1+.2,'I01':.8*(4-3)+.2*(2-5),'I02':ceil(36*15/60*1.2/5),'I03':336/420*100,'I04':st.correlation([1,2,3],[2,4,3]),'I06':(10+24-14-12)/4,'I07':14-20,'C03':25-1,'C04':next(t for t in [8.6,8.4,4.1,.3] if t>2.114*4),'C05':min([50,150],key=lambda n:sqrt(.07*.93/n)),'C06':max(0,2+7-10-.5),'C07':18*(1500-500)-12000,'C08':100*12/192,'C10':max(1,3,20)}
+vals={'Case-'+k:v for k,v in cases.items()}
+from math import exp
+for q,v in zip([q for q in qs if q['id'].startswith('Field-') and q['id'].endswith(('-2','-3')) and len(q['options'])==4],[100*(72+68-76)/80,100*30/50,None,100*exp(-.2),100*.9**3*.1,6-1,(-2+5)/3,1+4+5-6,2/2**7,.03/sqrt(.09/400),12-(8+2*3),100*(1.2-1),.75*12+.25*20,2+3*sqrt(2/8)],strict=True):
+ if v!=None:vals[q['id']]=v
+for k,z in vals.items():
+ q=next(q for q in qs if q['id']==k)
+ s=q['options'][q['answer']].replace('−','-').replace(' ','').replace(',','.')
+ assert abs(float(re.search(r'-?[0-9]+(?:\.[0-9]+)?',s)[0])-z)<.00501,(k,s,z)
+print(len(vals),'additional numeric answer checks')
+# Principal numeric results of labs 1–8.
+assert 90-500*.07==55
+pe=.8*.84+.2*.16
+assert round((.88-pe)/(1-pe),3)==.595
+assert round(1/(6*hypot(.14,.15)),3)==.812
+x=[-4,-2,-5,-1,-3,-2,-4,-3,-5,-1]
+assert round(st.mean(x)*sqrt(10)/st.stdev(x),3)==-6.364
+assert round(.12/sqrt(.12*.88/100),2)==3.69
+assert [(14+8-20-18)/2,(18+8-20-14)/2,(20+8-14-18)/2]==[-8,-4,-2]
+assert round(.08+3*sqrt(.08*.92/100),4)==.1614
+assert 88*.25*12*60-2000==13840
+print('8 lab checkpoints')
+# Balanced additive Gage R&R, constructed from the raw readings in M09.
+cells=[[[9,11],[11,13]],[[19,21],[21,23]],[[29,31],[31,33]]]
+grand=st.mean(v for part in cells for op in part for v in op)
+parts=[st.mean(sum(part,[])) for part in cells]
+ops=[st.mean(v for part in cells for v in part[j]) for j in range(2)]
+ms=sum((v-parts[i]-ops[j]+grand)**2 for i,part in enumerate(cells) for j,op in enumerate(part) for v in op)/8
+opvar=(6*sum((v-grand)**2 for v in ops)-ms)/6
+partvar=(4*sum((v-grand)**2 for v in parts)/2-ms)/4
+assert (ms,opvar,partvar)==(1.5,1.75,99.625)
+print('GRR',100*sqrt((ms+opvar)/(ms+opvar+partvar)),20*sqrt(ms+opvar),40*sqrt(ms+opvar))
