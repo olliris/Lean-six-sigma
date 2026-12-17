@@ -1,0 +1,254 @@
+ordinal,scope,chapter,theme,candidate_lessons,evidence,question,review
+B001,Y+G,1,Décider sur preuve,D01,D01 §1,Trace-C1-B,reviewed
+B002,Y+G,1,Intuition et limites,D01,D01 §1,Trace-C1-B,reviewed
+B003,Y+G,1,Essai contrôlé,D01,D01 §1,Trace-C1-B,reviewed
+B004,Y+G,1,Échelle sigma,D01,D01 §2,Trace-C1-J,reviewed
+B005,Y+G,1,Impact du volume,D01,D01 §2,Trace-C1-C,reviewed
+B006,Y+G,1,Conversion,D01,D01 §2,Trace-C1-A,reviewed
+B007,Y+G,1,Choix des priorités,D01,D01 §3,Trace-C1-E,reviewed
+B008,Y+G,1,Principes,D01,D01 §4,Trace-C1-I,reviewed
+B009,Y+G,1,Besoins clients,D01,D01 §3,Trace-C1-H,reviewed
+B010,Y+G,1,Flux de valeur,D01,D01 §4,Trace-C1-F,reviewed
+B011,Y+G,1,Amélioration continue,D01,D01 §4,Trace-C1-I,reviewed
+B012,Y+G,1,Dispersion,D01,D01 §4,Field-D01-2,reviewed
+B013,Y+G,1,Étapes inutiles,D01,D01 §4,Trace-C1-F,reviewed
+B014,Y+G,1,Transfert de compétence,D01,D01 §4,Trace-C1-D,reviewed
+B015,Y+G,1,Surveillance,D01,D01 §4,Trace-C1-D,reviewed
+B016,Y+G,1,Obstacles,D01,D01 §4,Trace-C1-G,reviewed
+B017,Y+G,1,Soutien,D01,D01 §4,Trace-C1-G,reviewed
+B018,Y+G,1,Moyens,D01,D01 §4,Trace-C1-G,reviewed
+B019,Y+G,1,Exécution,D01,D01 §4,Trace-C1-G,reviewed
+B020,Y+G,1,Données accessibles,D01,D01 §1,Trace-C1-G,reviewed
+B021,Y+G,1,Transposition aux services,D01,D01 §4,Trace-C1-H,reviewed
+B022,Y+G,2,Origines des cartes de contrôle,D13,,,pending
+B023,Y+G,2,Système Toyota,D13,,,pending
+B024,Y+G,2,Réduction des défauts chez Motorola,D13,,,pending
+B025,Y+G,2,Déploiements industriels internationaux,D13,,,pending
+B026,Y+G,2,Diffusion des démarches,D13,,,pending
+B027,Y+G,2,Missions sur le terrain,D07,,,pending
+B028,Y+G,2,Responsabilité selon la ceinture,D07,,,pending
+B029,Y+G,2,Sensibilisation initiale,D07,,,pending
+B030,Y+G,2,Contribution Yellow,D07,,,pending
+B031,Y+G,2,Conduite Green,D07,,,pending
+B032,Y+G,2,Encadrement Black,D07,,,pending
+B033,Y+G,2,Mentorat Master Black,D07,,,pending
+B034,Y+G,2,Distinguer les certifications,D07,,,pending
+B035,Y+G,3,Comparer les démarches,D13,,,pending
+B036,Y+G,3,Optimisation Lean,D13,,,pending
+B037,Y+G,3,Qualité totale,D13,,,pending
+B038,Y+G,3,Refonte radicale,D13,,,pending
+B039,Y+G,3,Niveaux Rummler-Brache,D13,,,pending
+B040,Y+G,3,Cycle Scrum,D13,,,pending
+B041,Y+G,3,Expérience client,D13,,,pending
+B042,Y+G,3,Approche JumpStart,D13,,,pending
+B043,Y+G,3,Critères de choix,D01,,,pending
+B044,Y+G,3,Causes incertaines,D01,,,pending
+B045,Y+G,3,Périmètre flou,D01,,,pending
+B046,Y+G,3,Dépendances complexes,D01,,,pending
+B047,Y+G,3,Pertes liées au procédé,D01,,,pending
+B048,Y+G,5,Repérer les sept pertes,D02,,,pending
+B049,Y+G,5,Produire trop tôt,D02,,,pending
+B050,Y+G,5,Corriger et refaire,D02,,,pending
+B051,Y+G,5,Immobiliser du stock,D02,,,pending
+B052,Y+G,5,Déplacements humains,D02,,,pending
+B053,Y+G,5,Transports entre opérations,D02,,,pending
+B054,Y+G,5,Travail superflu,D02,,,pending
+B055,Y+G,5,Files et blocages,D02,,,pending
+B056,Y+G,5,Autres ressources gaspillées,D02,,,pending
+B057,Y+G,5,Compétences inexploitées,D02,,,pending
+B058,Y+G,5,Suggestions perdues,D02,,,pending
+B059,Y+G,5,Trésorerie immobilisée,D02,,,pending
+B060,Y+G,5,Classer les tâches sans valeur,D02,,,pending
+B061,Y+G,5,Contraintes nécessaires,D02,,,pending
+B062,Y+G,5,Activités supprimables,D02,,,pending
+B063,Y+G,5,Organisation du poste,D03,,,pending
+B064,Y+G,5,Écarter le superflu,D03,,,pending
+B065,Y+G,5,Ranger par usage,D03,,,pending
+B066,Y+G,5,Nettoyer et inspecter,D03,,,pending
+B067,Y+G,5,Fixer la pratique,D03,,,pending
+B068,Y+G,5,Ancrer les habitudes,D03,,,pending
+B069,Y+G,5,Réapprovisionner au besoin,I02,,,pending
+B070,Y+G,5,Combiner Lean et qualité,I02,,,pending
+B071,Y+G,6,Lire une dispersion,M03,,,pending
+B072,Y+G,6,Concentration des pertes,D09,,,pending
+B073,Y+G,6,Pareto dans un tableur,D09,,,pending
+B074,Y+G,6,Recueillir les attentes,D05,,,pending
+B075,Y+G,6,Planifier les entretiens,D05,,,pending
+B076,Y+G,6,Choisir le canal,D05,,,pending
+B077,Y+G,6,Interpréter les réponses ordinales,D05,,,pending
+B078,Y+G,6,Choix du dénominateur,D08,,,pending
+B079,Y+G,6,Défauts par million,D08,,,pending
+B080,Y+G,6,Défauts par unité,D08,,,pending
+B081,Y+G,6,Réussite sans reprise,D08,,,pending
+B082,Y+G,6,Rendement sur plusieurs étapes,D08,,,pending
+B083,Y+G,7,Modéliser les facteurs de Y,D01,,,pending
+B084,Y+G,7,Remonter la chaîne causale,M06,,,pending
+B085,Y+G,7,Limites des pourquoi,M06,,,pending
+B086,Y+G,7,Animer un questionnement,M06,,,pending
+B087,Y+G,7,Délimiter le problème,D06,,,pending
+B088,Y+G,7,Reconnaître un constat étayé,D06,,,pending
+B089,Y+G,7,Repérer le biais de solution,D06,,,pending
+B090,Y+G,7,Rédiger un écart,D06,,,pending
+B091,Y+G,7,Transformer un écart en cible,D06,,,pending
+B092,Y+G,8,Borner le flux,D04,,,pending
+B093,Y+G,8,Niveaux de description,D04,,,pending
+B094,Y+G,8,Séquence réelle,D04,,,pending
+B095,Y+G,8,Temps opératoire,D04,,,pending
+B096,Y+G,8,Dépendances,D04,,,pending
+B097,Y+G,8,Affectation des moyens,D04,,,pending
+B098,Y+G,8,Éléments d’une carte,D04,,,pending
+B099,Y+G,8,Ressources entrantes,D04,,,pending
+B100,Y+G,8,Livrables,D04,,,pending
+B101,Y+G,8,Déclencheurs,D04,,,pending
+B102,Y+G,8,Opérations,D04,,,pending
+B103,Y+G,8,Embranchements,D04,,,pending
+B104,Y+G,8,Liens entre éléments,D04,,,pending
+B105,Y+G,8,Responsable transversal,D07,,,pending
+B106,Y+G,8,Pouvoir de décision,D07,,,pending
+B107,Y+G,8,Traces du processus,M01,,,pending
+B108,Y+G,8,Périmètre SIPOC,D04,,,pending
+B109,Y+G,8,Utilité de la vue globale,D04,,,pending
+B110,Y+G,8,Construire la carte,D04,,,pending
+B111,Y+G,8,Atelier collectif,D04,,,pending
+B112,Y+G,8,Comparer des cartes,D04,,,pending
+B113,Y+G,8,Processus d’entreprise,D04,,,pending
+B114,Y+G,8,Flux numérique,D04,,,pending
+B115,Y+G,8,Moyens facilitateurs,D04,,,pending
+B116,Y+G,8,Exercice de cartographie,D04,,,pending
+B117,Y+G,9,Exigences critiques,D05,,,pending
+B118,Y+G,9,Prioriser les attentes,D05,,,pending
+B119,Y+G,9,Arbre de traduction CTQ,D05,,,pending
+B120,Y+G,9,Distinguer qualité et non-qualité,D09,,,pending
+B121,Y+G,9,Types de défaillance,D09,,,pending
+B122,Y+G,9,Chiffrer les reprises,D09,,,pending
+B123,Y+G,9,Prévention et détection,D09,,,pending
+B124,Y+G,9,Additionner les postes,D09,,,pending
+B125,Y+G,9,Effet des projets,D09,,,pending
+B126,Y+G,9,Piloter les arbitrages,D09,,,pending
+B127,Y+G,9,Conséquences commerciales,D09,,,pending
+B128,Y+G,10,Limiter les projets en cours,D06,,,pending
+B129,Y+G,10,Arbitrage du portefeuille,D06,,,pending
+B130,Y+G,10,Faisabilité,D06,,,pending
+B131,Y+G,10,Choisir localement,D06,,,pending
+B132,Y+G,10,Exercice de sélection,D06,,,pending
+B133,Y+G,11,Réunir les métiers,D07,,,pending
+B134,Y+G,11,Délégations de l’équipe,D07,,,pending
+B135,Y+G,11,Ordonnancement,D12,,,pending
+B136,Y+G,11,Découpage par phase,D12,,,pending
+B137,Y+G,11,Calcul du chemin critique,D12,,,pending
+B138,Y+G,11,Revue de jalon,D12,,,pending
+B139,Y+G,11,Budget du projet,D12,,,pending
+B140,Y+G,11,Critères de réussite,D06,,,pending
+B141,Y+G,12,Améliorer ou concevoir,D01,,,pending
+B142,Y+G,12,Accord sur le problème,D01,,,pending
+B143,Y+G,12,État initial,D01,,,pending
+B144,Y+G,12,Mécanisme causal,D01,,,pending
+B145,Y+G,12,Essai du changement,D01,,,pending
+B146,Y+G,12,Maintien du gain,D01,,,pending
+B147,Y+G,12,Conception,D01,,,pending
+B148,Y+G,12,Vérification du besoin,D01,,,pending
+B149,Y+G,12,Fractionnement en projets,D01,,,pending
+B150,G,13,Construire la charte,D06,,,pending
+B151,G,13,Gabarit commun,D06,,,pending
+B152,G,13,Contenu indispensable,D06,,,pending
+B153,G,13,Vérifier la cohérence,D06,,,pending
+B154,G,13,Règles de collaboration,D07,,,pending
+B155,G,13,Outils de cadrage,D07,,,pending
+B156,G,13,Influence des acteurs,D07,,,pending
+B157,G,13,Frontières du projet,D06,,,pending
+B158,G,13,Contraste est / n’est pas,D06,,,pending
+B159,G,13,Passage en mesure,D06,,,pending
+B160,G,14,Risques de défaillance,M07,,,pending
+B161,G,14,Protocole de collecte,M01,,,pending
+B162,G,14,Comptages ou grandeurs,M02,,,pending
+B163,G,14,Échelles de mesure,M02,,,pending
+B164,G,14,Pertinence de l’instrument,M08,,,pending
+B165,G,14,Variation des opérateurs et répétitions,M09,,,pending
+B166,G,14,Exécution du relevé,M01,,,pending
+B167,G,14,Performance de référence,M11,,,pending
+B168,G,14,Passage en analyse,M11,,,pending
+B169,G,15,Recherche de causes,M06,,,pending
+B170,G,15,Arborescence d’Ishikawa,M06,,,pending
+B171,G,15,Plan de confirmation,M06,,,pending
+B172,G,15,Lecture graphique,A01,,,pending
+B173,G,15,Preuve statistique,A10,,,pending
+B174,G,15,Passage en amélioration,A10,,,pending
+B175,G,16,Classement multicritère,I01,,,pending
+B176,G,16,Comparer coûts et gains,D09,,,pending
+B177,G,16,Prototype opérationnel,I07,,,pending
+B178,G,16,Déploiement,I07,,,pending
+B179,G,16,Procédures,I07,,,pending
+B180,G,16,Apprentissage des gestes,I07,,,pending
+B181,G,16,Passage au propriétaire,I07,,,pending
+B182,G,16,Passage au contrôle,I07,,,pending
+B183,G,17,Actualisation du risque résiduel,M07,,,pending
+B184,G,17,Consignes de surveillance,C07,,,pending
+B185,G,17,Signaux visuels,C09,,,pending
+B186,G,17,Lecture des cartes,C02,,,pending
+B187,G,17,Stabilité et aptitude,M10,,,pending
+B188,G,17,Retour d’expérience,C07,,,pending
+B189,G,17,Clôture du projet,C07,,,pending
+B190,G,18,Choix de représentation,M02,,,pending
+B191,G,18,Comparer des catégories,M02,,,pending
+B192,G,18,Parts d’un total,M02,,,pending
+B193,G,18,Nuage de points,M02,,,pending
+B194,G,18,Limites des moyennes à la main,C04,,,pending
+B195,G,18,Modules complémentaires du tableur,M02,,,pending
+B196,G,19,Choix d’une loi,M04,,,pending
+B197,G,19,Probabilités appliquées,M04,,,pending
+B198,G,19,Distribution par classes,M02,,,pending
+B199,G,19,Histogramme sur tableur,M02,,,pending
+B200,G,19,Modèle gaussien,M04,,,pending
+B201,G,19,Ajustement par classes,A13,,,pending
+B202,G,19,Lecture des aires normales,M04,,,pending
+B203,G,20,Association,A09,,,pending
+B204,G,20,Intensité et sens,A09,,,pending
+B205,G,20,Deux calculs sur tableur,A09,,,pending
+B206,G,20,Droite de prédiction,I04,,,pending
+B207,G,20,Sortie de régression,I04,,,pending
+B208,G,20,Interprétation métier,I04,,,pending
+B209,G,21,Référence normale,M04,,,pending
+B210,G,21,Variables continues asymétriques,M04,,,pending
+B211,G,21,Durée lognormale,M14,,,pending
+B212,G,21,Durée Weibull,M14,,,pending
+B213,G,21,Autres lois continues,M14,,,pending
+B214,G,21,Comptage discret,M04,,,pending
+B215,G,21,Succès sur essais,M04,,,pending
+B216,G,21,Occurrences dans le temps,M04,,,pending
+B217,G,21,Autres modèles discrets,M15,,,pending
+B218,G,21,Choisir selon le mécanisme,M15,,,pending
+B219,G,22,Logique de décision,A03,,,pending
+B220,G,22,Arbre de choix,A04,,,pending
+B221,G,22,Comparer des fréquences,A08,,,pending
+B222,G,22,Mesures normales,A05,,,pending
+B223,G,22,Approches par rangs,A07,,,pending
+B224,G,22,Utilité du test,A03,,,pending
+B225,G,22,Séquence de calcul,A03,,,pending
+B226,G,22,Étude guidée,A03,,,pending
+B227,G,22,Usage selon la phase,A03,,,pending
+B228,G,22,Vocabulaire de décision,A03,,,pending
+B229,G,23,Deux risques d’erreur,A03,,,pending
+B230,G,23,Paramètres de dimensionnement,M05,,,pending
+B231,G,23,Choix des hypothèses,M05,,,pending
+B232,G,23,Adapter le calcul au plan,M05,,,pending
+B233,G,23,Interpréter une sortie de puissance,M05,,,pending
+B234,G,23,Moyenne unique,M05,,,pending
+B235,G,23,Proportion unique,M05,,,pending
+B236,G,23,Deux moyennes,M05,,,pending
+B237,G,23,Échantillon aléatoire,M05,,,pending
+B238,G,24,Sélection de carte,C06,,,pending
+B239,G,24,Configuration logicielle,C06,,,pending
+B240,G,24,Moyenne et dispersion,C04,,,pending
+B241,G,24,Mesures isolées,C03,,,pending
+B242,G,24,Proportion défaillante,C05,,,pending
+B243,G,24,Diagnostiquer un signal,C02,,,pending
+B244,G,24,Origine de la variation,C02,,,pending
+B245,G,24,Cartes complémentaires,C06,,,pending
+B246,G,25,Risques de communication,C07,,,pending
+B247,G,25,Justifier les chiffres,C07,,,pending
+B248,G,25,Synthèse pour décideur,C07,,,pending
+B249,G,25,Public concerné,C07,,,pending
+B250,G,25,Récit et graphique,C07,,,pending
+B251,G,25,Hiérarchie des messages,C07,,,pending
+B252,G,25,Limites des outils,C07,,,pending
+B253,G,25,Préserver le problème initial,C07,,,pending

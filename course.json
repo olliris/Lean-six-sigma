@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "updated": "2026-12-17",
   "language": "fr",
   "notice": "Formation indépendante non agréée ; exemples et QCM originaux, données fictives. Ne remplace pas un cours certifiant ni la documentation officielle. Toute modification d'un processus de sécurité exige les autorisations et validations applicables.",
@@ -55,6 +55,54 @@
       ],
       "book": [
         {
+          "title": "1 · Transformer une intuition en décision vérifiable",
+          "body": [
+            "Le responsable du magasin pense que le lecteur RFID réduira les erreurs. Commence par formuler ce qui pourrait lui donner tort. Si les erreurs viennent du lien entre un article et son emplacement, un lecteur plus rapide pourrait propager la mauvaise référence. L’expérience du magasinier suggère un mécanisme. Les données permettent de le mettre à l’épreuve.",
+            "Définis l’unité avant le pilote. Ici, une ligne préparée pour un ordre de travail (work order) compte une seule fois. La référence attendue est celle validée à la préparation. Une substitution autorisée et tracée est conforme. Un article erroné reste un défaut même si le contrôle final le récupère. Consigne aussi les reprises et les retards pour éviter de déplacer le problème.",
+            "Un test bêta expose un petit groupe au changement. Sa taille limite les conséquences, mais ne garantit pas une comparaison équitable. Si les volontaires du matin traitent les commandes simples et que la nuit sert de témoin, technologie, expérience et complexité se confondent. Compare les deux méthodes dans chaque catégorie, répartis aléatoirement les lots si c’est possible et vérifie que les opérateurs ne mélangent pas les méthodes. Prévois le retour au processus antérieur."
+          ],
+          "ref": "CSSC Green v2.0, ch. 1, p. 1–3 et 10–11",
+          "ask": "Le pilote affiche 4 erreurs sur 800 lignes contre 6 sur 600 avant. Faut-il généraliser ?",
+          "answer": "4 ÷ 800 = 0,005, soit 0,5 %. Avant, 6 ÷ 600 = 0,01, soit 1 %. Écart observé de −0,5 point et baisse relative de (1 − 0,5) ÷ 1 = 50 %. Dix erreurs en tout et deux périodes différentes laissent de l’incertitude. Vérifie la composition des lots, les délais et la qualité du relevé. Décide du complément d’essai selon le risque et le gain minimal utile.",
+          "order": 0.0
+        },
+        {
+          "title": "2 · Lire les tables sigma et détecter un arrondi trompeur",
+          "body": [
+            "Sigma désigne aussi bien une démarche de progrès qu’une échelle de performance. L’écart type σ mesure une dispersion dans les unités de la variable. Un niveau sigma converti à partir d’un taux est un indice sans unité. Utilise la convention annoncée dans l’énoncé. Le décalage de 1,5 est une convention de conversion du manuel. Il ne prouve aucune dérive réelle du processus étudié.",
+            "Soit N le nombre d’unités, k le nombre constant de possibilités de défaut par unité, D le nombre de possibilités défaillantes. Le total O vaut N × k. Le rendement par opportunité est Y = (O − D) ÷ O. Les défauts par million d’opportunités valent DPMO = (D ÷ O) × 1 000 000. Compte chaque possibilité au plus une fois. Lorsque les unités ont des exigences différentes, additionne leurs possibilités réelles et vérifie si le mélange reste comparable.",
+            "Sur 1 000 courriers, 5 erreurs de destinataire donnent 5 ÷ 1 000 = 0,005. Avec une occasion par courrier, Y = 0,995 et DPMO = 5 000. Sur 150 000 courriers comparables, l’estimation est 150 000 × 0,005 = 750 erreurs. Elle dépend de la représentativité de l’échantillon. Contrôle la ligne 4,1 de la table. Le rendement imprimé de 99,534 % donne (1 − 0,99534) × 1 000 000 = 4 660 DPMO. La cellule indique 4 550, ce qui correspondrait à 99,545 %. La loi normale avec décalage donne environ 4 661 DPMO à 4,1 sigma. L’encadrement reste valide puisque 5 000 se situe entre 6 210 et 4 660, soit entre 4,0 et 4,1 sigma. Pour affiner, le quantile normal Φ⁻¹(0,995) vaut environ 2,576. Ajoute 1,5 pour obtenir 4,076. Avec zéro défaut observé, cette inversion à la borne ne donne aucune estimation finie fiable."
+          ],
+          "ref": "CSSC Green v2.0, ch. 1, p. 3–5 · complément de calcul",
+          "ask": "La page 3 rapproche 233 défauts par million et 99,97 % de réussite. Refais les deux calculs sur 51,4 millions d’occasions.",
+          "answer": "À 233 par million, on attend 51,4 × 233 = 11 976,2 défauts. Le rendement exact correspondant est 100 × (1 − 233 ÷ 1 000 000) = 99,9767 %, soit 99,98 % au centième. Pris littéralement, 99,97 % donne 0,03 % d’échecs, donc 300 par million et 15 420 défauts. Conserve le taux en DPMO jusqu’au résultat final. Ces volumes illustrent une hypothèse, sans mesurer la performance réelle d’un secteur.",
+          "order": 0.1
+        },
+        {
+          "title": "3 · Quel projet mérite les ressources disponibles ?",
+          "body": [
+            "Une équipe peut améliorer l’aspect des étiquettes ou fiabiliser la préparation des pièces. Commence par exclure les options qui contreviennent aux exigences applicables. Puis établis la voix du client (voice of the customer) par observation et entretien. « Je veux la pièce au premier passage » devient une mesure contrôlable, le pourcentage de commandes servies intégralement lors du premier retrait. Teste avec des usagers si elle correspond réellement à leur besoin.",
+            "Pour des défauts comparables, multiplie le volume exposé par le taux puis par le coût moyen d’un défaut. Sur 36,8 millions d’occasions à 233 DPMO, 36,8 × 233 = 8 574,4 défauts attendus. À 35 dollars chacun, le coût attendu atteint 300 104 dollars. À 3,4 DPMO, le même calcul donne 125,12 défauts et 4 379,20 dollars. Le gain brut attendu atteint 295 724,80 dollars. Les fractions sont des moyennes attendues. Déduis encore le déploiement, la formation et le maintien du changement.",
+            "Le client souhaite aussi moins de retards. Pour comparer deux projets, retiens les pertes évitables sur un même horizon, le délai de mise en service et les effets sur les autres équipes. Une obligation ou une conséquence grave peut imposer une action même quand les coûts moyens paraissent faibles."
+          ],
+          "ref": "CSSC Green v2.0, ch. 1, p. 4–7",
+          "ask": "Sur dix semaines, A éliminerait 60 % de 1 000 € de pertes par semaine pour 5 500 €. B éliminerait 50 % de 500 € par semaine pour 800 €. Les deux démarrent immédiatement. Lequel maximise le gain net ?",
+          "answer": "A évite 10 × 1 000 × 0,60 = 6 000 €, soit 500 € nets. B évite 10 × 500 × 0,50 = 2 500 €, soit 1 700 € nets. B gagne sur cet horizon. À 20 semaines A donnerait 6 500 € et B 4 200 €. L’horizon modifie la décision. Ces scénarios supposent des gains constants et aucune charge supplémentaire.",
+          "order": 0.2
+        },
+        {
+          "title": "4 · Passer du pilote à une pratique durable",
+          "body": [
+            "Trace la chaîne de valeur (value stream) en remontant du retrait de la pièce vers la réception, le stockage et la commande. Ajoute les signaux d’information, les attentes, les fournisseurs et les personnes. La carte (value stream map) aide à localiser les transferts inutiles. Si le technicien attend une validation déjà enregistrée, mesure l’attente et recherche la raison de cette double saisie avant de la retirer.",
+            "Des retraits de 4, 4 et 4 minutes et de 1, 4 et 7 minutes ont la même moyenne de 4 minutes. Avec une exigence de 5 minutes maximum, la deuxième série échoue une fois. Une consigne commune peut réduire la variation évitable. Trois observations ne permettent pas de conclure à la stabilité statistique. Un processus stable peut être trop lent et un processus instable peut momentanément respecter la cible.",
+            "L’équipe projet prépare la consigne et entraîne le magasinier sur un cas normal puis sur une anomalie. Le propriétaire du processus vérifie la compétence par observation. Il définit qui examine les délais, à quelle fréquence, quelle anomalie déclenche une investigation et comment revenir en arrière. Après stabilisation, l’équipe revoit les priorités avec les utilisateurs. C’est la boucle d’amélioration continue."
+          ],
+          "ref": "CSSC Green v2.0, ch. 1, p. 7–11 · NIST/SEMATECH §6.1.6",
+          "ask": "Le sponsor s’absente, les opérateurs craignent une suppression de poste, l’expert manque de temps et les données de nuit sont inaccessibles. Comment redémarrer dans un service administratif ?",
+          "answer": "Obtiens un décideur délégué avec une date de revue. Fais définir les irritants par les opérateurs et clarifie les conséquences du changement. Réduis le périmètre à un flux réalisable avec un créneau réservé à l’expert. Demande un extrait autorisé et rapproche-le des dossiers réels. Si la nuit manque, limite explicitement la conclusion au jour. Dans un service, remplace la pièce par une demande, la reprise par un dossier retourné et la livraison par une réponse exploitable. Un premier succès local reste à confirmer ailleurs.",
+          "order": 0.3
+        },
+        {
           "title": "Fermer un DMADV et découper un projet trop vaste",
           "body": [
             "Verify revient aux besoins définis au départ. Pour une nouvelle station de retour, construis une matrice reliant chaque exigence, son critère, la méthode de test, la configuration, les observations et l’autorité d’acceptation. Distingue la conformité de la conception à ses spécifications et la réponse réelle au besoin sur le terrain.",
@@ -65,6 +113,44 @@
           "answer": "L’interface n’a pas satisfait le besoin de transaction unique. Traiter le défaut, réconcilier les effets en aval et refaire l’essai transversal avant l’acceptation concernée.",
           "order": 12
         }
+      ],
+      "outcomes": [
+        "B001 · Décider sur preuve",
+        "B002 · Intuition et limites",
+        "B003 · Essai contrôlé",
+        "B004 · Échelle sigma",
+        "B005 · Impact du volume",
+        "B006 · Conversion",
+        "B007 · Choix des priorités",
+        "B008 · Principes",
+        "B009 · Besoins clients",
+        "B010 · Flux de valeur",
+        "B011 · Amélioration continue",
+        "B012 · Dispersion",
+        "B013 · Étapes inutiles",
+        "B014 · Transfert de compétence",
+        "B015 · Surveillance",
+        "B016 · Obstacles",
+        "B017 · Soutien",
+        "B018 · Moyens",
+        "B019 · Exécution",
+        "B020 · Données accessibles",
+        "B021 · Transposition aux services",
+        "B043 · Critères de choix",
+        "B044 · Causes incertaines",
+        "B045 · Périmètre flou",
+        "B046 · Dépendances complexes",
+        "B047 · Pertes liées au procédé",
+        "B083 · Modéliser les facteurs de Y",
+        "B141 · Améliorer ou concevoir",
+        "B142 · Accord sur le problème",
+        "B143 · État initial",
+        "B144 · Mécanisme causal",
+        "B145 · Essai du changement",
+        "B146 · Maintien du gain",
+        "B147 · Conception",
+        "B148 · Vérification du besoin",
+        "B149 · Fractionnement en projets"
       ]
     },
     {
@@ -116,6 +202,23 @@
           "answer": "Comparer la demande pendant le délai réel de remplacement, la dispersion de ce délai et la couverture minimale du service. Réduire les causes du tampon avant de modifier le niveau autorisé.",
           "order": 5
         }
+      ],
+      "outcomes": [
+        "B048 · Repérer les sept pertes",
+        "B049 · Produire trop tôt",
+        "B050 · Corriger et refaire",
+        "B051 · Immobiliser du stock",
+        "B052 · Déplacements humains",
+        "B053 · Transports entre opérations",
+        "B054 · Travail superflu",
+        "B055 · Files et blocages",
+        "B056 · Autres ressources gaspillées",
+        "B057 · Compétences inexploitées",
+        "B058 · Suggestions perdues",
+        "B059 · Trésorerie immobilisée",
+        "B060 · Classer les tâches sans valeur",
+        "B061 · Contraintes nécessaires",
+        "B062 · Activités supprimables"
       ]
     },
     {
@@ -153,6 +256,14 @@
           "ask": "Le temps de recherche baisse mais les ruptures augmentent. Que revoir ?",
           "answer": "Chercher les stocks supprimés au tri, la consommation et les délais de réapprovisionnement. Réviser les niveaux autorisés et ajouter les ruptures au contrôle quotidien."
         }
+      ],
+      "outcomes": [
+        "B063 · Organisation du poste",
+        "B064 · Écarter le superflu",
+        "B065 · Ranger par usage",
+        "B066 · Nettoyer et inspecter",
+        "B067 · Fixer la pratique",
+        "B068 · Ancrer les habitudes"
       ]
     },
     {
@@ -220,6 +331,30 @@
           "answer": "Le délai entre l’événement et la mise à disposition de l’ordre. Distinguer attente de lancement, traitement et gestion des exceptions. La durée du calcul seul ne représente pas le délai utilisateur.",
           "order": 8
         }
+      ],
+      "outcomes": [
+        "B092 · Borner le flux",
+        "B093 · Niveaux de description",
+        "B094 · Séquence réelle",
+        "B095 · Temps opératoire",
+        "B096 · Dépendances",
+        "B097 · Affectation des moyens",
+        "B098 · Éléments d’une carte",
+        "B099 · Ressources entrantes",
+        "B100 · Livrables",
+        "B101 · Déclencheurs",
+        "B102 · Opérations",
+        "B103 · Embranchements",
+        "B104 · Liens entre éléments",
+        "B108 · Périmètre SIPOC",
+        "B109 · Utilité de la vue globale",
+        "B110 · Construire la carte",
+        "B111 · Atelier collectif",
+        "B112 · Comparer des cartes",
+        "B113 · Processus d’entreprise",
+        "B114 · Flux numérique",
+        "B115 · Moyens facilitateurs",
+        "B116 · Exercice de cartographie"
       ]
     },
     {
@@ -272,6 +407,15 @@
           "answer": "Entre 17 et 19 selon que les trois échecs concernent des kits différents ou le même. Vérifie les identifiants. Multiplier les trois taux supposerait une indépendance non établie.",
           "order": 6
         }
+      ],
+      "outcomes": [
+        "B074 · Recueillir les attentes",
+        "B075 · Planifier les entretiens",
+        "B076 · Choisir le canal",
+        "B077 · Interpréter les réponses ordinales",
+        "B117 · Exigences critiques",
+        "B118 · Prioriser les attentes",
+        "B119 · Arbre de traduction CTQ"
       ]
     },
     {
@@ -337,6 +481,26 @@
           "answer": "Le taux observé dans le sous-groupe est 12/200 = 6 %. La cause reste inconnue. Comparer les modes avec des appareils et des tâches comparables et documenter les différences de réseau.",
           "order": 7
         }
+      ],
+      "outcomes": [
+        "B087 · Délimiter le problème",
+        "B088 · Reconnaître un constat étayé",
+        "B089 · Repérer le biais de solution",
+        "B090 · Rédiger un écart",
+        "B091 · Transformer un écart en cible",
+        "B128 · Limiter les projets en cours",
+        "B129 · Arbitrage du portefeuille",
+        "B130 · Faisabilité",
+        "B131 · Choisir localement",
+        "B132 · Exercice de sélection",
+        "B140 · Critères de réussite",
+        "B150 · Construire la charte",
+        "B151 · Gabarit commun",
+        "B152 · Contenu indispensable",
+        "B153 · Vérifier la cohérence",
+        "B157 · Frontières du projet",
+        "B158 · Contraste est / n’est pas",
+        "B159 · Passage en mesure"
       ]
     },
     {
@@ -400,6 +564,23 @@
           "answer": "Préciser la population, le responsable, le délai, la tâche à démontrer, le contrôle d’autonomie et la mesure de récidive. Un compte rendu doit permettre à une personne absente de vérifier le résultat.",
           "order": 11
         }
+      ],
+      "outcomes": [
+        "B027 · Missions sur le terrain",
+        "B028 · Responsabilité selon la ceinture",
+        "B029 · Sensibilisation initiale",
+        "B030 · Contribution Yellow",
+        "B031 · Conduite Green",
+        "B032 · Encadrement Black",
+        "B033 · Mentorat Master Black",
+        "B034 · Distinguer les certifications",
+        "B105 · Responsable transversal",
+        "B106 · Pouvoir de décision",
+        "B133 · Réunir les métiers",
+        "B134 · Délégations de l’équipe",
+        "B154 · Règles de collaboration",
+        "B155 · Outils de cadrage",
+        "B156 · Influence des acteurs"
       ]
     },
     {
@@ -450,6 +631,13 @@
           "answer": "Le rendement par opportunité reste 98 %. Celui des kits tombe à 92 %. Le même DPMO peut donc accompagner un nombre différent de reprises.",
           "order": 1
         }
+      ],
+      "outcomes": [
+        "B078 · Choix du dénominateur",
+        "B079 · Défauts par million",
+        "B080 · Défauts par unité",
+        "B081 · Réussite sans reprise",
+        "B082 · Rendement sur plusieurs étapes"
       ]
     },
     {
@@ -502,6 +690,19 @@
           "answer": "Les défaillances diminuent de 0,20 × 3 000 = 600 CHF. Le coût total devient 4 500 − 600 + 400 = 4 300 CHF. Le gain net est 200 CHF, sous réserve de confirmer les montants réellement évités.",
           "order": 9
         }
+      ],
+      "outcomes": [
+        "B072 · Concentration des pertes",
+        "B073 · Pareto dans un tableur",
+        "B120 · Distinguer qualité et non-qualité",
+        "B121 · Types de défaillance",
+        "B122 · Chiffrer les reprises",
+        "B123 · Prévention et détection",
+        "B124 · Additionner les postes",
+        "B125 · Effet des projets",
+        "B126 · Piloter les arbitrages",
+        "B127 · Conséquences commerciales",
+        "B176 · Comparer coûts et gains"
       ]
     },
     {
@@ -613,6 +814,13 @@
           "ask": "La recette commence à la date prévue mais exclut le test hors ligne. Le jalon est-il acquis ?",
           "answer": "Seulement si les critères approuvés sont réellement satisfaits ou si une modification explicite et recevable a été autorisée. Une date seule ne suffit pas pour accepter le livrable."
         }
+      ],
+      "outcomes": [
+        "B135 · Ordonnancement",
+        "B136 · Découpage par phase",
+        "B137 · Calcul du chemin critique",
+        "B138 · Revue de jalon",
+        "B139 · Budget du projet"
       ]
     },
     {
@@ -666,6 +874,21 @@
           "answer": "Cartographier le parcours vécu, réunir utilisateurs et magasin pour formuler des hypothèses, mesurer les attentes, puis tester une évolution ciblée. Le nombre de versions livrées ne mesure pas la qualité du service.",
           "order": 3
         }
+      ],
+      "outcomes": [
+        "B022 · Origines des cartes de contrôle",
+        "B023 · Système Toyota",
+        "B024 · Réduction des défauts chez Motorola",
+        "B025 · Déploiements industriels internationaux",
+        "B026 · Diffusion des démarches",
+        "B035 · Comparer les démarches",
+        "B036 · Optimisation Lean",
+        "B037 · Qualité totale",
+        "B038 · Refonte radicale",
+        "B039 · Niveaux Rummler-Brache",
+        "B040 · Cycle Scrum",
+        "B041 · Expérience client",
+        "B042 · Approche JumpStart"
       ]
     },
     {
@@ -819,6 +1042,11 @@
           "answer": "Uniquement si zéro a été mesuré. Sinon conserve la date et signale la lacune. Un zéro inventé modifierait la position, les suites de points et l’impression visuelle.",
           "order": 14
         }
+      ],
+      "outcomes": [
+        "B107 · Traces du processus",
+        "B161 · Protocole de collecte",
+        "B166 · Exécution du relevé"
       ]
     },
     {
@@ -872,6 +1100,17 @@
           "answer": "Le taux sur les commandes est (8+16)/(100+400) = 24/500 = 4,8 %. Le résultat 6 % est la moyenne des deux taux avec poids identiques par dépôt. Annonce l’unité qui reçoit le poids.",
           "order": 18
         }
+      ],
+      "outcomes": [
+        "B162 · Comptages ou grandeurs",
+        "B163 · Échelles de mesure",
+        "B190 · Choix de représentation",
+        "B191 · Comparer des catégories",
+        "B192 · Parts d’un total",
+        "B193 · Nuage de points",
+        "B195 · Modules complémentaires du tableur",
+        "B198 · Distribution par classes",
+        "B199 · Histogramme sur tableur"
       ]
     },
     {
@@ -909,6 +1148,9 @@
           "ask": "Que change le remplacement du 9 par 29 ?",
           "answer": "La somme augmente de 20. La moyenne passe à 45/5 = 9. La médiane reste 4. Vérifier la valeur extrême avant toute exclusion et examiner la queue de distribution si elle affecte le service."
         }
+      ],
+      "outcomes": [
+        "B071 · Lire une dispersion"
       ]
     },
     {
@@ -947,6 +1189,17 @@
           "ask": "Des délais positifs sont très dissymétriques. Peut-on appliquer la normale parce que n dépasse 30 ?",
           "answer": "La convergence de la moyenne ne rend pas les délais individuels normaux. Examiner un modèle positif, des quantiles empiriques et leur incertitude."
         }
+      ],
+      "outcomes": [
+        "B196 · Choix d’une loi",
+        "B197 · Probabilités appliquées",
+        "B200 · Modèle gaussien",
+        "B202 · Lecture des aires normales",
+        "B209 · Référence normale",
+        "B210 · Variables continues asymétriques",
+        "B214 · Comptage discret",
+        "B215 · Succès sur essais",
+        "B216 · Occurrences dans le temps"
       ]
     },
     {
@@ -985,6 +1238,16 @@
           "ask": "Tu tires autant de dossiers de nuit que de jour alors que la nuit représente 20 % du volume. Comment agréger ?",
           "answer": "Pondérer les taux de nuit et de jour par 0,20 et 0,80 pour estimer le taux de l’ensemble. La moyenne simple donnerait trop de poids à la nuit."
         }
+      ],
+      "outcomes": [
+        "B230 · Paramètres de dimensionnement",
+        "B231 · Choix des hypothèses",
+        "B232 · Adapter le calcul au plan",
+        "B233 · Interpréter une sortie de puissance",
+        "B234 · Moyenne unique",
+        "B235 · Proportion unique",
+        "B236 · Deux moyennes",
+        "B237 · Échantillon aléatoire"
       ]
     },
     {
@@ -1023,6 +1286,14 @@
           "ask": "Le défaut suit le terminal pour plusieurs utilisateurs. Quelle étape reste nécessaire ?",
           "answer": "Isoler la caractéristique du terminal en cause, la modifier dans un essai autorisé et vérifier la disparition du problème sur de nouveaux cas. Le terminal peut encore confondre réseau, version et configuration."
         }
+      ],
+      "outcomes": [
+        "B084 · Remonter la chaîne causale",
+        "B085 · Limites des pourquoi",
+        "B086 · Animer un questionnement",
+        "B169 · Recherche de causes",
+        "B170 · Arborescence d’Ishikawa",
+        "B171 · Plan de confirmation"
       ]
     },
     {
@@ -1060,6 +1331,10 @@
           "ask": "Un contrôle visuel supplémentaire réduit-il automatiquement la gravité ?",
           "answer": "Il peut améliorer la détection si son efficacité est démontrée. La gravité de l’effet reste en principe la même tant que cet effet ne change pas."
         }
+      ],
+      "outcomes": [
+        "B160 · Risques de défaillance",
+        "B183 · Actualisation du risque résiduel"
       ]
     },
     {
@@ -1097,6 +1372,9 @@
           "ask": "Un réglage retire 0,6 à toutes les lectures. Quels biais subsistent ?",
           "answer": "−0,4, zéro et +0,4. Une correction constante centre ici le milieu mais laisse un effet de plage. Vérifier les références et la méthode sur toute la gamme."
         }
+      ],
+      "outcomes": [
+        "B164 · Pertinence de l’instrument"
       ]
     },
     {
@@ -1152,6 +1430,9 @@
           "ask": "Doubler la tolérance change-t-il la dispersion de mesure ?",
           "answer": "Non. Le rapport à la tolérance devient 18/120 = 15 %. Le rapport à la variation totale reste 30 %. Toujours préciser le dénominateur et la convention."
         }
+      ],
+      "outcomes": [
+        "B165 · Variation des opérateurs et répétitions"
       ]
     },
     {
@@ -1189,6 +1470,9 @@
           "ask": "Que devient Cpk si la moyenne revient à 16 avec la même dispersion interne ?",
           "answer": "Les distances valent 6 chacune. Cpk = 6/4,5 ≈ 1,33. Ce résultat suppose que le recentrage n’a pas modifié la dispersion et que le procédé demeure stable."
         }
+      ],
+      "outcomes": [
+        "B187 · Stabilité et aptitude"
       ]
     },
     {
@@ -1225,6 +1509,10 @@
           "ask": "Quand déplacer la ligne centrale ?",
           "answer": "Après avoir compris et documenté le changement, récolté des données représentatives du nouveau régime et vérifié sa stabilité. Préserver la référence précédente pour estimer le gain."
         }
+      ],
+      "outcomes": [
+        "B167 · Performance de référence",
+        "B168 · Passage en analyse"
       ]
     },
     {
@@ -1338,6 +1626,11 @@
           "ask": "Un délai ne peut pas être négatif. Une loi logistique standard convient-elle sans précaution ?",
           "answer": "Elle donne une probabilité à des valeurs négatives. Évaluer cette masse et préférer un modèle respectant le domaine si elle compromet la décision. Distinguer une hypothèse de simulation d’un ajustement validé."
         }
+      ],
+      "outcomes": [
+        "B211 · Durée lognormale",
+        "B212 · Durée Weibull",
+        "B213 · Autres lois continues"
       ]
     },
     {
@@ -1388,6 +1681,10 @@
           "answer": "Les dix combinaisons incluent des séquences où le troisième succès survient avant le cinquième essai. Le calcul binomial donne 10 × 0,02048 = 0,2048 pour exactement trois succès en cinq essais, une autre question.",
           "order": 21
         }
+      ],
+      "outcomes": [
+        "B217 · Autres modèles discrets",
+        "B218 · Choisir selon le mécanisme"
       ]
     },
     {
@@ -1438,6 +1735,9 @@
           "answer": "Somme initiale 55, moyenne 55/8 = 6,875. Sans le 20, moyenne 35/7 = 5. Documenter la cause et examiner la sensibilité avant une exclusion. Un point atypique peut être précisément le problème opérationnel.",
           "order": 15
         }
+      ],
+      "outcomes": [
+        "B172 · Lecture graphique"
       ]
     },
     {
@@ -1528,6 +1828,15 @@
           "answer": "Non. Le taux de référence était traité comme fixé. Deux proportions estimées apportent deux incertitudes. Définis les volumes et la répartition des observations dans le plan à deux groupes.",
           "order": 23
         }
+      ],
+      "outcomes": [
+        "B219 · Logique de décision",
+        "B224 · Utilité du test",
+        "B225 · Séquence de calcul",
+        "B226 · Étude guidée",
+        "B227 · Usage selon la phase",
+        "B228 · Vocabulaire de décision",
+        "B229 · Deux risques d’erreur"
       ]
     },
     {
@@ -1565,6 +1874,9 @@
           "ask": "Une équipe veut prouver que deux méthodes sont équivalentes. Une valeur p de 0,40 au test d’égalité suffit-elle ?",
           "answer": "Non. Définir une marge d’équivalence justifiée avant collecte et utiliser deux tests unilatéraux ou l’intervalle correspondant. Une étude peu puissante peut ne détecter aucune différence importante."
         }
+      ],
+      "outcomes": [
+        "B220 · Arbre de choix"
       ]
     },
     {
@@ -1618,6 +1930,9 @@
           "answer": "Le calcul numérique de 33,75 reste possible. L’interprétation par la loi χ² n’est plus établie. Examiner les mécanismes de mélange, la pertinence de l’écart-type et les hypothèses de la méthode de remplacement.",
           "order": 22
         }
+      ],
+      "outcomes": [
+        "B222 · Mesures normales"
       ]
     },
     {
@@ -1735,6 +2050,9 @@
           "ask": "Les mêmes véhicules sont chronométrés dans les trois dépôts. Peut-on conserver ce test de Mood pour groupes indépendants ?",
           "answer": "Les véhicules forment des blocs. Utiliser un plan apparié, vérifier l’effet de l’ordre de passage et envisager Friedman pour les trois mesures par véhicule."
         }
+      ],
+      "outcomes": [
+        "B223 · Approches par rangs"
       ]
     },
     {
@@ -1782,6 +2100,9 @@
           "ask": "Deux cellules présentent 12 pour 6 attendus et 106 pour 100 attendus. Où l’écart contribue-t-il le plus ?",
           "answer": "Les écarts bruts valent tous deux 6. Les contributions sont 36/6 = 6 et 36/100 = 0,36. Le premier écart pèse davantage relativement à son effectif attendu."
         }
+      ],
+      "outcomes": [
+        "B221 · Comparer des fréquences"
       ]
     },
     {
@@ -1834,6 +2155,11 @@
           "ask": "Si les dossiers lourds sont toujours confiés à trois personnes, peut-on mesurer l’effet d’une deuxième personne dans ces dossiers ?",
           "answer": "Aucune comparaison directe n’existe dans cette strate. Chercher des données compatibles ou tester une organisation alternative autorisée sans exposer le service."
         }
+      ],
+      "outcomes": [
+        "B203 · Association",
+        "B204 · Intensité et sens",
+        "B205 · Deux calculs sur tableur"
       ]
     },
     {
@@ -1884,6 +2210,10 @@
           "answer": "Reproduire le chemin causal, vérifier les explications concurrentes, documenter les conditions de reproduction et définir une mesure qui puisse détecter la récidive après le changement.",
           "order": 15
         }
+      ],
+      "outcomes": [
+        "B173 · Preuve statistique",
+        "B174 · Passage en amélioration"
       ]
     },
     {
@@ -2009,6 +2339,9 @@
           "answer": "Non. Le nombre de degrés de liberté devient 8−1−2 = 5 dans ce cadre. Refaire aussi chaque contribution à partir des nouveaux effectifs observés et attendus. La statistique initiale ne se transfère pas.",
           "order": 19
         }
+      ],
+      "outcomes": [
+        "B201 · Ajustement par classes"
       ]
     },
     {
@@ -2059,6 +2392,9 @@
           "answer": "Le flux annuel descend à 4 800. Facteur d’actualisation cumulé ≈ 2,486852. VAN = −12 000 + 4 800 × 2,486852 ≈ −63,11 CHF. Confirmer l’hypothèse de coût avant de décider.",
           "order": 16
         }
+      ],
+      "outcomes": [
+        "B175 · Classement multicritère"
       ]
     },
     {
@@ -2096,6 +2432,10 @@
           "ask": "Le magasin vide sa file en déposant les kits dans un couloir avant contrôle. Quel résultat faut-il comparer ?",
           "answer": "Le temps jusqu’à remise complète et conforme, y compris l’attente déplacée. Revoir la définition de fin et les effets sur la sécurité et le stock."
         }
+      ],
+      "outcomes": [
+        "B069 · Réapprovisionner au besoin",
+        "B070 · Combiner Lean et qualité"
       ]
     },
     {
@@ -2196,6 +2536,11 @@
           "answer": "r reste le même. La nouvelle pente vaut 7/10 = 0,7 et prédit la charge à partir du délai. Inverser les variables change les écarts minimisés.",
           "order": 20
         }
+      ],
+      "outcomes": [
+        "B206 · Droite de prédiction",
+        "B207 · Sortie de régression",
+        "B208 · Interprétation métier"
       ]
     },
     {
@@ -2334,6 +2679,14 @@
           "ask": "Le délai moyen baisse mais les urgences s’allongent. Que décider ?",
           "answer": "Suspendre l’extension si la contrainte d’urgence est franchie. Examiner la règle de priorité, corriger puis tester à nouveau sur un ensemble incluant les pics."
         }
+      ],
+      "outcomes": [
+        "B177 · Prototype opérationnel",
+        "B178 · Déploiement",
+        "B179 · Procédures",
+        "B180 · Apprentissage des gestes",
+        "B181 · Passage au propriétaire",
+        "B182 · Passage au contrôle"
       ]
     },
     {
@@ -2495,6 +2848,11 @@
           "ask": "Une seule commande dépasse la spécification mais ne déclenche aucun signal statistique. Que traiter ?",
           "answer": "Traiter la non-conformité de la commande selon la procédure et examiner l’aptitude générale du processus. Le dépassement ne démontre pas à lui seul une cause spéciale."
         }
+      ],
+      "outcomes": [
+        "B186 · Lecture des cartes",
+        "B243 · Diagnostiquer un signal",
+        "B244 · Origine de la variation"
       ]
     },
     {
@@ -2532,6 +2890,9 @@
           "ask": "Quel effet produit un tri croissant ?",
           "answer": "Les étendues deviennent 1, 1 et 1. La dispersion locale estimée diminue artificiellement. Restaurer l’ordre d’acquisition et examiner une éventuelle autocorrélation."
         }
+      ],
+      "outcomes": [
+        "B241 · Mesures isolées"
       ]
     },
     {
@@ -2586,6 +2947,10 @@
           "answer": "Oui sous les hypothèses données, car 108 dépasse 106. Un signal sur la moyenne du groupe peut précéder les non-conformités individuelles.",
           "order": 18
         }
+      ],
+      "outcomes": [
+        "B194 · Limites des moyennes à la main",
+        "B240 · Moyenne et dispersion"
       ]
     },
     {
@@ -2625,6 +2990,9 @@
           "ask": "Huit erreurs dans cinq dossiers sur 40. Que tracer ?",
           "answer": "La proportion de dossiers touchés vaut 5/40 = 0,125 pour p. Le taux d’erreurs vaut 8/40 = 0,20 pour u, si chaque dossier est une exposition comparable."
         }
+      ],
+      "outcomes": [
+        "B242 · Proportion défaillante"
       ]
     },
     {
@@ -2695,6 +3063,11 @@
           "answer": "Remplacer le deuxième lot par (5,10,15) donne une moyenne de 10 et une étendue de 10. La carte des centres seule masquerait ce changement. Contrôler simultanément les deux dimensions.",
           "order": 24
         }
+      ],
+      "outcomes": [
+        "B238 · Sélection de carte",
+        "B239 · Configuration logicielle",
+        "B245 · Cartes complémentaires"
       ]
     },
     {
@@ -2748,6 +3121,19 @@
           "answer": "Vérifier le cas extrême et le périmètre, suspendre l’extension si la règle prévue le demande et étudier le mécanisme de retard. Présenter en parallèle le bénéfice typique et le risque de queue.",
           "order": 25
         }
+      ],
+      "outcomes": [
+        "B184 · Consignes de surveillance",
+        "B188 · Retour d’expérience",
+        "B189 · Clôture du projet",
+        "B246 · Risques de communication",
+        "B247 · Justifier les chiffres",
+        "B248 · Synthèse pour décideur",
+        "B249 · Public concerné",
+        "B250 · Récit et graphique",
+        "B251 · Hiérarchie des messages",
+        "B252 · Limites des outils",
+        "B253 · Préserver le problème initial"
       ]
     },
     {
@@ -2822,6 +3208,9 @@
           "ask": "Un opérateur crée des cartes supplémentaires pour éviter la rupture. Quel risque apparaît ?",
           "answer": "Le plafond d’encours devient fictif. Rechercher la cause de la pénurie, vérifier le retour des cartes et ajuster officiellement la boucle si les paramètres ont changé."
         }
+      ],
+      "outcomes": [
+        "B185 · Signaux visuels"
       ]
     },
     {
@@ -2871,15 +3260,21 @@
       "phase": "D",
       "level": "Y",
       "kind": "concept",
-      "stem": "Quel problème justifie le mieux DMAIC ?",
+      "stem": "Quel dossier justifie le mieux un projet DMAIC complet ?",
       "options": [
-        "Des défauts chroniques mesurables dont les causes sont incertaines.",
-        "Une correction réglementaire urgente dont la solution est imposée.",
-        "Une réunion de routine.",
-        "Un nouveau service sans processus existant."
+        "Des erreurs récurrentes et mesurées dont les causes restent à établir",
+        "Une mise à jour documentaire dont le texte correct est déjà approuvé",
+        "Un essai de réception dont les critères et le protocole sont fixés",
+        "Un service à créer dont on doit concevoir le fonctionnement"
       ],
       "answer": 0,
-      "explanation": "DMAIC étudie les causes d'un problème existant et mesurable."
+      "explanation": "Le processus existe et la perte est mesurable. Il faut identifier les facteurs, tester une amélioration et maintenir le résultat.",
+      "reasons": [
+        "Le processus existe et la perte est mesurable. Il faut identifier les facteurs, tester une amélioration et maintenir le résultat.",
+        "La correction est connue. Il reste à la diffuser et à vérifier son application.",
+        "La priorité est de réaliser le contrôle prévu. Un échec récurrent pourrait justifier une analyse ultérieure.",
+        "Une démarche de conception comme DMADV convient mieux au développement initial."
+      ]
     },
     {
       "id": "LSS-002",
@@ -3735,15 +4130,21 @@
       "phase": "D",
       "level": "Y",
       "kind": "concept",
-      "stem": "Pourquoi le terme Y=f(X) ne constitue-t-il pas une preuve de cause ?",
+      "stem": "Pourquoi écrire Y = f(X) ne suffit-il pas à identifier la cause d’un retard ?",
       "options": [
-        "Le résultat Y ne peut jamais être mesuré.",
-        "La formule ne s'applique qu'aux machines.",
-        "Les relations entre entrées et résultat doivent être vérifiées par des observations ou des tests adaptés.",
-        "Tous les X sont nécessairement indépendants."
+        "Le modèle exige une seule variable explicative",
+        "La formule suppose une relation linéaire entre les variables",
+        "Il faut encore tester les facteurs et écarter les explications concurrentes",
+        "Une forte corrélation suffit à déterminer le sens de la relation"
       ],
       "answer": 2,
-      "explanation": "Y=f(X) est un cadre de recherche de facteurs, pas une démonstration causale."
+      "explanation": "L’écriture propose une relation. Vérifie la chronologie, les mesures et les facteurs de confusion avant une conclusion causale.",
+      "reasons": [
+        "X peut représenter plusieurs facteurs et leurs interactions.",
+        "La fonction peut prendre de nombreuses formes, y compris non linéaires.",
+        "L’écriture propose une relation. Vérifie la chronologie, les mesures et les facteurs de confusion avant une conclusion causale.",
+        "Une cause commune peut produire la corrélation entre deux variables."
+      ]
     },
     {
       "id": "LSS-056",
@@ -3751,15 +4152,21 @@
       "phase": "D",
       "level": "Y",
       "kind": "concept",
-      "stem": "Quel est l'objectif d'un tollgate ?",
+      "stem": "À quoi sert principalement une revue de fin de phase (tollgate) ?",
       "options": [
-        "Clore définitivement toutes les hypothèses.",
-        "Examiner preuves, risques et livrables avant d'autoriser la phase suivante.",
-        "Valider automatiquement chaque phase à la date prévue.",
-        "Remplacer le sponsor par le logiciel."
+        "Actualiser les affectations du planning de la semaine",
+        "Décider de la suite selon les preuves, les livrables et les risques",
+        "Calculer les gains financiers définitifs dès la fin de Define",
+        "Valider la solution avant la collecte de référence"
       ],
       "answer": 1,
-      "explanation": "Le jalon sert à prendre une décision éclairée."
+      "explanation": "Le sponsor peut autoriser le passage, demander un complément ou arrêter le projet selon les critères définis.",
+      "reasons": [
+        "Le planning peut changer après la revue. Il ne suffit pas à démontrer la qualité des livrables.",
+        "Le sponsor peut autoriser le passage, demander un complément ou arrêter le projet selon les critères définis.",
+        "À ce stade, le gain est souvent une hypothèse. Il reste à vérifier le résultat réel.",
+        "Choisir trop tôt la solution favorise un diagnostic orienté."
+      ]
     },
     {
       "id": "LSS-057",
@@ -8683,16 +9090,22 @@
       "lesson": "D01",
       "level": "Y",
       "options": [
-        "Un graphique sans définition de Y",
-        "La seule liste des irritants",
-        "Une solution préférée du sponsor",
-        "Une cause étayée par les observations"
+        "Une charte approuvée avec un objectif de délai",
+        "Une distribution initiale des délais par site",
+        "Un accord sur le logiciel préféré des opérateurs",
+        "Des observations répétées reliant le retard à une étape bloquante, à charge comparable"
       ],
       "answer": 3,
-      "explanation": "Une cause étayée par les observations — Pour le nouveau service, DMADV traduit les besoins en exigences mesurables, compare des architectures puis vérifie la conception en conditions représentatives. IDOV insiste sur l’optimisation de la conception avant vérification. Pour le service existant, DMAIC part d’un écart mesuré. Avant Improve, exige une définition commune de Y, une mesure crédible et des preuves reliant certains X à Y. Une liste d’opinions ne franchit pas ce jalon.",
+      "explanation": "Une cause suffisamment étayée permet de concevoir un essai ciblé. L’efficacité de la solution devra encore être prouvée.",
       "phase": "D",
       "kind": "concept",
-      "stem": "Un centre prépare une filière entièrement nouvelle. Une deuxième équipe veut fiabiliser une filière existante. Quels livrables attendre avant de tester une solution ? En DMAIC, quelle preuve justifie le passage d’Analyze à Improve ?"
+      "stem": "La mesure du délai est fiable. Quel résultat justifie de passer d’Analyze à Improve pour réduire les retards ?",
+      "reasons": [
+        "La charte autorise le travail et fixe le but, sans identifier le mécanisme.",
+        "Elle révèle des écarts. Les sites peuvent traiter des demandes de nature différente.",
+        "L’adhésion facilite le changement. Elle ne démontre aucun effet sur le retard.",
+        "Une cause suffisamment étayée permet de concevoir un essai ciblé. L’efficacité de la solution devra encore être prouvée."
+      ]
     },
     {
       "id": "Case-D02",
@@ -9554,15 +9967,15 @@
       ],
       "answer": 3,
       "reasons": [
-        "Compare la réaction à la présence et à l’absence d’une fonction. Un besoin de base évite surtout l’insatisfaction. Une fonction attractive peut devenir attendue avec le temps.",
-        "Pour chaque livrable, distingue réalisation, responsabilité finale, consultation en amont et information. Teste le résultat en simulant une demande de modification urgente.",
-        "Pars du résultat livré et de son destinataire, situe les grandes étapes, puis remonte aux entrées et fournisseurs. Le niveau macro ne révèle pas à lui seul la durée des files.",
-        "Commence par borner le problème, valide la mesure, cherche les causes puis teste un changement. Sans mesure initiale comparable, le gain annoncé reste fragile."
+        "Kano classe les attentes des utilisateurs, sans organiser la validation des causes.",
+        "La matrice répartit les rôles. Elle peut accompagner chaque phase du projet.",
+        "La carte délimite le flux mais ne teste pas les solutions.",
+        "Définir, mesurer, analyser, améliorer et contrôler couvre à la fois le diagnostic et la pérennisation."
       ],
-      "explanation": "Commence par borner le problème, valide la mesure, cherche les causes puis teste un changement. Sans mesure initiale comparable, le gain annoncé reste fragile.",
+      "explanation": "Définir, mesurer, analyser, améliorer et contrôler couvre à la fois le diagnostic et la pérennisation.",
       "phase": "D",
       "kind": "concept",
-      "stem": "Le service existe, le délai dépasse parfois huit jours et la cause de la dispersion reste inconnue. Quelle démarche structure le diagnostic jusqu’au maintien du gain ?"
+      "stem": "Un service existant dépasse parfois huit jours. La cause reste incertaine. Quelle démarche va du cadrage au maintien du gain ?"
     },
     {
       "id": "Field-D02-1",
@@ -11667,6 +12080,226 @@
         "C’est l’écart-type arrondi, en unités simples."
       ],
       "explanation": "16 × (0,5² + 0,25²) = 5."
+    },
+    {
+      "id": "Trace-C1-A",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "calcul",
+      "stem": "Sur 2 000 dossiers, on contrôle quatre exigences par dossier. Douze exigences échouent sur neuf dossiers. Quel est le DPMO ?",
+      "answer": 1,
+      "options": [
+        "4 500",
+        "1 500",
+        "6 000",
+        "1 125"
+      ],
+      "reasons": [
+        "9 ÷ 2 000 mesure la proportion de dossiers défaillants par million de dossiers.",
+        "Il y a 2 000 × 4 = 8 000 possibilités. On calcule 12 ÷ 8 000 × 1 000 000 = 1 500.",
+        "12 ÷ 2 000 donne les défauts par unité avant conversion. Il manque le facteur quatre.",
+        "9 ÷ 8 000 mélange dossiers défaillants et occasions de défaut."
+      ],
+      "explanation": "Il y a 2 000 × 4 = 8 000 possibilités. On calcule 12 ÷ 8 000 × 1 000 000 = 1 500."
+    },
+    {
+      "id": "Trace-C1-B",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Le pilote RFID du matin traite des lignes simples. L’équipe témoin du soir traite des lots complexes. Que faut-il faire avant d’attribuer l’écart au lecteur ?",
+      "answer": 2,
+      "options": [
+        "Augmenter les effectifs observés sans modifier les affectations",
+        "Diviser les défauts par le nombre de lignes de chaque équipe",
+        "Comparer les méthodes à complexité et créneau comparables",
+        "Remplacer le taux d’erreur par le temps moyen de préparation"
+      ],
+      "reasons": [
+        "Une comparaison biaisée peut devenir très précise tout en restant biaisée.",
+        "Cela corrige l’exposition mais laisse la complexité et le créneau confondus avec la méthode.",
+        "Fais varier la méthode au sein des catégories, idéalement par tirage au sort des lots éligibles. Cela réduit les explications concurrentes.",
+        "Changer de résultat ne corrige pas la sélection des lots."
+      ],
+      "explanation": "Fais varier la méthode au sein des catégories, idéalement par tirage au sort des lots éligibles. Cela réduit les explications concurrentes."
+    },
+    {
+      "id": "Trace-C1-C",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "calcul",
+      "stem": "À 233 défauts par million, combien de défauts attend-on sur 2 millions de possibilités ?",
+      "answer": 3,
+      "options": [
+        "600",
+        "233",
+        "6,8",
+        "466"
+      ],
+      "reasons": [
+        "Ce résultat provient de 99,97 % pris à la lettre, soit 300 par million.",
+        "Ce volume ne couvre qu’un million de possibilités.",
+        "Cette valeur correspond à la convention de 3,4 défauts par million.",
+        "Deux millions correspondent à deux fois la base de référence. Le calcul est 2 × 233."
+      ],
+      "explanation": "Deux millions correspondent à deux fois la base de référence. Le calcul est 2 × 233."
+    },
+    {
+      "id": "Trace-C1-D",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Le pilote fonctionne mais le chef de projet quitte le site. Quelle preuve soutient le mieux le maintien du gain ?",
+      "answer": 0,
+      "options": [
+        "Le propriétaire du flux détecte une dérive simulée et applique le plan de réaction",
+        "Le sponsor confirme le budget consommé",
+        "La moyenne de la dernière semaine respecte la cible",
+        "La procédure a été envoyée à chaque équipe"
+      ],
+      "reasons": [
+        "L’essai observe la capacité de l’équipe à surveiller, décider et réagir en autonomie.",
+        "Le budget renseigne sur les moyens engagés, sans tester le contrôle du processus.",
+        "Une moyenne ponctuelle peut masquer des écarts importants et ne teste aucune réaction.",
+        "La diffusion fournit une trace de communication, sans prouver que le geste est maîtrisé."
+      ],
+      "explanation": "L’essai observe la capacité de l’équipe à surveiller, décider et réagir en autonomie."
+    },
+    {
+      "id": "Trace-C1-E",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "calcul",
+      "stem": "Sur un an, deux projets ont le même risque et respectent les contraintes. A évite 9 000 € pour 7 000 € de dépenses. B évite 6 000 € pour 3 000 €. Un seul peut être réalisé. Quel choix maximise le gain net ?",
+      "answer": 1,
+      "options": [
+        "A pour 9 000 €",
+        "B pour 3 000 €",
+        "A pour 2 000 €",
+        "B pour 6 000 €"
+      ],
+      "reasons": [
+        "Ce montant ignore les dépenses de A.",
+        "B rapporte 6 000 − 3 000 = 3 000 € nets contre 9 000 − 7 000 = 2 000 € pour A.",
+        "La soustraction est juste. Le résultat est inférieur à celui de B.",
+        "Les pertes évitées sont un bénéfice brut."
+      ],
+      "explanation": "B rapporte 6 000 − 3 000 = 3 000 € nets contre 9 000 − 7 000 = 2 000 € pour A."
+    },
+    {
+      "id": "Trace-C1-F",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Une commande attend deux jours alors que la préparation dure vingt minutes. Quelle observation permet de localiser les pertes dans la chaîne de valeur ?",
+      "answer": 3,
+      "options": [
+        "Relever uniquement le temps de manipulation de chaque article",
+        "Classer les opérateurs par nombre de lignes traitées",
+        "Comparer les prix unitaires des trois fournisseurs",
+        "Suivre une commande de bout en bout avec les horodatages et validations"
+      ],
+      "reasons": [
+        "On manque les attentes qui séparent les opérations.",
+        "La productivité locale ne montre pas où le dossier attend.",
+        "Le prix ne renseigne pas sur le parcours réel de la commande.",
+        "Cartographie ensemble le flux physique et les décisions. Repère ensuite les transferts ou ressaisies dont la suppression est acceptable."
+      ],
+      "explanation": "Cartographie ensemble le flux physique et les décisions. Repère ensuite les transferts ou ressaisies dont la suppression est acceptable."
+    },
+    {
+      "id": "Trace-C1-G",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Un site veut lancer un premier projet. Le sponsor change de poste et les données de nuit sont indisponibles. Quelle décision permet un essai crédible ?",
+      "answer": 1,
+      "options": [
+        "Utiliser les données de jour pour projeter les deux équipes",
+        "Désigner une autorité de décision et limiter le pilote au périmètre observable",
+        "Remplacer les observations de nuit par les objectifs de délai",
+        "Prévoir la première revue de direction après le déploiement complet"
+      ],
+      "reasons": [
+        "Les demandes de nuit peuvent avoir un profil différent.",
+        "Confirme les ressources et le droit d’accès, puis annonce la portée réelle du résultat. Une extension demandera de nouvelles preuves.",
+        "Un objectif ne mesure pas ce qui s’est produit.",
+        "Sans arbitrage pendant l’essai, un obstacle peut rester sans responsable."
+      ],
+      "explanation": "Confirme les ressources et le droit d’accès, puis annonce la portée réelle du résultat. Une extension demandera de nouvelles preuves."
+    },
+    {
+      "id": "Trace-C1-H",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Un service administratif veut mesurer les demandes « traitées du premier coup ». Quelle définition tester en priorité avec les usagers ?",
+      "answer": 2,
+      "options": [
+        "Nombre de dossiers ouverts chaque jour",
+        "Durée moyenne de la première consultation",
+        "Part des demandes résolues sans retour pour correction dans le délai convenu",
+        "Nombre de courriels émis par dossier"
+      ],
+      "reasons": [
+        "Ce volume mesure les entrées, sans indiquer si la demande a abouti.",
+        "Une réponse rapide peut exiger plusieurs retours.",
+        "La définition traduit le besoin en une mesure à valider avec les usagers. Fixe aussi la période pendant laquelle les retours seront comptés.",
+        "De nombreux échanges peuvent accompagner une réponse incomplète."
+      ],
+      "explanation": "La définition traduit le besoin en une mesure à valider avec les usagers. Fixe aussi la période pendant laquelle les retours seront comptés."
+    },
+    {
+      "id": "Trace-C1-I",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "concept",
+      "stem": "Un pilote a réduit les reprises. Quel enchaînement correspond à l’amélioration continue au-delà de la première réussite ?",
+      "answer": 0,
+      "options": [
+        "Vérifier le maintien, recueillir les nouveaux irritants et revoir les priorités",
+        "Étendre la solution à tous les sites selon le gain initial",
+        "Remplacer la mesure des reprises par un objectif de volume",
+        "Fixer le prochain projet selon le seul niveau sigma le plus faible"
+      ],
+      "reasons": [
+        "Le résultat confirmé devient une nouvelle référence. La prochaine décision tient compte des attentes, contraintes et pertes actuelles.",
+        "Vérifie d’abord que le mécanisme et le contexte sont comparables.",
+        "Sans indicateur de suivi, une rechute peut passer inaperçue.",
+        "L’impact client, la gravité et les ressources peuvent changer le classement."
+      ],
+      "explanation": "Le résultat confirmé devient une nouvelle référence. La prochaine décision tient compte des attentes, contraintes et pertes actuelles."
+    },
+    {
+      "id": "Trace-C1-J",
+      "lesson": "D01",
+      "phase": "D",
+      "level": "Y",
+      "kind": "calcul",
+      "stem": "Le rendement par opportunité affiché vaut exactement 99,534 %. Quel taux de défauts lui correspond, indépendamment de toute convention sigma ?",
+      "answer": 2,
+      "options": [
+        "466 DPMO",
+        "4 550 DPMO",
+        "4 660 DPMO",
+        "4 661 DPMO"
+      ],
+      "reasons": [
+        "Il manque un facteur dix lors du passage de la proportion au million.",
+        "Cette valeur donnerait 99,545 % de rendement. Vérifie la cohérence interne de la table.",
+        "Les défauts représentent 100 − 99,534 = 0,466 %. Divise par 100 puis multiplie par un million.",
+        "Ce résultat arrondi provient du modèle normal décalé à 4,1 sigma. L’énoncé fixe pour sa part le rendement exact."
+      ],
+      "explanation": "Les défauts représentent 100 − 99,534 = 0,466 %. Divise par 100 puis multiplie par un million."
     }
   ],
   "labs": [
@@ -12571,6 +13204,10 @@
     {
       "title": "Minitab · I-MR-R/S",
       "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/how-to/variables-charts-for-subgroups/i-mr-r-s-chart/before-you-start/overview/"
+    },
+    {
+      "title": "NIST/SEMATECH §1.3.6.6.1 · Distribution normale",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm"
     }
   ],
   "exams": {

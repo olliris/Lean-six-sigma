@@ -1,5 +1,31 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## 3.2 · Registre de vérification du 17 décembre 2026
+
+Dans [la formation](https://olliris.github.io/Lean-six-sigma/), ouvrir **Étudier par objectif CSSC**, puis B001 et les quatre études numérotées de D01. Le score de l’index porte sur la leçon. Les chiffres des audits plus anciens ci-dessous restent historiques.
+
+| Périmètre | Contrôlé avec explication, application et correction | Reste à vérifier |
+|---|---:|---:|
+| CSSC Yellow | 21/149 (14,09 %) | 128 |
+| CSSC Green, Yellow inclus | 21/253 (8,30 %) | 232 |
+| Manuel Green, chapitres relus en entier | 1/25 (4 %) | 24 |
+| Questions existantes | 6/441 | 435 |
+| Questions originales ajoutées | 10/10 | 0 |
+
+Le [Body of Knowledge CSSC](https://www.sixsigmacouncil.org/6-sigma-body-of-knowlege/) consulté énumère 149 puces Yellow reprises dans les 253 Green. Les codes B suivent leur ordre, hors titres et préambules. Les libellés français sont pédagogiques. B246–253 concernent la communication et renvoient au chapitre 25. Le chapitre 4 du manuel sur l’IA reste complémentaire dans cette correspondance. Ces ratios mesurent le travail vérifié au nouveau niveau de contrôle. Ils ne mesurent ni la probabilité de réussite ni la pondération à l’examen. Les 21 premières entrées ont été confrontées aux pages 1–11, avec des applications parfois communes. La profondeur de chaque autre entrée reste à établir. Aucune entrée identifiée comme absente ou insuffisante ne reste ouverte dans ce premier groupe après correction. Les totaux globaux sont inconnus.
+
+**Recalcul du manuel Green v2.0, août 2026.** Deux incohérences numériques expliquées dans D01. Page 3, 233 DPMO donnent 99,9767 % et non le taux affiché de 99,97 % pris à la lettre. Sur le volume annuel de vols obtenu par 28 537 × 365, cela donne 2 426,929165 événements attendus. À 3,4 DPMO, 51,4 millions donnent 174,76. Ces calculs contrôlent l’arithmétique, sans valider les volumes historiques ni les gains d’entreprise cités page 10. Page 4, les coûts ont été recalculés pour les six niveaux à partir des taux fournis. Page 5, le rendement de 99,534 % donne 4 660 DPMO au lieu des 4 550 imprimés. Le modèle continu décalé à 4,1 donne environ 4 661. Les autres petits écarts de table sont documentés par les calculs de check_math.py. Voir aussi [NIST/SEMATECH §1.3.6.6.1](https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm) pour la loi normale. Le décalage est une convention CSSC.
+
+**Banque et reprise.** 62 leçons conservées, 441 → 451 QCM. Cinq anciens items reformulés avec justification par choix, aucun changement de clé ou d’identifiant. Aucune mauvaise clé constatée dans les six anciens QCM examinés. [QUESTIONS.csv](QUESTIONS.csv) couvre tous les identifiants avec clé à partir de 1 et empreintes des contenus. Réouvrir tout contrôle si la leçon ou la question change. 164 questions sans justification séparée par option. Aucun doublon exact après normalisation de la casse et de la ponctuation. La revue des ressemblances sémantiques entre leçons reste ouverte.
+
+Reprendre [SYLLABUS.csv](SYLLABUS.csv) à B022, chapitre 2, pages 12–22, D13 et D07. [MANUAL.csv](MANUAL.csv) reprend à H022. Les 464 repères typographiques incluent des titres coupés, des titres de chapitres et des regroupements. Ils ne forment pas le dénominateur des notions. Ajouter les figures et tableaux au fil des pages. La chaîne de valeur p. 7–8 est traitée en B010 même sans titre isolé. Le pourcentage exhaustif par notion du manuel et du NIST demeure indéterminé. Les études antérieures restent disponibles. Les tutoriels Excel et Minitab ne sont pas tous reproduits.
+
+**Examens.** Les pages CSSC Standard et ASQ CBT citées ci-dessous confirment les formats conservés. [OTHER_EXAMS.csv](OTHER_EXAMS.csv) reprend séparément 79 lignes PeopleCert et 42 Yellow et 66 Green ASQ du précédent relevé. Ces regroupements restent à contrôler. Les PDF PeopleCert antérieurs n’ont pas pu être relus lors de cette passe. Modalités actuelles de ces deux simulations non reconfirmées. Aucun étalonnage officiel de difficulté.
+
+**Tests réussis** avec python audit_check.py, python check_math.py, node --check app.js et node qa.cjs. Cohérence des données, liens par niveau, 30 études, justifications des 16 items examinés, six modes chronométrés, scores et restauration en navigateur simulé. Aucun essai physique iOS.
+
+
+
 ## 3.1 · Lecture critique du manuel
 
 Dans Accueil ou Cours, ouvre **Exercices du manuel et lecture critique**. Green affiche les 26 études, réparties dans 24 leçons. Chaque entrée ouvre une étude originale avec sa question et sa correction. Les 62 leçons, 441 QCM et identifiants précédents sont conservés.

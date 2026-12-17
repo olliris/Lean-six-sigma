@@ -133,3 +133,25 @@ assert round(.2*10+.8*(.2*13+.8*10),2)==10.48
 assert round(6*.8**3*.2**2,5)==.12288
 assert (9*6+30)/10==8.4 and round(100*(1-.95**5),2)==22.62
 print('Book exercises, numerical cases and chi-square tails OK')
+
+from statistics import NormalDist
+from math import isclose
+N=NormalDist()
+assert round(N.inv_cdf(.995)+1.5,3)==4.076
+assert 5/1000*150000==750
+for z,dpm,y in [(4.3,2550,99.745),(4.2,3460,99.654),(4.1,4550,99.534),(4,6210,99.379),(3.9,8190,99.181)]:
+ consistent=round((100-y)*10000)
+ assert consistent==(4660 if z==4.1 else dpm)
+ assert round(N.cdf(1.5-z)*1e6)=={4.3:2555,4.2:3467,4.1:4661,4:6210,3.9:8198}[z]
+from decimal import Decimal as Dec
+for dpm,cost in zip(['690000','308000','66800','6200','233','3.4'],['888720000','396704000','86038400','7985600','300104','4379.2']):
+ assert Dec('36.8')*Dec(dpm)*35==Dec(cost)
+assert Dec('51.4')*233==Dec('11976.2') and Dec('51.4')*300==15420
+assert round(28537*365*233/1e6,2)==2426.93
+assert round(28537*365*3.4/1e6,2)==35.41
+assert round(51.4*3.4,2)==174.76
+assert 300104-4379.2==295724.8
+assert 12/8000*1e6==1500 and 4/800==.5*6/600
+assert [(n*600-5500,n*250-800)for n in [10,20]]==[(500,1700),(6500,4200)]
+assert 2*233==466 and (9000-7000,6000-3000)==(2000,3000)
+print("Ch.1 · tables, rates, case economics OK")

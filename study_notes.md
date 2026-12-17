@@ -6,6 +6,78 @@ Formation indépendante non agréée ; exemples et QCM originaux, données ficti
 
 ## D01 · Lean, Six Sigma et choix de méthode
 
+#### 1 · Transformer une intuition en décision vérifiable
+
+*CSSC Green v2.0, ch. 1, p. 1–3 et 10–11*
+
+Le responsable du magasin pense que le lecteur RFID réduira les erreurs. Commence par formuler ce qui pourrait lui donner tort. Si les erreurs viennent du lien entre un article et son emplacement, un lecteur plus rapide pourrait propager la mauvaise référence. L’expérience du magasinier suggère un mécanisme. Les données permettent de le mettre à l’épreuve.
+
+Définis l’unité avant le pilote. Ici, une ligne préparée pour un ordre de travail (work order) compte une seule fois. La référence attendue est celle validée à la préparation. Une substitution autorisée et tracée est conforme. Un article erroné reste un défaut même si le contrôle final le récupère. Consigne aussi les reprises et les retards pour éviter de déplacer le problème.
+
+Un test bêta expose un petit groupe au changement. Sa taille limite les conséquences, mais ne garantit pas une comparaison équitable. Si les volontaires du matin traitent les commandes simples et que la nuit sert de témoin, technologie, expérience et complexité se confondent. Compare les deux méthodes dans chaque catégorie, répartis aléatoirement les lots si c’est possible et vérifie que les opérateurs ne mélangent pas les méthodes. Prévois le retour au processus antérieur.
+
+**Le pilote affiche 4 erreurs sur 800 lignes contre 6 sur 600 avant. Faut-il généraliser ?**
+
+<details><summary>Correction</summary>
+
+4 ÷ 800 = 0,005, soit 0,5 %. Avant, 6 ÷ 600 = 0,01, soit 1 %. Écart observé de −0,5 point et baisse relative de (1 − 0,5) ÷ 1 = 50 %. Dix erreurs en tout et deux périodes différentes laissent de l’incertitude. Vérifie la composition des lots, les délais et la qualité du relevé. Décide du complément d’essai selon le risque et le gain minimal utile.
+
+</details>
+
+#### 2 · Lire les tables sigma et détecter un arrondi trompeur
+
+*CSSC Green v2.0, ch. 1, p. 3–5 · complément de calcul*
+
+Sigma désigne aussi bien une démarche de progrès qu’une échelle de performance. L’écart type σ mesure une dispersion dans les unités de la variable. Un niveau sigma converti à partir d’un taux est un indice sans unité. Utilise la convention annoncée dans l’énoncé. Le décalage de 1,5 est une convention de conversion du manuel. Il ne prouve aucune dérive réelle du processus étudié.
+
+Soit N le nombre d’unités, k le nombre constant de possibilités de défaut par unité, D le nombre de possibilités défaillantes. Le total O vaut N × k. Le rendement par opportunité est Y = (O − D) ÷ O. Les défauts par million d’opportunités valent DPMO = (D ÷ O) × 1 000 000. Compte chaque possibilité au plus une fois. Lorsque les unités ont des exigences différentes, additionne leurs possibilités réelles et vérifie si le mélange reste comparable.
+
+Sur 1 000 courriers, 5 erreurs de destinataire donnent 5 ÷ 1 000 = 0,005. Avec une occasion par courrier, Y = 0,995 et DPMO = 5 000. Sur 150 000 courriers comparables, l’estimation est 150 000 × 0,005 = 750 erreurs. Elle dépend de la représentativité de l’échantillon. Contrôle la ligne 4,1 de la table. Le rendement imprimé de 99,534 % donne (1 − 0,99534) × 1 000 000 = 4 660 DPMO. La cellule indique 4 550, ce qui correspondrait à 99,545 %. La loi normale avec décalage donne environ 4 661 DPMO à 4,1 sigma. L’encadrement reste valide puisque 5 000 se situe entre 6 210 et 4 660, soit entre 4,0 et 4,1 sigma. Pour affiner, le quantile normal Φ⁻¹(0,995) vaut environ 2,576. Ajoute 1,5 pour obtenir 4,076. Avec zéro défaut observé, cette inversion à la borne ne donne aucune estimation finie fiable.
+
+**La page 3 rapproche 233 défauts par million et 99,97 % de réussite. Refais les deux calculs sur 51,4 millions d’occasions.**
+
+<details><summary>Correction</summary>
+
+À 233 par million, on attend 51,4 × 233 = 11 976,2 défauts. Le rendement exact correspondant est 100 × (1 − 233 ÷ 1 000 000) = 99,9767 %, soit 99,98 % au centième. Pris littéralement, 99,97 % donne 0,03 % d’échecs, donc 300 par million et 15 420 défauts. Conserve le taux en DPMO jusqu’au résultat final. Ces volumes illustrent une hypothèse, sans mesurer la performance réelle d’un secteur.
+
+</details>
+
+#### 3 · Quel projet mérite les ressources disponibles ?
+
+*CSSC Green v2.0, ch. 1, p. 4–7*
+
+Une équipe peut améliorer l’aspect des étiquettes ou fiabiliser la préparation des pièces. Commence par exclure les options qui contreviennent aux exigences applicables. Puis établis la voix du client (voice of the customer) par observation et entretien. « Je veux la pièce au premier passage » devient une mesure contrôlable, le pourcentage de commandes servies intégralement lors du premier retrait. Teste avec des usagers si elle correspond réellement à leur besoin.
+
+Pour des défauts comparables, multiplie le volume exposé par le taux puis par le coût moyen d’un défaut. Sur 36,8 millions d’occasions à 233 DPMO, 36,8 × 233 = 8 574,4 défauts attendus. À 35 dollars chacun, le coût attendu atteint 300 104 dollars. À 3,4 DPMO, le même calcul donne 125,12 défauts et 4 379,20 dollars. Le gain brut attendu atteint 295 724,80 dollars. Les fractions sont des moyennes attendues. Déduis encore le déploiement, la formation et le maintien du changement.
+
+Le client souhaite aussi moins de retards. Pour comparer deux projets, retiens les pertes évitables sur un même horizon, le délai de mise en service et les effets sur les autres équipes. Une obligation ou une conséquence grave peut imposer une action même quand les coûts moyens paraissent faibles.
+
+**Sur dix semaines, A éliminerait 60 % de 1 000 € de pertes par semaine pour 5 500 €. B éliminerait 50 % de 500 € par semaine pour 800 €. Les deux démarrent immédiatement. Lequel maximise le gain net ?**
+
+<details><summary>Correction</summary>
+
+A évite 10 × 1 000 × 0,60 = 6 000 €, soit 500 € nets. B évite 10 × 500 × 0,50 = 2 500 €, soit 1 700 € nets. B gagne sur cet horizon. À 20 semaines A donnerait 6 500 € et B 4 200 €. L’horizon modifie la décision. Ces scénarios supposent des gains constants et aucune charge supplémentaire.
+
+</details>
+
+#### 4 · Passer du pilote à une pratique durable
+
+*CSSC Green v2.0, ch. 1, p. 7–11 · NIST/SEMATECH §6.1.6*
+
+Trace la chaîne de valeur (value stream) en remontant du retrait de la pièce vers la réception, le stockage et la commande. Ajoute les signaux d’information, les attentes, les fournisseurs et les personnes. La carte (value stream map) aide à localiser les transferts inutiles. Si le technicien attend une validation déjà enregistrée, mesure l’attente et recherche la raison de cette double saisie avant de la retirer.
+
+Des retraits de 4, 4 et 4 minutes et de 1, 4 et 7 minutes ont la même moyenne de 4 minutes. Avec une exigence de 5 minutes maximum, la deuxième série échoue une fois. Une consigne commune peut réduire la variation évitable. Trois observations ne permettent pas de conclure à la stabilité statistique. Un processus stable peut être trop lent et un processus instable peut momentanément respecter la cible.
+
+L’équipe projet prépare la consigne et entraîne le magasinier sur un cas normal puis sur une anomalie. Le propriétaire du processus vérifie la compétence par observation. Il définit qui examine les délais, à quelle fréquence, quelle anomalie déclenche une investigation et comment revenir en arrière. Après stabilisation, l’équipe revoit les priorités avec les utilisateurs. C’est la boucle d’amélioration continue.
+
+**Le sponsor s’absente, les opérateurs craignent une suppression de poste, l’expert manque de temps et les données de nuit sont inaccessibles. Comment redémarrer dans un service administratif ?**
+
+<details><summary>Correction</summary>
+
+Obtiens un décideur délégué avec une date de revue. Fais définir les irritants par les opérateurs et clarifie les conséquences du changement. Réduis le périmètre à un flux réalisable avec un créneau réservé à l’expert. Demande un extrait autorisé et rapproche-le des dossiers réels. Si la nuit manque, limite explicitement la conclusion au jour. Dans un service, remplace la pièce par une demande, la reprise par un dossier retourné et la livraison par une réponse exploitable. Un premier succès local reste à confirmer ailleurs.
+
+</details>
+
 #### Fermer un DMADV et découper un projet trop vaste
 
 *CSSC v2, ch. 12, pp. 154–165*

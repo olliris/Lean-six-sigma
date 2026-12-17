@@ -28,6 +28,9 @@ function boot(){
  let ev=boot();
  for(const level of lean?["Y","G"]:["certificate","diploma"]){
   ev('setLevel("'+level+'");catalog();findStudy("a");dashboard();home();assert(root.innerHTML.includes("launch"))');
+  const paths=ev('outcomeIndex()');
+  assert.equal((paths.match(/data-learn="lesson"/g)||[]).length,lean?(level==='Y'?149:253):(level==='certificate'?27:58));
+  for(const m of paths.matchAll(/data-value="([^"]+)"/g))assert(ev('currentList().some(l=>l.id==='+JSON.stringify(m[1])+')'));
   ev('currentList().forEach(l=>{reader(l.id);assert(root.innerHTML.includes("step-3"));assert.equal(resumeId(currentList()),l.id);for(let t of l.master||[])assert(root.innerHTML.includes(safe(t.title)))})');
  }
  assert.equal(d.reading.length,lean?25:40);
@@ -35,13 +38,19 @@ function boot(){
  assert.equal(new Set(ls.filter(l=>l.master).map(l=>lean?l.id:l.topic)).size,lean?62:58);
  ev('for(const [id,m] of Object.entries(models)) if(currentList().some(l=>l.id===id)){reader(id);assert(root.innerHTML.includes("projection"));for(let x=m[2];x<=m[3];x+=m[5])assert(!/NaN|Infinity|undefined/.test(readModel(id,x)))}');
  const books=ls.flatMap(l=>(l.book||[]).map((b,j)=>({id:l.id,j,b})));
- assert.equal(books.length,lean?26:11);
+ assert.equal(books.length,lean?30:13);
  for(const {id,j,b} of books){
   ev('home()');
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.title)+'))'));
   ev('root.events.click[0]({target:{closest(){return {dataset:{learn:"book",value:"'+id+':'+j+'"}}}}})');
   assert(ev('root.innerHTML.includes("reading-'+id+'-'+j+'")'));
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.answer)+'))'));
+ }
+ assert.equal(qs.length,lean?451:480);
+ for(const q of qs.filter(x=>['D01','M1-L01','M1-D01'].includes(x.lesson))){
+  assert.equal(q.reasons.length,q.options.length);
+  const c=ev('contrast('+JSON.stringify(q)+')');
+  q.reasons.forEach((v,j)=>{if(j!==q.answer)assert(c.includes(ev('safe('+JSON.stringify(v)+')')))});
  }
  const focus=lean?'M10':'M2-L04';
  ev('reader("'+focus+'")');

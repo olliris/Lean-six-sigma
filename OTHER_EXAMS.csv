@@ -1,0 +1,188 @@
+scheme,code,skill,lessons,historical_rating,review
+PC,1.1.1 Y+G,Finalité,D01,C,pending
+PC,1.1.2 Y+G,Évolution,D13,P,pending
+PC,1.1.3 Y+G,Livrables,D01,P,pending
+PC,1.1.4 Y+G,Mécanisme X-Y,D01,C,pending
+PC,1.1.5 Y+G,Voix et besoins,D05,P,pending
+PC,1.1.6 Y+G,Responsabilités,D07,C,pending
+PC,1.2.1 Y+G,Frontières,D04,C,pending
+PC,1.2.2 Y+G,CTQ,D05,C,pending
+PC,1.2.3 Y+G,Coût des défauts,D09,C,pending
+PC,1.2.4 Y+G,Pareto,D09,C,pending
+PC,1.2.5 Y+G,Rendements et défauts,D08,C,pending
+PC,1.3.1 Y+G,Charte,D06,C,pending
+PC,1.3.2 Y+G,Mesures,D06,C,pending
+PC,1.3.3 Y+G,Gains,"D09,C07",C,pending
+PC,1.4.1 Y+G,Flux,D02,C,pending
+PC,1.4.2 Y+G,Origines Lean,D13,P,pending
+PC,1.4.3 Y+G,Complémentarité,D01,C,pending
+PC,1.4.4 Y+G,Gaspillages,D02,C,pending
+PC,1.4.5 Y+G,5S,D03,C,pending
+PC,2.1.1 Y+G,Causes,M06,C,pending
+PC,2.1.2 Y+G,SIPOC et VSM,D04,P,pending
+PC,2.1.3 Y+G,Matrice X-Y,M06,C,pending
+PC,2.1.4 Y+G,AMDEC,M07,C,pending
+PC,2.2.1 Y+G,Statistiques,M03,C,pending
+PC,2.2.2 Y+G,Dispersion,M03,C,pending
+PC,2.2.3 Y+G,Normalité,"M04,A13",P,pending
+PC,2.2.4 Y+G,Graphiques,M02,C,pending
+PC,2.3.1 Y+G,Justesse et fidélité,M08,C,pending
+PC,2.3.2 Y+G,Biais linéarité stabilité,M08,C,pending
+PC,2.3.3 Y+G,Répétabilité reproductibilité,M09,P,pending
+PC,2.3.4 Y+G,MSA attributs et variables,M09,P,pending
+PC,2.4.1 Y+G,Capabilité,M10,C,pending
+PC,2.4.2 Y+G,Stabilité,"M10,C02",C,pending
+PC,2.4.3 Y+G,Résultats discrets,M11,C,pending
+PC,2.4.4 Y+G,Suivi,"M11,C02",P,pending
+PC,3.1.1 G,Multi-Vari,A01,P,pending
+PC,3.1.2 G,Familles de lois,"M04,M14,M15",C,pending
+PC,3.2.1 G,Inférence,A02,C,pending
+PC,3.2.2 G,Échantillons,M05,C,pending
+PC,3.2.3 G,TCL,A02,C,pending
+PC,3.3.1 G,Hypothèses,A03,C,pending
+PC,3.3.2 G,Effet utile,A03,C,pending
+PC,3.3.3 G,Risques,A03,C,pending
+PC,3.3.4 G,Choix du test,A04,C,pending
+PC,3.4.1 G,Tests t,A05,C,pending
+PC,3.4.2 G,Variance,A05,C,pending
+PC,3.4.3 G,ANOVA et hypothèses,A06,P,pending
+PC,3.5.1 G,Mann-Whitney,A07,C,pending
+PC,3.5.2 G,Kruskal-Wallis,A07,P,pending
+PC,3.5.3 G,Mood,A07,P,pending
+PC,3.5.4 G,Friedman,A07,P,pending
+PC,3.5.5 G,Signe,A07,C,pending
+PC,3.5.6 G,Wilcoxon,A07,P,pending
+PC,3.5.7 G,Proportions,A08,C,pending
+PC,3.5.8 G,Contingence,A08,P,pending
+PC,4.1.1 G,Corrélation,"A09,I04",C,pending
+PC,4.1.2 G,Pente et constante,I04,C,pending
+PC,4.1.3 G,Résidus,I04,P,pending
+PC,4.2.1 G,Modèle non linéaire,I05,P,pending
+PC,4.2.2 G,Régression multiple,I05,P,pending
+PC,4.2.3 G,IC et prédiction,I04,P,pending
+PC,4.2.4 G,Diagnostic,I05,P,pending
+PC,4.2.5 G,Box-Cox,I05,P,pending
+PC,5.1.1 Y+G,Maintien 5S,"D03,C09",C,pending
+PC,5.1.2 Y+G,Kanban,I02,C,pending
+PC,5.1.3 Y+G,Poka-yoke,C01,C,pending
+PC,5.2.1 G,Collecte SPC,C02,C,pending
+PC,5.2.2 G,I-MR,C03,C,pending
+PC,5.2.3 G,Xbar-R,C04,C,pending
+PC,5.2.4 G,u,C05,C,pending
+PC,5.2.5 G,p,C05,C,pending
+PC,5.2.6 G,np,C05,C,pending
+PC,5.2.7 G,Xbar-S,C04,C,pending
+PC,5.2.8 G,CUSUM,C06,P,pending
+PC,5.2.9 G,EWMA,C06,P,pending
+PC,5.2.10 G,Réaction,C07,C,pending
+PC,5.3.1 Y+G,Coût et gain,C07,C,pending
+PC,5.3.2 Y+G,Plan de contrôle,C07,C,pending
+PC,5.3.3 Y+G,Plan de réponse,"C01,C07",C,pending
+ASQ-Y,I.A,Fondations,D01,C,pending
+ASQ-Y,I.B,Principes Lean,D02,C,pending
+ASQ-Y,I.C,Rôles,"D01,D07",C,pending
+ASQ-Y,I.D.1,Types équipes,D07,P,pending
+ASQ-Y,I.D.2,Étapes,D07,C,pending
+ASQ-Y,I.D.3,Décision,"D07,D11",C,pending
+ASQ-Y,I.D.4,Communication,D07,P,pending
+ASQ-Y,I.E.1,Outils qualité,"D09,M02,M06",P,pending
+ASQ-Y,I.E.2,Indicateurs,"D08,D10",C,pending
+ASQ-Y,II.A.1,VOC,D05,C,pending
+ASQ-Y,II.A.2,Sélection,D06,C,pending
+ASQ-Y,II.A.3,Acteurs,D07,P,pending
+ASQ-Y,II.A.4,Entrées sorties,D04,C,pending
+ASQ-Y,II.A.5,Chaîne logistique,D15,C,pending
+ASQ-Y,II.B.1,Mandat,D06,C,pending
+ASQ-Y,II.B.2,Communication,D07,P,pending
+ASQ-Y,II.B.3,Planification,D12,C,pending
+ASQ-Y,II.B.4,Outils projet,D12,P,pending
+ASQ-Y,II.B.5,Jalons,"D06,D12",P,pending
+ASQ-Y,III.A,Statistiques,M03,C,pending
+ASQ-Y,III.B.1,Collecte,M01,C,pending
+ASQ-Y,III.B.2,Types,M02,C,pending
+ASQ-Y,III.B.3,Techniques,M05,P,pending
+ASQ-Y,III.C.1,Erreurs de mesure,M08,C,pending
+ASQ-Y,III.C.2,GRR,M09,C,pending
+ASQ-Y,IV.A.1,Lean,"D02,D03",C,pending
+ASQ-Y,IV.A.2,AMDEC,M07,C,pending
+ASQ-Y,IV.B,Causes et 8D,"M06,A12",P,pending
+ASQ-Y,IV.C,Action corrective,A12,C,pending
+ASQ-Y,IV.D,Prévention,"A12,C01",P,pending
+ASQ-Y,IV.E.1,Lois,M04,C,pending
+ASQ-Y,IV.E.2,Causes communes et spéciales,C02,C,pending
+ASQ-Y,IV.F.1,Corrélation,A09,C,pending
+ASQ-Y,IV.F.2,Régression,I04,C,pending
+ASQ-Y,IV.G,Hypothèses,A03,C,pending
+ASQ-Y,V.A.1,Kaizen,I02,P,pending
+ASQ-Y,V.A.2,PDCA,C07,C,pending
+ASQ-Y,V.A.3,Bilan,C07,C,pending
+ASQ-Y,V.B.1,Contrôle,C07,C,pending
+ASQ-Y,V.B.2,Cartes,C02,C,pending
+ASQ-Y,V.B.3,Versions,C10,C,pending
+ASQ-Y,V.B.4,SOP,A12,P,pending
+ASQ-G,I.A.1,Valeur,D01,C,pending
+ASQ-G,I.A.2,Alignement,D06,C,pending
+ASQ-G,I.A.3,Tableau de bord,D15,P,pending
+ASQ-G,I.B.1,Lean,D02,C,pending
+ASQ-G,I.B.2,VSM,D04,P,pending
+ASQ-G,I.C.1,DMADV IDOV,D01,P,pending
+ASQ-G,I.C.2,AMDEC,M07,C,pending
+ASQ-G,I.C.3,Produit ou processus,M07,P,pending
+ASQ-G,II.A.1,Sélection,D06,C,pending
+ASQ-G,II.A.2,Processus,D04,C,pending
+ASQ-G,II.A.3,Benchmark,D06,P,pending
+ASQ-G,II.A.4,Variables,D04,C,pending
+ASQ-G,II.A.5,Propriétaire,D07,C,pending
+ASQ-G,II.B.1,Clients,D05,C,pending
+ASQ-G,II.B.2,Collecte VOC,D05,P,pending
+ASQ-G,II.B.3,Exigences QFD,D05,C,pending
+ASQ-G,II.C.1,Méthode,D01,C,pending
+ASQ-G,II.C.2,Charte,D06,C,pending
+ASQ-G,II.C.3,Périmètre,D06,C,pending
+ASQ-G,II.C.4,Indicateurs,D08,C,pending
+ASQ-G,II.C.5,Calendrier,D12,C,pending
+ASQ-G,II.C.6,Documentation,D12,P,pending
+ASQ-G,II.C.7,Risques,"D12,M07",P,pending
+ASQ-G,II.C.8,Clôture,C07,P,pending
+ASQ-G,II.D,Outils de management,D11,P,pending
+ASQ-G,II.E.1,Performance,"D08,M10,M13",C,pending
+ASQ-G,II.E.2,Communication,"D07,C07",C,pending
+ASQ-G,II.F.1,Évolution,D07,P,pending
+ASQ-G,II.F.2,RACI,D07,C,pending
+ASQ-G,II.F.3,Facilitation,D11,C,pending
+ASQ-G,II.F.4,Échanges,D07,P,pending
+ASQ-G,III.A,Comparer procédure et pratique,"D04,M01",P,pending
+ASQ-G,III.B.1,Probabilités,"M04,M12",C,pending
+ASQ-G,III.B.2,TCL,A02,C,pending
+ASQ-G,III.C,Lois,"M04,M12",C,pending
+ASQ-G,III.D.1,Échelles,M02,C,pending
+ASQ-G,III.D.2,Échantillonnage,M05,C,pending
+ASQ-G,III.D.3,Descriptif,M03,C,pending
+ASQ-G,III.D.4,Graphiques,M02,P,pending
+ASQ-G,III.E,Système de mesure,"M08,M09",P,pending
+ASQ-G,III.F.1,Spécifications,M10,C,pending
+ASQ-G,III.F.2,Étude de capabilité,M10,C,pending
+ASQ-G,III.F.3,Indices,"M10,M13",C,pending
+ASQ-G,III.F.4,Décalage sigma,M13,P,pending
+ASQ-G,IV.A.1,Multi-Vari,A01,P,pending
+ASQ-G,IV.A.2,Corrélation et droite,"A09,I04",C,pending
+ASQ-G,IV.B.1,Hypothèses,A03,C,pending
+ASQ-G,IV.B.2,Tests,"A05,A06,A08",P,pending
+ASQ-G,IV.C.1,Écart,A11,C,pending
+ASQ-G,IV.C.2,Causes,"M06,A11",C,pending
+ASQ-G,V.A.1,Vocabulaire DOE,I06,C,pending
+ASQ-G,V.A.2,Interactions,I06,P,pending
+ASQ-G,V.B,Pilote et simulation,"I07,I08",P,pending
+ASQ-G,V.C.1,Flux,"I02,C01",C,pending
+ASQ-G,V.C.2,Changement de série,I03,C,pending
+ASQ-G,V.C.3,Kaizen,I02,P,pending
+ASQ-G,VI.A.1,SPC,C02,C,pending
+ASQ-G,VI.A.2,Sous-groupes,C04,C,pending
+ASQ-G,VI.A.3,Construction des cartes,"C03,C04,C05,C10",P,pending
+ASQ-G,VI.B.1,Plan,C07,C,pending
+ASQ-G,VI.B.2,Documentation,C10,C,pending
+ASQ-G,VI.B.3,Formation,C10,P,pending
+ASQ-G,VI.B.4,Audit,C10,P,pending
+ASQ-G,VI.B.5,PDCA,C07,C,pending
+ASQ-G,VI.C.1,TPM,I03,P,pending
+ASQ-G,VI.C.2,Visuel,C09,C,pending
