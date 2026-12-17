@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "updated": "2026-12-16",
+  "version": "2.0",
+  "updated": "2026-12-17",
   "language": "fr",
   "notice": "Formation indépendante non agréée ; exemples et QCM originaux, données fictives. Ne remplace pas un cours certifiant ni la documentation officielle. Toute modification d'un processus de sécurité exige les autorisations et validations applicables.",
   "phases": {
@@ -8,7 +8,8 @@
     "M": "Measure — Mesurer",
     "A": "Analyze — Analyser",
     "I": "Improve — Améliorer",
-    "C": "Control — Maîtriser"
+    "C": "Control — Maîtriser",
+    "O": "Notions générales ASQ"
   },
   "lessons": [
     {
@@ -23,7 +24,12 @@
       ],
       "example": "Dans un atelier fictif, les ordres de travail sont souvent retournés pour données manquantes et ont un délai très variable. Lean examine les attentes et transmissions, Six Sigma identifie les facteurs associés aux défauts et à la dispersion.",
       "exercise": "Choisis une méthode : erreur connue dans un formulaire, délais chroniques de cause inconnue, nouveau service à concevoir.",
-      "solution": "Correction directe, DMAIC, puis DMADV ou méthode de conception adaptée."
+      "solution": "Correction directe, DMAIC, puis DMADV ou méthode de conception adaptée.",
+      "refs": "1.1.1–4 · 1.4.1–3 / I.A, I.C.1",
+      "workshop": {
+        "prompt": "Un centre prépare une filière entièrement nouvelle. Une deuxième équipe veut fiabiliser une filière existante. Quels livrables attendre avant de tester une solution ?",
+        "solution": "Pour le nouveau service, DMADV traduit les besoins en exigences mesurables, compare des architectures puis vérifie la conception en conditions représentatives. IDOV insiste sur l’optimisation de la conception avant vérification. Pour le service existant, DMAIC part d’un écart mesuré. Avant Improve, exige une définition commune de Y, une mesure crédible et des preuves reliant certains X à Y. Une liste d’opinions ne franchit pas ce jalon."
+      }
     },
     {
       "id": "D02",
@@ -37,7 +43,12 @@
       ],
       "example": "Un équipement attend deux jours un emplacement ou une validation alors que le traitement actif dure vingt minutes. Sépare attentes évitables et contrôles obligatoires.",
       "exercise": "Classe une attente de signature, un dossier refait, un déplacement inutile et un contrôle obligatoire.",
-      "solution": "Attente ; défaut/reprise ; mouvement ; activité nécessaire sans valeur directe, à optimiser sans supprimer l'exigence."
+      "solution": "Attente ; défaut/reprise ; mouvement ; activité nécessaire sans valeur directe, à optimiser sans supprimer l'exigence.",
+      "refs": "1.4.4 / I.B",
+      "workshop": {
+        "prompt": "Un opérateur parcourt 80 m à vide pour chercher un chariot, déplace ensuite les dossiers sur 80 m et ressaisit leurs numéros. Distingue les gaspillages.",
+        "solution": "Le déplacement humain inutile relève de Motion. Le trajet des dossiers relève de Transportation. La double saisie relève de l’excès de traitement. Trace séparément les parcours sur un plan spaghetti, mesure les fréquences et vérifie pourquoi les deux saisies existent. Une vérification indépendante exigée doit conserver sa fonction si tu modifies le flux."
+      }
     },
     {
       "id": "D03",
@@ -51,7 +62,12 @@
       ],
       "example": "Trois références visuellement proches sont rangées dans des emplacements identifiés, avec contrôle de réapprovisionnement et validation des références.",
       "exercise": "Construis une démarche 5S pour une armoire de pièces ; comment vérifier la durabilité ?",
-      "solution": "Inventaire, tri autorisé, emplacements, nettoyage/inspection, standard, propriétaire, audits ; comparer temps de recherche et erreurs sur plusieurs mois."
+      "solution": "Inventaire, tri autorisé, emplacements, nettoyage/inspection, standard, propriétaire, audits ; comparer temps de recherche et erreurs sur plusieurs mois.",
+      "refs": "1.4.5 / I.B, VI.C",
+      "workshop": {
+        "prompt": "Un chantier 5S libère 12 m². Un mois après, le désordre revient. Construis le contrôle.",
+        "solution": "Après tri, rangement et nettoyage, fixe une photo de référence, un responsable de zone et des critères observables. Pour maintenir, vérifie à différents moments et mesure le temps de recherche ainsi que les ruptures. Un excellent score esthétique avec davantage de ruptures révèle un standard mal conçu. Traite les causes du retour des objets plutôt que leur seul déplacement."
+      }
     },
     {
       "id": "D04",
@@ -65,7 +81,12 @@
       ],
       "example": "Un ordre passe demande, validation, préparation, intervention, vérification, clôture ; 45 min actives sur 15 heures ouvrées.",
       "exercise": "60 dossiers en cours, 12 terminés/jour : estime le délai moyen.",
-      "solution": "60/12 = 5 jours selon Little, sous hypothèse de stabilité moyenne."
+      "solution": "60/12 = 5 jours selon Little, sous hypothèse de stabilité moyenne.",
+      "refs": "2.1.2 / I.B.2, II.A, III.A",
+      "workshop": {
+        "prompt": "Un dossier attend 90 minutes, subit 6 minutes de traitement utile, attend 20 minutes puis passe 4 minutes de contrôle obligatoire. Dresse la ligne de temps.",
+        "solution": "Le délai total vaut 120 minutes. Le temps actif vaut 10 minutes. Avec la convention où seul le traitement transforme le résultat pour le client, le ratio de valeur ajoutée est 6/120 = 5 %. Les 4 minutes nécessaires restent explicites. Une VSM ajoute flux d’information, stocks et déclencheurs. Un SIPOC définit d’abord frontières, entrées et destinataires."
+      }
     },
     {
       "id": "D05",
@@ -79,7 +100,12 @@
       ],
       "example": "« Je veux mes équipements plus vite » devient « 90% des dossiers en moins de 24 h ouvrées entre réception et remise à disposition, sans baisse de conformité ».",
       "exercise": "Traduis « données EAM fiables » en deux CTQ.",
-      "solution": "Identifiants uniques vérifiés pour 99% des actifs critiques ; concordance de 98% des enregistrements de test avec les preuves dans un échantillon défini. Seuils à valider."
+      "solution": "Identifiants uniques vérifiés pour 99% des actifs critiques ; concordance de 98% des enregistrements de test avec les preuves dans un échantillon défini. Seuils à valider.",
+      "refs": "1.1.5 · 1.2.2 / II.B",
+      "workshop": {
+        "prompt": "Deux besoins ont des poids 5 et 3. La caractéristique A a des relations 9 et 1, B des relations 3 et 9. Établis la priorité QFD.",
+        "solution": "La maison de la qualité relie les demandes client aux caractéristiques techniques. Calcule par colonne. A vaut 5×9 + 3×1 = 48. B vaut 5×3 + 3×9 = 42. Examine ensuite les incompatibilités techniques dans le toit de la matrice. Si le second besoin est obligatoire, une préférence pondérée ne l’annule pas. Un CTX peut viser le coût ou la livraison en plus de la qualité."
+      }
     },
     {
       "id": "D06",
@@ -93,7 +119,12 @@
       ],
       "example": "Au T3, 90 ordres sur 500 sont retournés pour données manquantes. Cible : 5% maximum d'ici fin T1, sans dégrader le délai ou la conformité.",
       "exercise": "Rédige une charte pour réduire les retards de maintenance.",
-      "solution": "Périmètre, baseline vérifiée, objectif sur taux de retard, sponsor et owner, exclusions, conformité comme garde-fou, calendrier DMAIC."
+      "solution": "Périmètre, baseline vérifiée, objectif sur taux de retard, sponsor et owner, exclusions, conformité comme garde-fou, calendrier DMAIC.",
+      "refs": "1.3.1–2 / II.A, II.C",
+      "workshop": {
+        "prompt": "« Installer un scanner avant juin » est proposé comme objectif. Réécris la charte et définis un benchmark.",
+        "solution": "Précise le défaut observé, son volume, la population et les limites du processus. Exemple fictif, ramener les erreurs d’identification de 6 à 2 % des dossiers entrants avant juin sans augmenter les rejets injustifiés. Compare ensuite avec une équipe interne ou un processus analogue externe. Harmonise unité, période et mix. Le scanner reste une hypothèse à tester."
+      }
     },
     {
       "id": "D07",
@@ -107,7 +138,12 @@
       ],
       "example": "Pour modifier un workflow EAM : owner approuve, administrateur autorisé configure, utilisateurs testent, sponsor arbitre, sécurité valide les exigences concernées.",
       "exercise": "A=3 jours, B=5 jours démarrent ensemble ; C=2 jours attend A et B. Durée minimale ?",
-      "solution": "max(3,5)+2=7 jours. B-C est critique."
+      "solution": "max(3,5)+2=7 jours. B-C est critique.",
+      "refs": "1.1.6 / II.F",
+      "workshop": {
+        "prompt": "Le sponsor impose sa solution, les techniciens se taisent. Comment organiser une décision exploitable ?",
+        "solution": "En phase de tension ou storming, sépare le désaccord technique du conflit de rôle. Demande une génération silencieuse, puis un tour de table sans débat, une clarification et un classement individuel. Cette technique de groupe nominal rend visibles les avis minoritaires. Le facilitateur protège la méthode, le sponsor arbitre les moyens, le propriétaire du processus assurera le maintien. Documente les objections vérifiables."
+      }
     },
     {
       "id": "D08",
@@ -121,7 +157,12 @@
       ],
       "example": "200 dossiers, 4 opportunités chacun, 24 défauts sur 18 dossiers : DPU=0,12 ; DPMO=30 000 ; unités défectueuses=9%. Trois étapes à 95%,90%,98% donnent RTY≈83,79%.",
       "exercise": "500 unités, 3 opportunités chacune, 30 défauts sur 25 unités : calcule DPU, DPMO et taux défectueux.",
-      "solution": "0,06 ; 20 000 ; 5%."
+      "solution": "0,06 ; 20 000 ; 5%.",
+      "refs": "1.2.5 / II.E",
+      "workshop": {
+        "prompt": "Sur 100 dossiers, 90 passent A du premier coup. Parmi ces 90, 81 passent B sans reprise. Douze défauts sont relevés sur dix dossiers avec quatre opportunités chacun. Calcule les indicateurs.",
+        "solution": "FTY de A = 90 %. Le rendement conditionnel de B sur ce flux est 81/90 = 90 %. Le rendement cumulé sans reprise vaut 81 %. DPU = 12/100 = 0,12. DPMO = 12/400 × 10⁶ = 30 000. La proportion de dossiers défectueux vaut 10 %. Distingue événements et dossiers touchés."
+      }
     },
     {
       "id": "D09",
@@ -135,7 +176,12 @@
       ],
       "example": "1 200 reprises/an × 15 min × 50 CHF/h = 15 000 CHF de capacité mobilisée, pas nécessairement d'économies cash.",
       "exercise": "Défauts 40,30,20,10 ; coûts unitaires 1,2,20,5. Quel Pareto de coût ?",
-      "solution": "Coûts 40,60,400,50 : troisième catégorie domine. Les deux premières représentent 70% des fréquences."
+      "solution": "Coûts 40,60,400,50 : troisième catégorie domine. Les deux premières représentent 70% des fréquences.",
+      "refs": "1.2.3–4 · 1.3.3 / II.E",
+      "workshop": {
+        "prompt": "Trois causes entraînent respectivement 60, 30 et 10 reprises à 2, 8 et 50 € pièce. Quel Pareto présenter ?",
+        "solution": "Présente les deux. La fréquence place la première cause en tête. Le coût donne 120, 240 et 500 €, soit 860 €. La troisième cause représente 58,1 % du coût. Vérifie la part réellement évitable. Les défaillances avant livraison sont internes, celles découvertes par le client externes. Prévention et évaluation complètent le coût de la qualité."
+      }
     },
     {
       "id": "D10",
@@ -149,7 +195,12 @@
       ],
       "example": "420 min nettes/jour ; demande 60 dossiers : takt 7 min. Une étape dure 9 min avec une seule ressource : goulot potentiel.",
       "exercise": "360 min/jour, demande 45 unités, étape séquentielle 10 min : takt et capacité ?",
-      "solution": "Takt=8 min ; capacité théorique=36 unités/jour avant pertes. Écart de capacité."
+      "solution": "Takt=8 min ; capacité théorique=36 unités/jour avant pertes. Écart de capacité.",
+      "refs": "1.2.1 / I.B, V.C",
+      "workshop": {
+        "prompt": "Sur 420 minutes disponibles, 140 demandes arrivent. Deux postes en série prennent 2 et 3,5 minutes par dossier. Localise le problème.",
+        "solution": "Le takt est de 3 minutes par demande. Le second poste plafonne à 120 dossiers par période sans perte. Il manque 20 dossiers de capacité. Redistribuer 0,5 minute transférable vers le premier donnerait 2,5 et 3 minutes. Cela laisse peu de marge pour la variabilité. Vérifie la durée réelle, les ressources et la file après essai."
+      }
     },
     {
       "id": "D11",
@@ -162,7 +213,12 @@
       ],
       "example": "Une équipe veut digitaliser une procédure. Affinités pour regrouper besoins ; arbre pour décomposer objectifs ; PDPC pour anticiper panne réseau et erreurs ; matrice pour comparer options ; réseau pour planifier tests et formation.",
       "exercise": "Quel outil utiliser pour anticiper les défaillances d'un plan de migration et préparer les réponses ?",
-      "solution": "PDPC, complété par un registre de risques et des tests selon criticité."
+      "solution": "PDPC, complété par un registre de risques et des tests selon criticité.",
+      "refs": "— / II.D, II.F",
+      "workshop": {
+        "prompt": "Choisis un outil pour chaque étape d’une réunion réunissant 60 idées, des influences croisées et des risques de mise en œuvre.",
+        "solution": "Regroupe d’abord par affinité. Un diagramme des relations repère les influences supposées. Un arbre décompose l’objectif en moyens. Une matrice montre les liens entre deux ensembles, une grille de priorité compare des choix. Un PDPC anticipe ce qui pourrait échouer et les parades. Un réseau ordonne les dépendances. Ajoute SWOT pour séparer forces et faiblesses internes des opportunités et menaces externes."
+      }
     },
     {
       "id": "D12",
@@ -175,7 +231,12 @@
       ],
       "example": "Un pilote de deux semaines dépend de la validation des exigences et d'un environnement de test. L'absence de disponibilité d'un spécialiste est un risque de calendrier et de qualité. Prévois une réponse et une date d'escalade.",
       "exercise": "PERT : a=2 jours, m=5, b=14. Durée attendue et variance ?",
-      "solution": "(2+20+14)/6=6 jours ; variance=(12/6)²=4 jours²."
+      "solution": "(2+20+14)/6=6 jours ; variance=(12/6)²=4 jours².",
+      "refs": "1.3.1 / II.C",
+      "workshop": {
+        "prompt": "A dure 3 jours. B et C suivent A en parallèle pendant 6 et 4 jours. D dure 2 jours après les deux. Détermine le chemin critique.",
+        "solution": "A finit à 3. B finit à 9 et C à 7. D commence à 9 et finit à 11. Le chemin A-B-D est critique. C dispose de deux jours de marge totale si les ressources sont disponibles. La WBS décompose les livrables, le réseau donne les dépendances et le Gantt les situe dans le calendrier."
+      }
     },
     {
       "id": "M01",
@@ -188,7 +249,12 @@
       ],
       "example": "Pour le délai d'un ordre, début = réception de la demande validée ; fin = acceptation technique documentée. Analyse les ordres ouverts séparément pour éviter le biais des seuls clôturés.",
       "exercise": "Définis le taux de PM dans les délais.",
-      "solution": "PM exigibles pendant la période et techniquement terminées avant ou à l'échéance / toutes les PM exigibles selon les règles de périmètre ; source et contrôles de dates documentés."
+      "solution": "PM exigibles pendant la période et techniquement terminées avant ou à l'échéance / toutes les PM exigibles selon les règles de périmètre ; source et contrôles de dates documentés.",
+      "refs": "— / III.D.2",
+      "workshop": {
+        "prompt": "Le temps de clôture est calculé uniquement pour les dossiers terminés vendredi. Pourquoi le chiffre peut-il sous-estimer l’attente ?",
+        "solution": "Les dossiers encore ouverts, souvent les plus longs, disparaissent de l’analyse. Définis une cohorte d’entrées, fixe une date d’observation et publie le nombre de dossiers en cours avec leur âge. Pour une cible à 48 heures, suis chaque entrée pendant au moins 48 heures. Consigne réouvertures, fuseau, pauses admises et provenance des horodatages."
+      }
     },
     {
       "id": "M02",
@@ -202,7 +268,12 @@
       ],
       "example": "Délai continu, nombre d'erreurs discret, classe nominale, priorité ordinale. Utilise histogramme pour le délai, Pareto pour les motifs, run chart pour les dates.",
       "exercise": "Compare les distributions de délai de trois ateliers.",
-      "solution": "Boxplots par atelier, volumes et histogrammes si nécessaire. Vérifier conditions et mix avant comparaison."
+      "solution": "Boxplots par atelier, volumes et histogrammes si nécessaire. Vérifier conditions et mix avant comparaison.",
+      "refs": "2.2.4 / III.D.1,4",
+      "workshop": {
+        "prompt": "Avec 11, 12, 12, 18, 21, 29 minutes, construis une représentation conservant les valeurs et calcule la fréquence cumulée à 18.",
+        "solution": "Dans un diagramme tiges et feuilles, la tige 1 reçoit les feuilles 1, 2, 2, 8 et la tige 2 reçoit 1, 9. La clé indique que 2 suivi de 1 représente 21. Quatre valeurs sur six sont au plus égales à 18. Un histogramme regroupe les valeurs en classes et perd ce détail. Pour des classes inégales, utilise la densité de fréquence."
+      }
     },
     {
       "id": "M03",
@@ -216,7 +287,12 @@
       ],
       "example": "Durées 2,3,3,4,8 : moyenne 4, médiane 3, range 6 ; écarts −2,−1,−1,0,4 ; somme carrés 22 ; variance échantillon 5,5 et s≈2,35.",
       "exercise": "Calcule moyenne, médiane et s pour 4,6,8.",
-      "solution": "Moyenne=6 ; médiane=6 ; s²=(4+0+4)/2=4 ; s=2."
+      "solution": "Moyenne=6 ; médiane=6 ; s²=(4+0+4)/2=4 ; s=2.",
+      "refs": "2.2.1–2 / III.D.3",
+      "workshop": {
+        "prompt": "Pour la série entière [2 | 4 | 4 | 6 | 9], calcule moyenne, médiane, mode et variance d’échantillon.",
+        "solution": "La somme vaut 25. Autour de la moyenne 5, les écarts sont −3, −1, −1, 1, 4 et leurs carrés totalisent 28. La variance estimée vaut 28/(5−1) = 7 et s ≈ 2,65. La médiane et le mode valent 4. Si les cinq valeurs constituent toute la population décrite, la variance descriptive avec diviseur 5 vaut 5,6."
+      }
     },
     {
       "id": "M04",
@@ -230,7 +306,12 @@
       ],
       "example": "Délai normal μ=10 h, σ=2 h ; 14 h a z=2. Deux événements indépendants de probabilités 0,1 et 0,2 ont probabilité conjointe 0,02.",
       "exercise": "Probabilité de défaut 5% sur 100 unités indépendantes : nombre attendu et variance ?",
-      "solution": "Binomiale : np=5, variance=4,75."
+      "solution": "Binomiale : np=5, variance=4,75.",
+      "refs": "2.2.3 · 3.1.2 / III.B–C",
+      "workshop": {
+        "prompt": "Compare la probabilité d’aucun événement pour dix essais indépendants de risque 0,1 et pour un comptage de Poisson de moyenne 1.",
+        "solution": "La binomiale donne (1−0,1)¹⁰ ≈ 0,349. La loi de Poisson donne exp(−1) ≈ 0,368. Même espérance, modèles différents. La première borne le nombre de succès à dix. La seconde modélise des événements sur une exposition. Une normale est continue. Un graphique quantile-quantile compare les quantiles observés aux quantiles théoriques et révèle notamment les écarts dans les queues."
+      }
     },
     {
       "id": "M05",
@@ -244,7 +325,12 @@
       ],
       "example": "Proportion à ±5 points, confiance 95%, p inconnu : 1,96²×0,25/0,05²=384,16, donc 385 dans le modèle indépendant de grande population.",
       "exercise": "σ=6 min, précision ±2 min, z=1,96 : taille approximative ?",
-      "solution": "(1,96×6/2)²=34,57 ; 35."
+      "solution": "(1,96×6/2)²=34,57 ; 35.",
+      "refs": "3.2.2 / III.D.2",
+      "workshop": {
+        "prompt": "Un site traite 900 dossiers de jour et 100 de nuit. Tu prélèves 50 dans chaque strate et observes 4 % et 20 % de défauts. Estime le taux global.",
+        "solution": "Le plan surreprésente la nuit pour gagner en précision locale. Pondère les taux selon la population, 0,9×0,04 + 0,1×0,20 = 5,6 %. La moyenne brute de 12 % correspond à un autre mix. Pour planifier une proportion en sondage aléatoire simple, n ≈ z²p(1−p)/e². À 95 %, p = 0,5 et e = 0,05 donnent 385 après arrondi supérieur avant correction de population finie."
+      }
     },
     {
       "id": "M06",
@@ -258,7 +344,12 @@
       ],
       "example": "Dossiers incomplets : hypothèses formulaire ambigu, référence inconnue, formation, connexion, validation. Une matrice priorise les facteurs selon complétude, délai et sécurité.",
       "exercise": "Deux CTQ ont poids 5 et 3. X1 relation 9 et 1 ; X2 relation 3 et 9. Scores ?",
-      "solution": "X1=48 ; X2=42. X1 à examiner d'abord selon cette matrice, sans conclure causalité."
+      "solution": "X1=48 ; X2=42. X1 à examiner d'abord selon cette matrice, sans conclure causalité.",
+      "refs": "2.1.1,3 / IV.C",
+      "workshop": {
+        "prompt": "Deux sorties ont pour poids 8 et 2. Les liens supposés de X1 valent 3 et 9, ceux de X2 valent 9 et 1. Construis la matrice X-Y.",
+        "solution": "L’arête de poisson organise les hypothèses par famille. La matrice les hiérarchise. X1 reçoit 8×3 + 2×9 = 42 et X2 reçoit 8×9 + 2×1 = 74. Pour X2, écris la prédiction observable et le facteur susceptible de créer une fausse association. Recueille ensuite les données contradictoires autant que favorables."
+      }
     },
     {
       "id": "M07",
@@ -272,7 +363,12 @@
       ],
       "example": "Un formulaire associe un mauvais identifiant à un test. Effet : historique incorrect. Causes : saisie libre, confusion, absence de validation. Contrôles possibles : lecture d'identifiant vérifié, validation de correspondance et exception gérée.",
       "exercise": "S=9, O=3, D=4 ; après contrôle O=2,D=2. RPN avant/après ?",
-      "solution": "108 puis 36. Gravité 9 demeure ; vérifier efficacité et critères de risque."
+      "solution": "108 puis 36. Gravité 9 demeure ; vérifier efficacité et critères de risque.",
+      "refs": "2.1.4 / I.C.2–3",
+      "workshop": {
+        "prompt": "Une interface permet de sélectionner deux actifs homonymes. Un agent saute aussi l’étape de confirmation. Distingue DFMEA et PFMEA.",
+        "solution": "La DFMEA étudie la conception, ici l’ambiguïté des identifiants affichés. La PFMEA étudie l’exécution du travail, ici la confirmation omise. Pour chaque mode, remonte à la cause puis descends vers l’effet client. Deux notes 10×2×3 et 3×5×4 donnent 60 mais les gravités diffèrent. Évalue les effets critiques indépendamment du classement et vérifie les actions avant recotation."
+      }
     },
     {
       "id": "M08",
@@ -286,7 +382,12 @@
       ],
       "example": "Référence 10,00, moyenne 10,30, s=0,02 : biais +0,30 ; mesure précise mais décalée.",
       "exercise": "Deux instruments : moyenne 100,0 et 100,8 pour référence 100 ; s=0,5 et 0,1. Compare.",
-      "solution": "Premier peu biaisé mais moins précis ; second plus précis et biaisé +0,8. Aptitude dépend des tolérances, incertitudes et corrections autorisées."
+      "solution": "Premier peu biaisé mais moins précis ; second plus précis et biaisé +0,8. Aptitude dépend des tolérances, incertitudes et corrections autorisées.",
+      "refs": "2.3.1–2 / III.E",
+      "workshop": {
+        "prompt": "Trois références 10, 50, 90 donnent en moyenne 11, 53, 95. Un décalage fixe de trois suffit-il ?",
+        "solution": "Les biais sont +1, +3 et +5. Une correction de trois laisserait −2, 0 et +2. Le biais varie avec le niveau, ce qui indique un problème possible de linéarité. Répète aux différents niveaux pour quantifier l’incertitude. Suis aussi une référence dans le temps pour la stabilité. Des lectures très groupées peuvent rester biaisées."
+      }
     },
     {
       "id": "M09",
@@ -295,11 +396,17 @@
       "title": "Gage R&R variable et accord attribut",
       "theory": [
         "Un Gage R&R sépare répétabilité et reproductibilité. Un plan croisé typique utilise plusieurs pièces couvrant la variation réelle, plusieurs opérateurs et répétitions, en ordre aléatoire et si possible aveugle. Plan imbriqué possible si mesure destructive. L'ANOVA estime les composantes de variance et interaction opérateur×pièce. σGRR = racine de la somme des composantes pertinentes. La variation totale inclut variation entre pièces. %study variation=100×σGRR/σtotal ; %contribution=100×σGRR²/σtotal² ; %tolerance=100×6σGRR/(USL−LSL), sous convention 6σ. Ce sont des mesures différentes. Les seuils courants <10%, 10–30%, >30% sont des guides contextuels, pas des règles universelles. ndc≈1,41×σpièce/σGRR, tronqué selon méthode, exprime la capacité de discrimination.",
-        "Pour un classement attribut, fais évaluer des cas représentatifs plusieurs fois ; compare accord intra, inter-évaluateurs et avec un standard. Le kappa corrige l'accord attendu par hasard mais dépend notamment de la prévalence. Examine faux positifs et faux négatifs, surtout les cas critiques."
+        "Pour un classement attribut, fais évaluer des cas représentatifs plusieurs fois ; compare accord intra, inter-évaluateurs et avec un standard. Le kappa corrige l'accord attendu par hasard mais dépend notamment de la prévalence. Examine faux positifs et faux négatifs, surtout les cas critiques.",
+        "Accord attribut. Sur 100 décisions, deux évaluateurs acceptent ensemble 70 pièces et refusent ensemble 10. Chacun en accepte 10 que l’autre refuse. Accord observé 80 %. Chacun accepte 80 %, donc accord attendu selon les marges 0,8²+0,2² = 0,68. Kappa = (0,80−0,68)/(1−0,68) = 0,375. Pour mesurer la justesse, compare séparément à un étalon et distingue faux rejets et fausses acceptations."
       ],
       "example": "σrepeat=0,20 ; σreprod=0,15 indépendantes : σGRR=0,25. Avec σpièces=1, σtotal≈1,031 et %study variation≈24,3%, %contribution≈5,88%.",
       "exercise": "σGRR=0,1, tolérance totale 4. %tolerance avec 6σ ?",
-      "solution": "6×0,1/4×100=15%. Évaluer selon usage et risque."
+      "solution": "6×0,1/4×100=15%. Évaluer selon usage et risque.",
+      "refs": "2.3.3–4 / III.E",
+      "workshop": {
+        "prompt": "Les composantes indépendantes de répétabilité, reproductibilité et pièce à pièce ont des écarts-types 2, 1 et 4. Quantifie la mesure.",
+        "solution": "Les variances s’ajoutent. GRR vaut √5 et l’écart-type total √21. La contribution en variance est 5/21 = 23,8 %. Le pourcentage de variation d’étude vaut √(5/21) = 48,8 %. Précise le dénominateur avant de comparer des rapports. En étude croisée, les mêmes pièces sont relues à l’aveugle par chaque opérateur dans un ordre aléatoire. Une mesure destructive peut exiger un plan imbriqué."
+      }
     },
     {
       "id": "M10",
@@ -313,7 +420,12 @@
       ],
       "example": "LSL=8,USL=12,μ=10,5,σwithin=0,5 : Cp=1,33 ; Cpk=min(1,5/1,5,2,5/1,5)=1.",
       "exercise": "LSL=90,USL=110, moyenne 102, σwithin=2. Cp/Cpk ?",
-      "solution": "Cp=1,67 ; Cpk=1,33."
+      "solution": "Cp=1,67 ; Cpk=1,33.",
+      "refs": "2.4.1–2 / III.F",
+      "workshop": {
+        "prompt": "Spécifications 90 et 110, moyenne 106, sigma interne 2, écart-type global 4. Interprète les quatre indices.",
+        "solution": "Cp = 20/12 = 1,67. Le côté supérieur limite Cpk à 4/6 = 0,67. Pp = 20/24 = 0,83 et Ppk = 4/12 = 0,33. Le décentrage pénalise la capacité et la dispersion globale suggère une variation supplémentaire à explorer chronologiquement. Vérifie la stabilité et le modèle de distribution avant de prédire une proportion hors limites."
+      }
     },
     {
       "id": "M11",
@@ -326,7 +438,12 @@
       ],
       "example": "0 défaut sur 100 observations ne signifie pas zéro risque : borne approximative 95% de 3%. 12 dossiers non conformes sur 200 donnent 6%, avec incertitude.",
       "exercise": "48 unités non conformes sur 600 et 65 défauts en tout. Taux défectueux et DPU ?",
-      "solution": "8% ; 65/600≈0,1083."
+      "solution": "8% ; 65/600≈0,1083.",
+      "refs": "2.4.3–4 / III.F",
+      "workshop": {
+        "prompt": "Aucun échec sur 100 essais indépendants de même probabilité. Peut-on défendre un taux inférieur à 1 % avec 95 % de confiance unilatérale ?",
+        "solution": "Cherche le taux p pour lequel la chance de zéro vaut 5 %. Résous (1−p)¹⁰⁰ = 0,05. La borne supérieure exacte est 1−0,05^(1/100) ≈ 2,95 %. Il faut au moins 299 essais sans échec pour passer sous 1 % avec cette méthode. Ce calcul suppose un plan fixé et des essais représentatifs."
+      }
     },
     {
       "id": "M12",
@@ -340,7 +457,12 @@
       ],
       "example": "Choisir 3 dossiers parmi 8 donne C(8,3)=56 ; les ordonner donne 8×7×6=336.",
       "exercise": "Combien de paires différentes parmi 10 techniciens sans ordre ?",
-      "solution": "C(10,2)=45."
+      "solution": "C(10,2)=45.",
+      "refs": "— / III.B–C",
+      "workshop": {
+        "prompt": "Une commission choisit trois dossiers parmi huit sans remise. Deux des huit sont erronés. Calcule la probabilité d’en détecter au moins un.",
+        "solution": "Il existe C(8,3) = 56 choix équiprobables sans ordre. Parmi eux, C(6,3) = 20 évitent les erreurs. Le complément donne 36/56 = 64,3 %. Le tirage suit un schéma hypergéométrique. Avec remise, les probabilités resteraient constantes et le complément vaudrait 1−(6/8)³. Ne mélange pas permutations et combinaisons."
+      }
     },
     {
       "id": "M13",
@@ -354,7 +476,12 @@
       ],
       "example": "LSL=8, USL=12, μ=10,5, T=10, σ=0,5. Cpm=4/[6√(0,25+0,25)]≈0,943.",
       "exercise": "LSL=90, USL=110, T=100, μ=100, σ=2. Cpm ?",
-      "solution": "20/(6×2)=1,667 ; égale Cp dans cet exemple centré à la cible."
+      "solution": "20/(6×2)=1,667 ; égale Cp dans cet exemple centré à la cible.",
+      "refs": "2.4.1 / III.F",
+      "workshop": {
+        "prompt": "Limites 40 et 60, cible 50, moyenne 54 et sigma 3. Comment la perte par rapport à la cible modifie-t-elle l’indice ?",
+        "solution": "La moyenne quadratique autour de la cible combine variance et biais au carré. La racine vaut √(9+16) = 5. Cpm vaut 20/(6×5) = 0,667. Cp vaut 1,111. Cpk vaut aussi 0,667 ici par coïncidence. Cpm pénalise l’éloignement de la cible, Cpk se fonde sur la limite la plus proche."
+      }
     },
     {
       "id": "A01",
@@ -367,7 +494,12 @@
       ],
       "example": "Équipe A a 12 défauts sur 400 dossiers ; B a 8 sur 100. Les comptes classent A en tête ; taux A=3%, B=8%. Vérifie le mix des dossiers.",
       "exercise": "Deux fournisseurs livrent 20 défauts/1000 et 12/200. Compare.",
-      "solution": "2% contre 6%. Examiner les conditions, type d'actif et incertitude avant d'attribuer l'écart au fournisseur."
+      "solution": "2% contre 6%. Examiner les conditions, type d'actif et incertitude avant d'attribuer l'écart au fournisseur.",
+      "refs": "3.1.1 / IV.A",
+      "workshop": {
+        "prompt": "Trois pièces consécutives sont mesurées à gauche et à droite le matin puis le soir. Comment séparer les sources de variation ?",
+        "solution": "Dans chaque pièce, relie les deux positions pour voir la variation interne. Compare ensuite les centres des pièces dans une même période, puis les centres des périodes. Un décalage gauche-droite constant suggère une piste spatiale. Si seul l’opérateur change le soir, heure et opérateur restent confondus. Croise les opérateurs et périodes avant de conclure."
+      }
     },
     {
       "id": "A02",
@@ -381,7 +513,12 @@
       ],
       "example": "n=25, x̄=12, s=5 : SE=1. Avec t critique 2,064 (24 ddl), IC95%≈[9,936;14,064].",
       "exercise": "n=100, s=20, x̄=80 ; z≈1,96 pour approximation. Calcule IC95%.",
-      "solution": "SE=2 ; 80±3,92 = [76,08;83,92]. Utiliser t exact si approprié."
+      "solution": "SE=2 ; 80±3,92 = [76,08;83,92]. Utiliser t exact si approprié.",
+      "refs": "3.2.1,3 / III.B",
+      "workshop": {
+        "prompt": "Une population de délais a une moyenne de 30 minutes et un écart-type de 12. On moyenne 36 observations indépendantes. Estime la chance de dépasser 34.",
+        "solution": "L’erreur-type de la moyenne vaut 12/√36 = 2. Le score standardisé est (34−30)/2 = 2. Sous approximation normale la queue supérieure vaut environ 2,28 %. Le théorème central limite concerne les moyennes répétées. Une forte asymétrie peut rendre l’approximation médiocre et une dépendance invalide la formule simple."
+      }
     },
     {
       "id": "A03",
@@ -395,7 +532,12 @@
       ],
       "example": "p=0,03, alpha=0,05, différence moyenne 0,1 min alors que le projet exige 5 min : résultat statistiquement significatif mais peu pertinent.",
       "exercise": "p=0,08, alpha=0,05. Quelle conclusion et limite ?",
-      "solution": "Ne pas rejeter H0 ; données insuffisantes pour conclure à une différence au seuil choisi, mais pas preuve d'égalité."
+      "solution": "Ne pas rejeter H0 ; données insuffisantes pour conclure à une différence au seuil choisi, mais pas preuve d'égalité.",
+      "refs": "3.3.1–4 / IV.B",
+      "workshop": {
+        "prompt": "Un gain estimé de 0,4 minute a un IC à 95 % de 0,1 à 0,7. Le gain minimal utile est une minute. Décide.",
+        "solution": "Avec le test bilatéral associé, zéro est exclu mais toute la plage reste sous le seuil métier. Fixe avant collecte l’effet à détecter. Pour deux moyennes indépendantes équilibrées, approximation normale n par bras ≈ 2(1,96+0,84)²σ²/δ² à 5 % bilatéral et 80 % de puissance. Avec σ = 3 et δ = 1, arrondis 141,12 à 142 puis affine pour le test réel."
+      }
     },
     {
       "id": "A04",
@@ -409,7 +551,12 @@
       ],
       "example": "Même 25 appareils mesurés avant/après une modification approuvée : t apparié sur différences si approprié ; deux groupes d'appareils indépendants : Welch.",
       "exercise": "Choisis un test pour la proportion de dossiers rejetés dans deux groupes indépendants et pour trois moyennes d'ateliers.",
-      "solution": "Test de deux proportions (ou exact selon effectifs) ; ANOVA ou Welch ANOVA selon hypothèses."
+      "solution": "Test de deux proportions (ou exact selon effectifs) ; ANOVA ou Welch ANOVA selon hypothèses.",
+      "refs": "3.3.4 / IV.B",
+      "workshop": {
+        "prompt": "On compare deux outils en chronométrant les mêmes 18 personnes. Puis on classe chaque essai conforme ou non. Peut-on garder le même test ?",
+        "solution": "Pour le temps, travaille sur les 18 différences et vérifie leur distribution pour un t apparié. Randomise l’ordre pour limiter l’apprentissage. Pour la conformité appariée, McNemar exploite les paires discordantes. Avec peu de discordances, une version binomiale exacte est appropriée. Les 36 enregistrements ne représentent pas 36 personnes indépendantes."
+      }
     },
     {
       "id": "A05",
@@ -419,11 +566,18 @@
       "theory": [
         "Pour un échantillon, t=(x̄−μ0)/(s/√n), ddl=n−1. Pour un t apparié, calcule di=après−avant puis t=(d̄−0)/(sd/√n). Pour deux échantillons indépendants, Welch utilise t=(x̄1−x̄2)/√(s1²/n1+s2²/n2) et ddl approchés ; le t pooled suppose variances égales et utilise une variance combinée. Les tests supposent indépendance et distribution appropriée des données/différences ; robustesse dépend de taille et forme.",
         "Pour tester une variance de population normale, χ²=(n−1)s²/σ0² avec ddl=n−1. Les tests F de deux variances sont sensibles à non-normalité ; Levene ou Brown-Forsythe sont souvent plus robustes. L'égalité des variances ne doit pas être déduite automatiquement d'un p>0,05.",
-        "Calcule statistique, ddl, p ou compare au seuil critique ; donne la différence estimée et son intervalle. Si une procédure teste de nombreuses variables, anticipe multiplicité et évite sélection a posteriori des résultats."
+        "Calcule statistique, ddl, p ou compare au seuil critique ; donne la différence estimée et son intervalle. Si une procédure teste de nombreuses variables, anticipe multiplicité et évite sélection a posteriori des résultats.",
+        "Deux groupes indépendants. Pour n₁ = n₂ = 10, moyennes 15 et 12, écarts-types 4 et 2, pose a = 16/10 et b = 4/10. Welch donne t = 3/√(a+b) = 2,121. Les degrés de liberté valent (a+b)²/[a²/9+b²/9] ≈ 13,24. Le seuil bilatéral de 5 % est proche de 2,16. Le résultat ne permet pas de rejeter l’égalité. Ce n’est pas une preuve d’équivalence.",
+        "Pour tester l’égalité des variances de ces deux populations supposées normales, le rapport fixé dans cet ordre est 16/4 = 4. Les degrés de liberté sont 9 et 9. La borne supérieure bilatérale à 5 % est environ 4,026. Le rapport est juste en dessous. N’utilise pas ce résultat comme preuve que les variances sont identiques. Une analyse de sensibilité avec Levene centré sur la médiane est utile quand les queues sont lourdes."
       ],
       "example": "n=25, moyenne=12, s=5, H0 μ=10 : t=(12−10)/(5/5)=2, ddl24. Bilatéral à 5%, critique≈2,064 : ne pas rejeter ; ne prouve pas égalité.",
       "exercise": "n=16, différence moyenne appariée −3, sd=4. t et ddl ?",
-      "solution": "SE=1 ; t=−3 ; ddl=15. Comparer à t critique selon alpha ; interpréter le signe."
+      "solution": "SE=1 ; t=−3 ; ddl=15. Comparer à t critique selon alpha ; interpréter le signe.",
+      "refs": "3.4.1–2 / IV.B",
+      "workshop": {
+        "prompt": "Seize différences indépendantes approximativement normales ont moyenne 3 et écart-type 4. Teste une moyenne nulle et prépare un test de variance contre 9.",
+        "solution": "Erreur-type = 4/4 = 1. Le t observé vaut 3 avec 15 degrés de liberté. La valeur critique bilatérale à 5 % vaut environ 2,131. L’intervalle est [0,869 ; 5,131]. Pour la variance, χ² = 15×16/9 = 26,67 avec 15 degrés de liberté. Compare aux bornes 6,262 et 27,488. La variance de référence reste compatible au seuil bilatéral de 5 %."
+      }
     },
     {
       "id": "A06",
@@ -433,11 +587,18 @@
       "theory": [
         "Une ANOVA à un facteur compare les moyennes de k groupes indépendants. H0 : toutes les moyennes égales ; H1 : au moins une diffère. Décompose somme des carrés totale en variation entre groupes (SSB) et dans groupes (SSW). ddl entre=k−1, ddl dans=N−k ; MS=SS/ddl ; F=MSB/MSW. Une grande statistique F indique que variation entre groupes domine la variation interne.",
         "Hypothèses classiques : indépendance, résidus approximativement normaux et variances homogènes. Inspecte graphiques de résidus, Q-Q plots et tests de variance ; Welch ANOVA est une alternative pour variances différentes. Si F significatif, le test global ne dit pas quels groupes diffèrent : utilise comparaisons post-hoc adaptées (Tukey sous hypothèses usuelles, Games-Howell pour variances inégales), correction de multiplicité et taille d'effet.",
-        "Dimensionne l'expérience selon effet minimal et dispersion, avec répartition représentative et mesures indépendantes. Ne traite pas des répétitions du même actif comme groupes indépendants. Les blocs ou mesures répétées demandent un modèle adapté."
+        "Dimensionne l'expérience selon effet minimal et dispersion, avec répartition représentative et mesures indépendantes. Ne traite pas des répétitions du même actif comme groupes indépendants. Les blocs ou mesures répétées demandent un modèle adapté.",
+        "Planifier une ANOVA. Pour trois groupes équilibrés de moyennes attendues 10, 12, 14 avec sigma commun 4, la moyenne générale cible vaut 12. L’effet standardisé f = √[(4+0+4)/3]/4 ≈ 0,408. Pour n par groupe, cherche le premier n donnant au moins la puissance voulue sous une loi F non centrale, degrés de liberté 2 et 3n−3, non-centralité 3nf². Le seuil critique vient de la F centrale au quantile 1−α. Prévois les exclusions avant de lancer les mesures. À α = 5 % et pour une puissance de 80 %, on obtient 21 observations par groupe, soit 63 au total et une puissance calculée de 81,5 %.",
+        "Normalité et dispersion. Sur un graphique quantile-quantile des résidus, inspecte les extrémités, puis les écarts par groupe. Un Shapiro-Wilk à p = 0,18 ne prouve pas la normalité. Un Levene à p = 0,01 fournit un signal contre l’homogénéité au seuil de 5 %. Si les observations sont indépendantes et le modèle de moyenne pertinent, compare l’ANOVA de Welch au résultat classique. En cas de répétitions sur les mêmes personnes, revois d’abord le plan."
       ],
       "example": "3 groupes, N=30, SSB=80, SSW=135 : MSB=80/2=40 ; MSW=135/27=5 ; F=8, ddl(2,27). Comparer au seuil ou p du logiciel.",
       "exercise": "4 groupes, N=40, SSB=90, SSW=180 : F ?",
-      "solution": "MSB=30 ; MSW=5 ; F=6, ddl(3,36)."
+      "solution": "MSB=30 ; MSW=5 ; F=6, ddl(3,36).",
+      "refs": "3.4.3 / IV.B",
+      "workshop": {
+        "prompt": "Trois groupes indépendants de cinq observations donnent une somme des carrés intergroupes de 48 et résiduelle de 36. Construis l’ANOVA.",
+        "solution": "Les degrés de liberté valent 2 et 12. Les carrés moyens valent 24 et 3. F = 8 dépasse le seuil à 5 % voisin de 3,89. Au moins une moyenne diffère. Examine indépendance, graphique normal des résidus et dispersion par groupe. Si les variances sont très différentes, envisage Welch. Pour localiser les différences, contrôle la multiplicité avec une procédure adaptée comme Tukey sous variances communes."
+      }
     },
     {
       "id": "A07",
@@ -447,11 +608,20 @@
       "theory": [
         "Les tests non paramétriques ne sont pas exempts d'hypothèses. Mann-Whitney compare deux groupes indépendants sur les rangs (interprétation de décalage de médiane seulement si formes compatibles). Kruskal-Wallis étend aux groupes indépendants multiples ; Mood's median test compare des proportions de valeurs de part et d'autre d'une médiane commune, sous conditions. Friedman compare plusieurs traitements appariés/blocs via rangs. Le test du signe analyse le sens des différences autour d'une médiane ; Wilcoxon signed-rank utilise rangs des différences appariées et suppose notamment une symétrie appropriée pour l'interprétation de décalage.",
         "Choisis selon indépendance, appariement, échelle et paramètre d'intérêt. Les valeurs égales et petits effectifs affectent le calcul exact ; utilise logiciel/table adaptés. Les méthodes de rang peuvent détecter une différence de distribution qui n'est pas seulement une différence de médiane. Présente médianes, quantiles et effets pratiques.",
-        "Un délai très asymétrique peut justifier une transformation, un modèle adapté ou un test de rang selon la question. Ne choisis pas le test qui donne le plus petit p après essais multiples."
+        "Un délai très asymétrique peut justifier une transformation, un modèle adapté ou un test de rang selon la question. Ne choisis pas le test qui donne le plus petit p après essais multiples.",
+        "Deux groupes indépendants. Pour A = 1, 2, 4 et B = 3, 5, 6, classe les six valeurs ensemble. La somme des rangs de A est 7. U_A = 7 − 3×4/2 = 1 et U_B = 9−1 = 8. Sur les 20 répartitions équiprobables de trois rangs, deux donnent U_A ≤ 1. Par symétrie p bilatérale exacte = 4/20 = 0,20. Un petit U ne suffit donc pas pour conclure avec si peu de données.",
+        "Trois groupes indépendants. Pour A = 1,2, B = 3,4 et C = 5,6, les sommes de rangs sont 3,7,11. Kruskal-Wallis donne H = 12/[6×7] × (9/2+49/2+121/2) − 3×7 ≈ 4,57. Les groupes sont trop petits pour privilégier l’approximation χ². Sur 90 répartitions étiquetées, les six permutations des trois paires adjacentes maximisent H. La probabilité exacte vaut 6/90 ≈ 0,067. Corrige les ex æquo dans les cas réels.",
+        "Test de la médiane de Mood. A = 1,2,3,8 et B = 4,5,6,7. La médiane commune est 4,5. A compte trois valeurs en dessous et une au-dessus. B en compte une et trois. Les effectifs théoriques valent deux partout. Utilise ici Fisher bilatéral, 34/70 ≈ 0,486, plutôt que le χ² asymptotique. Précise le traitement des égalités à la médiane. Réduire les valeurs à deux catégories fait perdre de l’information.",
+        "Trois méthodes dans quatre blocs. Classe les temps à l’intérieur de chaque bloc. Si chaque bloc donne A premier, B deuxième et C troisième, les sommes sont 4, 8 et 12. Friedman donne 12/(4×3×4) × (16+64+144) − 3×4×4 = 8. Sous permutations indépendantes dans chaque bloc, six configurations sur 6⁴ atteignent ce maximum, soit p ≈ 0,00463. La variabilité du niveau moyen entre agents est ainsi neutralisée."
       ],
       "example": "Trois fournisseurs indépendants avec délais très asymétriques : Kruskal-Wallis si la question porte sur distributions/rangs ; pour mêmes actifs soumis à trois méthodes, Friedman.",
       "exercise": "Même 20 techniciens notent deux interfaces sur échelle ordinale ; quelles options ?",
-      "solution": "Test du signe pour direction des différences, ou Wilcoxon signed-rank si les différences/rangs et hypothèses conviennent."
+      "solution": "Test du signe pour direction des différences, ou Wilcoxon signed-rank si les différences/rangs et hypothèses conviennent.",
+      "refs": "3.5.1–6 / IV.B",
+      "workshop": {
+        "prompt": "Différences appariées +1, −2, +3, +4, +5, +6. Calcule le test du signe et prépare Wilcoxon.",
+        "solution": "Cinq signes positifs sur six. Sous équiprobabilité, p bilatérale exacte = 2×(6+1)/64 = 0,21875. Pour Wilcoxon, classe les valeurs absolues puis restitue les signes. W+ = 1+3+4+5+6 = 19 et W− = 2. Sous symétrie et sans ex æquo, seules les sommes 0, 1 et 2 dans chaque queue sont aussi extrêmes, soit 6/64. Aucune des deux méthodes ne rejette à 5 %."
+      }
     },
     {
       "id": "A08",
@@ -465,7 +635,12 @@
       ],
       "example": "Avant : 30/200=15%, après : 10/200=5%, groupes indépendants. ppool=0,10, SE≈0,03, z≈3,33 : différence détectable sous hypothèses. Examiner mix et mécanisme avant attribution.",
       "exercise": "Tableau 2×2 : lignes 40 et 60, colonnes 30 et 70, N=100. Attendu première cellule ?",
-      "solution": "40×30/100=12."
+      "solution": "40×30/100=12.",
+      "refs": "3.5.7–8 / IV.B",
+      "workshop": {
+        "prompt": "Deux échantillons indépendants présentent 12 défauts sur 100 et 24 sur 100, au plus un par unité. Teste l’égalité.",
+        "solution": "Sous H0, la proportion groupée vaut 0,18. Les effectifs attendus sont 18 et 82 par groupe. L’erreur-type sous H0 vaut √(0,18×0,82×0,02) = 0,0543. Le z vaut −2,21 et le χ² de Pearson sans correction vaut z² ≈ 4,88 à un degré de liberté. p ≈ 0,027. La différence observée est de 12 points. Pour un intervalle usuel sur la différence, estime séparément les variances."
+      }
     },
     {
       "id": "A09",
@@ -479,7 +654,12 @@
       ],
       "example": "Plus de demandes urgentes et plus de défauts sur les mêmes jours. Le volume et le mix peuvent expliquer les deux. Analyse par classe et charge, puis teste une intervention autorisée.",
       "exercise": "r=0,85 entre nombre de dossiers et erreurs totales. Comment vérifier si la qualité se dégrade ?",
-      "solution": "Utiliser taux par opportunité/unité, analyser le mix et la charge, contrôler facteurs confondants ; comptes seuls augmentent mécaniquement avec volume."
+      "solution": "Utiliser taux par opportunité/unité, analyser le mix et la charge, contrôler facteurs confondants ; comptes seuls augmentent mécaniquement avec volume.",
+      "refs": "4.1.1 / IV.A",
+      "workshop": {
+        "prompt": "L’équipe A réussit 9/10 dossiers du circuit 1 et 80/100 du circuit 2. B réussit 85/100 du circuit 1 et 7/10 du circuit 2. Le classement global est-il fiable ?",
+        "solution": "A obtient 90 % contre 85 % dans la première strate et 80 % contre 70 % dans la seconde. Pourtant A totalise 89/110 contre 92/110 pour B. Ce renversement de Simpson vient du poids des strates. Standardise à 50/50 pour obtenir 85 % et 77,5 %. Le nom donné aux catégories ne détermine pas leur taux observé."
+      }
     },
     {
       "id": "A10",
@@ -493,7 +673,12 @@
       ],
       "example": "Sur 100 dossiers retournés, 65 concernent un identifiant manquant. Un contrôle pilote bloque l'omission, mais risque de retarder les cas exceptionnels. Valide les causes du défaut et le traitement des exceptions avant Improve.",
       "exercise": "Une cause est statistiquement détectable mais ne représente que 1% du retard alors que la cible est −30%. Que faire ?",
-      "solution": "Évaluer importance pratique ; chercher les facteurs dominants, sans ignorer la cause si critique."
+      "solution": "Évaluer importance pratique ; chercher les facteurs dominants, sans ignorer la cause si critique.",
+      "refs": "3.3.2 / IV.C",
+      "workshop": {
+        "prompt": "Une analyse exploratoire teste vingt hypothèses indépendantes toutes nulles à 5 %. Pourquoi refaire un essai ciblé ?",
+        "solution": "La probabilité d’au moins un faux positif vaut 1−0,95²⁰ ≈ 64,2 %. Déclare les analyses exploratoires, choisis une prédiction précise et valide-la sur de nouvelles données. Pour une famille de vingt tests confirmatoires, Bonferroni utilise 0,05/20 par test pour borner le risque familial. Cette protection peut réduire la puissance."
+      }
     },
     {
       "id": "A11",
@@ -507,7 +692,12 @@
       ],
       "example": "Un service indisponible si les deux ressources redondantes tombent en panne : AND, mais une alimentation commune peut rendre l'indépendance fausse.",
       "exercise": "Deux événements indépendants pA=0,1 et pB=0,2. P(AND), P(OR) ?",
-      "solution": "0,02 et 0,28."
+      "solution": "0,02 et 0,28.",
+      "refs": "— / IV.C",
+      "workshop": {
+        "prompt": "Deux causes indépendantes ont des probabilités 0,1 et 0,2 pendant la même période. Calcule le sommet d’un arbre de défaillance selon la porte.",
+        "solution": "ET exige les deux événements, soit 0,02. OU inclusif vaut 0,1+0,2−0,02 = 0,28. Une dépendance impose d’estimer l’intersection autrement. Pour une analyse d’écart, compare ce résultat à l’objectif et explore les événements élémentaires modifiables. Un arbre logique explicite les combinaisons là où les cinq pourquoi suivent souvent une seule branche."
+      }
     },
     {
       "id": "I01",
@@ -521,7 +711,12 @@
       ],
       "example": "Les erreurs d'identifiant proviennent notamment de la saisie manuelle. Solutions : liste de valeurs contrôlées, lecture de code, amélioration du formulaire ou formation ciblée. Évalue les cas hors connexion et la correspondance réelle avec l'actif, pas seulement le nombre de clics.",
       "exercise": "Une solution promet 40% de gain de délai mais ne permet pas de conserver une preuve obligatoire. Comment l'évaluer ?",
-      "solution": "La solution est non admissible dans cet état ; la modifier et vérifier la preuve avant de considérer le gain."
+      "solution": "La solution est non admissible dans cet état ; la modifier et vérifier la preuve avant de considérer le gain.",
+      "refs": "— / V.B",
+      "workshop": {
+        "prompt": "Deux solutions A et B obtiennent 4 et 3 sur la facilité, 2 et 5 sur la fiabilité. Poids 40 % et 60 %. Détermine le choix puis sa sensibilité.",
+        "solution": "A obtient 2,8 et B 4,2. Pour un poids w sur la facilité, A = 2+2w et B = 5−2w. L’égalité survient à 75 %. Teste ensuite la faisabilité et les exigences obligatoires. Les scores représentent des jugements à documenter. Une échelle ordinale arbitraire ne justifie pas une fausse précision."
+      }
     },
     {
       "id": "I02",
@@ -535,7 +730,12 @@
       ],
       "example": "Une zone de traitement possède cinq emplacements autorisés. Une nouvelle tâche entre quand un emplacement est libéré, avec une file d'exception pour demandes prioritaires. Le responsable mesure délai, débit et incidents de capacité.",
       "exercise": "D=20 pièces/jour, L=3 jours, s=20%, C=15 pièces : combien de conteneurs Kanban ?",
-      "solution": "ceil(20×3×1,2/15)=ceil(4,8)=5. Valider la variabilité réelle et le risque de rupture."
+      "solution": "ceil(20×3×1,2/15)=ceil(4,8)=5. Valider la variabilité réelle et le risque de rupture.",
+      "refs": "5.1.2 / V.C",
+      "workshop": {
+        "prompt": "Demande de 36 pièces par heure, délai de réapprovisionnement de 25 minutes, marge de 20 %, bac de 5. Dimensionne une boucle Kanban.",
+        "solution": "La demande pendant le délai vaut 36×25/60 = 15 pièces. La marge donne 18 pièces. Quatre bacs sont nécessaires avec cette convention de dimensionnement, car 3,6 bacs ne suffisent pas. Précise si la boucle inclut le bac en consommation. Mesure ensuite ruptures et encours. La marge de 20 % reste une hypothèse à tester."
+      }
     },
     {
       "id": "I03",
@@ -549,7 +749,12 @@
       ],
       "example": "Une installation a 400 min planifiées, 360 en marche, cycle idéal 1 min, 324 unités dont 315 conformes. A=0,90 ; P=0,90 ; Q=315/324≈0,9722 ; OEE=78,75%.",
       "exercise": "A=90%, P=80%, Q=95%. OEE ?",
-      "solution": "0,9×0,8×0,95=68,4%."
+      "solution": "0,9×0,8×0,95=68,4%.",
+      "refs": "— / V.C, VI.C",
+      "workshop": {
+        "prompt": "Sur 480 minutes planifiées, arrêt de 60 minutes, 350 unités dont 336 bonnes, cycle idéal une minute. Retrouve l’OEE par deux voies.",
+        "solution": "Disponibilité 420/480, performance 350/420, qualité 336/350. Le produit se simplifie en 336/480 = 70 %. En SMED, préparer en externe ce qui peut l’être réduit l’arrêt. En TPM, distingue ces pertes des microarrêts et défauts. Une amélioration locale n’augmente le débit global que si le système peut l’utiliser."
+      }
     },
     {
       "id": "I04",
@@ -559,11 +764,17 @@
       "theory": [
         "La régression linéaire simple modélise Y=β0+β1X+ε. La méthode des moindres carrés estime une droite minimisant la somme des résidus au carré. La pente estime le changement moyen de Y pour une unité de X, dans la plage et sous le modèle. L'interception représente la valeur ajustée pour X=0, qui peut être hors du domaine utile. R² mesure la proportion de variation de Y expliquée dans l'échantillon par le modèle, pas la causalité ni la performance future garantie. Dans une régression simple avec constante, R²=r².",
         "Vérifie résidus vs valeurs ajustées pour détecter courbure, variance non constante et outliers ; résidus vs ordre pour dépendance et dérive ; Q-Q plot pour l'inférence normale si nécessaire. Les résidus = observé−prédit. Un point à fort levier peut influencer la pente ; ne le retire pas sans investigation.",
-        "Une droite peut être utile pour prévoir dans la plage observée, mais extrapoler au-delà est risqué. Présente un intervalle de confiance pour la réponse moyenne et un intervalle de prédiction pour une observation nouvelle, plus large à conditions égales. La corrélation ou régression ne démontre pas à elle seule une cause."
+        "Une droite peut être utile pour prévoir dans la plage observée, mais extrapoler au-delà est risqué. Présente un intervalle de confiance pour la réponse moyenne et un intervalle de prédiction pour une observation nouvelle, plus large à conditions égales. La corrélation ou régression ne démontre pas à elle seule une cause.",
+        "Quantifier l’incertitude. Pour n = 12, x̄ = 5, Σ(x−x̄)² = 40 et écart-type résiduel 2, au centre x₀ = 5 le levier h = 1/n + (x₀−x̄)²/40 vaut 1/12. Avec t critique 2,228, demi-largeur pour la moyenne = 2,228×2√h ≈ 1,29. Pour une observation, remplace h par 1+h, soit 4,64. Les bandes s’élargissent en s’éloignant du centre sous les hypothèses usuelles de la régression normale à variance constante."
       ],
       "example": "Un modèle de délai Y=4+0,5X (heures, X nombre de dossiers en file) donne à X=8 une prédiction de 8 h. Un dossier observé à 10 h a un résidu +2 h.",
       "exercise": "Y=2+1,2X. À X=5, Y observé=9. Prédiction et résidu ?",
-      "solution": "8 ; résidu=9−8=+1."
+      "solution": "8 ; résidu=9−8=+1.",
+      "refs": "4.1.1–3 / IV.A",
+      "workshop": {
+        "prompt": "Pour x = 1, 2, 3 et y = 2, 4, 3, estime la droite et les résidus.",
+        "solution": "Les moyennes valent 2 et 3. La somme des produits centrés vaut 1 et la somme des carrés de x vaut 2. La pente vaut 0,5 et l’ordonnée à l’origine 2. Les prédictions sont 2,5, 3 et 3,5. Les résidus observé moins prédit valent −0,5, 1 et −0,5. SSE = 1,5 et SST = 2 donnent R² = 0,25. Trois points ne valident pas la forme du modèle."
+      }
     },
     {
       "id": "I05",
@@ -573,11 +784,17 @@
       "theory": [
         "Une régression multiple Y=β0+β1X1+…+βkXk+ε estime les associations ajustées pour les autres prédicteurs du modèle. La pente représente le changement attendu de Y pour une unité de Xj, autres variables maintenues constantes, dans les conditions du modèle. Des variables catégorielles utilisent des indicateurs de référence. Une interaction indique que l'effet d'un facteur dépend du niveau d'un autre ; elle modifie l'interprétation des effets principaux.",
         "La colinéarité entre prédicteurs rend les coefficients instables ; un VIF élevé indique un problème possible, à interpréter avec le contexte. R² augmente ou reste constant avec de nouveaux prédicteurs, même inutiles ; R² ajusté, validation hors échantillon et résidus aident à évaluer la pertinence. Un modèle trop complexe peut surajuster.",
-        "Des termes quadratiques ou transformations (log, racine, Box-Cox pour réponses positives) peuvent représenter courbure ou stabiliser variance. Pour Box-Cox, la forme usuelle est (y^λ−1)/λ pour λ≠0, ln(y) si λ=0. Ne transforme pas simplement pour obtenir un p faible ; interprète correctement l'échelle et la retransformation. Des réponses binaires nécessitent souvent une régression logistique plutôt qu'un modèle linéaire. Les intervalles de prédiction doivent tenir compte du modèle et de ses hypothèses."
+        "Des termes quadratiques ou transformations (log, racine, Box-Cox pour réponses positives) peuvent représenter courbure ou stabiliser variance. Pour Box-Cox, la forme usuelle est (y^λ−1)/λ pour λ≠0, ln(y) si λ=0. Ne transforme pas simplement pour obtenir un p faible ; interprète correctement l'échelle et la retransformation. Des réponses binaires nécessitent souvent une régression logistique plutôt qu'un modèle linéaire. Les intervalles de prédiction doivent tenir compte du modèle et de ses hypothèses.",
+        "Courbure ou non-linéarité. Le modèle a + bx + cx² est courbe en x mais linéaire en ses coefficients. Pour y = a(1−exp(−bx)), le paramètre b entre non linéairement. On peut minimiser numériquement la somme des résidus au carré en proposant plusieurs valeurs initiales. Compare les erreurs sur l’échelle métier et sur des données réservées. Une bonne interpolation ne justifie pas une extrapolation."
       ],
       "example": "Délai prévu=3+0,4×file+2×urgence−0,1×file×urgence. Pour non-urgent, pente 0,4 ; pour urgent, pente 0,3. L'effet de la file dépend de la classe.",
       "exercise": "Y=5+2X1−0,5X2. X1=4 et X2=6 : prédiction ? Interprète β2.",
-      "solution": "10 ; à X1 fixé, une unité de X2 est associée à −0,5 unité de Y sous le modèle."
+      "solution": "10 ; à X1 fixé, une unité de X2 est associée à −0,5 unité de Y sous le modèle.",
+      "refs": "4.2.1–5 / IV.A",
+      "workshop": {
+        "prompt": "Le modèle prévoit ln(délai) = 2 + 0,10×charge − 0,20×outil, outil codé 0 ou 1. Comment lire l’effet ?",
+        "solution": "À charge identique, le rapport des médianes conditionnelles est exp(−0,20) ≈ 0,819 si les erreurs ont une médiane conditionnelle nulle. Soit environ 18,1 % de moins. Pour la moyenne, tenir compte de la retransformation. Box-Cox sur y positif donne (y^λ−1)/λ et ln(y) à λ = 0. Vérifie courbure, variance et ordre des résidus, colinéarité et validation hors échantillon."
+      }
     },
     {
       "id": "I06",
@@ -591,7 +808,12 @@
       ],
       "example": "Plan 2² : niveau A−B−=20 ; A+B−=14 ; A−B+=18 ; A+B+=8. Effet A=(14+8)/2−(20+18)/2=−8 ; effet B=(18+8)/2−(20+14)/2=−4 ; effet interaction AB=(20+8−14−18)/2=−2.",
       "exercise": "Plan factoriel complet à 4 facteurs, 2 niveaux et 3 répétitions indépendantes. Nombre d'essais ?",
-      "solution": "2⁴×3=48."
+      "solution": "2⁴×3=48.",
+      "refs": "— / V.A",
+      "workshop": {
+        "prompt": "Plan 2². Les moyennes pour (−,−), (+,−), (−,+), (+,+) valent 10, 14, 12, 24. Calcule les effets.",
+        "solution": "L’effet A vaut (14+24)/2−(10+12)/2 = 8. B vaut 6. L’effet de A passe de 4 à 12 selon B. L’effet factoriel AB vaut (10+24−14−12)/2 = 4. Avec codage ±1, les coefficients de régression sont la moitié des effets. Randomise les essais, bloque les nuisances identifiées et prévois des répétitions indépendantes pour estimer l’erreur."
+      }
     },
     {
       "id": "I07",
@@ -605,7 +827,12 @@
       ],
       "example": "Un formulaire pilote réduit le temps médian de 18 à 12 min mais augmente les dossiers sans preuve de 1 à 4%. Le CTQ de qualité se dégrade : le pilote doit être ajusté.",
       "exercise": "Prépare les critères d'un pilote de scan RFID sur données fictives.",
-      "solution": "Identité correcte, doublons et exceptions, temps de traitement, concordance avec preuves, taux d'erreurs, tests hors connexion, autorisation, rollback, critères d'acceptation et owner."
+      "solution": "Identité correcte, doublons et exceptions, temps de traitement, concordance avec preuves, taux d'erreurs, tests hors connexion, autorisation, rollback, critères d'acceptation et owner.",
+      "refs": "— / V.B",
+      "workshop": {
+        "prompt": "Un pilote réduit le délai de 20 à 14 minutes. Sur un site témoin il baisse de 18 à 15. Estime l’amélioration différentielle.",
+        "solution": "La variation du pilote vaut −6, celle du témoin −3. La différence des différences vaut −3 minutes. Une lecture causale exige notamment des tendances parallèles crédibles sans intervention et l’absence de choc spécifique. Examine plusieurs périodes avant le changement, contrôle le mix et fixe les conditions de retour arrière."
+      }
     },
     {
       "id": "I08",
@@ -619,7 +846,12 @@
       ],
       "example": "Un prototype montre qu'une lecture RFID peut remplir un identifiant. Le pilote doit encore vérifier les correspondances, exceptions, erreurs de lecture, doublons et contrôle d'acceptation.",
       "exercise": "Quelle preuve demander avant d'étendre un pilote réussi sur un seul type de matériel à dix classes ?",
-      "solution": "Tests représentatifs des classes et exceptions, validation des règles métier, mesure des CTQ, risques et plan de retour arrière."
+      "solution": "Tests représentatifs des classes et exceptions, validation des règles métier, mesure des CTQ, risques et plan de retour arrière.",
+      "refs": "— / V.B",
+      "workshop": {
+        "prompt": "Un modèle de file annonce un délai moyen de cinq minutes. Comment valider une simulation avant déploiement ?",
+        "solution": "Vérifie d’abord la logique avec une arrivée et un service connus. Compare ensuite le modèle au fonctionnement historique sur une période réservée. Observe médiane, queue de distribution et encours. Répète avec des graines différentes et teste les pointes. Une maquette physique rapide permet de déceler des gestes oubliés par le modèle."
+      }
     },
     {
       "id": "C01",
@@ -633,7 +865,12 @@
       ],
       "example": "Un formulaire EAM interdit la clôture si l'identifiant et la preuve requise sont absents, avec voie d'exception autorisée et journalisée. Le propriétaire vérifie les cas bloqués et les erreurs résiduelles.",
       "exercise": "Propose un contrôle pour éviter de confondre deux références de pièces.",
-      "solution": "Identification distincte, validation de référence selon besoin, confirmation contrôlée avant utilisation, test de cas limites, responsable et réaction aux anomalies."
+      "solution": "Identification distincte, validation de référence selon besoin, confirmation contrôlée avant utilisation, test de cas limites, responsable et réaction aux anomalies.",
+      "refs": "5.1.3 · 5.3.3 / VI.B",
+      "workshop": {
+        "prompt": "Le formulaire exige un numéro mais accepte 0000. Propose une prévention et un test négatif.",
+        "solution": "Un champ obligatoire assure la présence. Vérifier format, existence et compatibilité avec l’objet sélectionné réduit les erreurs de contenu. Teste un identifiant valide associé au mauvais dossier, un doublon et une source indisponible. Prévois une procédure d’exception tracée et un responsable de résolution."
+      }
     },
     {
       "id": "C02",
@@ -647,7 +884,12 @@
       ],
       "example": "Un délai est inférieur à l'exigence 24 h mais dépasse la limite supérieure de contrôle de 18 h. Il est conforme à cette exigence, mais un signal mérite investigation.",
       "exercise": "Un processus stable produit 8% de défauts au lieu des 2% attendus. Quelle action ?",
-      "solution": "Améliorer les causes communes du système et vérifier sa capabilité ; ne pas déplacer les spécifications ni ajuster chaque observation."
+      "solution": "Améliorer les causes communes du système et vérifier sa capabilité ; ne pas déplacer les spécifications ni ajuster chaque observation.",
+      "refs": "5.2.1,10 / VI.A",
+      "workshop": {
+        "prompt": "Sous un modèle normal indépendant avec paramètres connus, quelle est la fréquence des fausses alarmes au-delà de ±3σ ?",
+        "solution": "La probabilité par point vaut environ 0,0027. La longueur moyenne avant signal est donc 1/0,0027 ≈ 370 points. Sur 100 points, le risque d’au moins un signal est 1−0,9973¹⁰⁰ ≈ 23,7 %. Des règles de séries additionnelles changent cette fréquence. Fige les règles et enquête avant de régler le procédé."
+      }
     },
     {
       "id": "C03",
@@ -661,7 +903,12 @@
       ],
       "example": "Valeurs 10,12,11,13,12 : x̄=11,6 ; MR=2,1,2,1 ; MR̄=1,5. Limites I≈7,61 et 15,59 ; UCL MR≈4,90. Cinq points sont seulement un exemple de calcul, insuffisants pour une baseline robuste.",
       "exercise": "x̄=20 et MR̄=2. Limites I approximatives ?",
-      "solution": "20±2,66×2 = [14,68;25,32]. UCL MR=6,534."
+      "solution": "20±2,66×2 = [14,68;25,32]. UCL MR=6,534.",
+      "refs": "5.2.2 / VI.A",
+      "workshop": {
+        "prompt": "Mesures successives 10, 12, 11, 15, 12. Construis une carte I-MR illustrative.",
+        "solution": "Moyenne 12. Étendues mobiles absolues 2, 1, 4, 3 de moyenne 2,5. Pour des paires, σ estimé = 2,5/1,128 ≈ 2,216. Limites individuelles 12 ± 6,65. Limite haute MR ≈ 3,267×2,5 = 8,17 et basse zéro. Cinq points illustrent le calcul mais donnent une base fragile. Vérifie autocorrélation et stabilité sur une période représentative."
+      }
     },
     {
       "id": "C04",
@@ -671,11 +918,17 @@
       "theory": [
         "Un sous-groupe rationnel regroupe des mesures réalisées sous conditions proches afin que sa variation interne estime les causes communes de court terme. L'ordre des sous-groupes doit révéler les changements temporels. Pour Xbar-R, calcule moyenne et étendue de chaque sous-groupe, puis moyenne des moyennes X̄̄ et moyenne des étendues R̄. Limites Xbar = X̄̄±A2R̄ ; limites R = D3R̄ et D4R̄. Les constantes dépendent de la taille n ; pour n=5, A2=0,577, D3=0, D4=2,114. Contrôle la dispersion avant d'interpréter le centre.",
         "Xbar-S utilise les écarts-types des sous-groupes, souvent préférable avec des sous-groupes plus grands. Limites Xbar = X̄̄±A3S̄ ; carte S : B3S̄ à B4S̄. Consulte les constantes correspondant à n ; ne mélange pas celles d'une carte avec une autre. Pour tailles variables, utilise les méthodes/limites adaptées.",
-        "Un point sur Xbar représente une moyenne de sous-groupe, non une unité individuelle. Les spécifications individuelles ne doivent pas être comparées directement à la largeur de la carte des moyennes."
+        "Un point sur Xbar représente une moyenne de sous-groupe, non une unité individuelle. Les spécifications individuelles ne doivent pas être comparées directement à la largeur de la carte des moyennes.",
+        "Application X̄-S. Pour des sous-groupes de dix, utilise A₃ = 0,975, B₃ = 0,284 et B₄ = 1,716. Si s̄ = 2 et la moyenne générale 30, S va de 0,568 à 3,432. X̄ va de 28,05 à 31,95. Un sous-groupe de moyenne 30 et s = 4 signale donc une dispersion anormale malgré son centrage parfait."
       ],
       "example": "n=5, X̄̄=100, R̄=4 : limites Xbar 97,692 et 102,308 ; limites R 0 et 8,456.",
       "exercise": "n=5, X̄̄=40 et R̄=2. Limites Xbar et R ?",
-      "solution": "[38,846;41,154] ; R [0;4,228]."
+      "solution": "[38,846;41,154] ; R [0;4,228].",
+      "refs": "5.2.3,7 / VI.A",
+      "workshop": {
+        "prompt": "Sous-groupes de cinq, moyenne générale 50, étendue moyenne 4. Utilise A₂ = 0,577, D₃ = 0, D₄ = 2,114.",
+        "solution": "Carte R de 0 à 8,456. Vérifie sa stabilité avant d’interpréter les moyennes. Carte X̄ de 47,692 à 52,308. Une moyenne de 52,5 signale une variation même si toutes les pièces satisfont leur spécification. Pour X̄-S, remplace R̄ par s̄ et utilise A₃, B₃ et B₄ adaptés à n."
+      }
     },
     {
       "id": "C05",
@@ -685,11 +938,17 @@
       "theory": [
         "Choisis la carte selon ce que tu comptes. p : proportion d'unités non conformes, taille n constante ou variable. CL=p̄=total non conformes/total unités ; limites à chaque lot p̄±3√[p̄(1−p̄)/ni], bornées à 0 et 1. np : nombre d'unités non conformes pour n fixe, CL=np̄, limites np̄±3√[np̄(1−p̄)] bornées à 0 et n. Les cartes p et np reposent sur un modèle binomial sous hypothèses.",
         "c : nombre de défauts avec opportunité ou exposition constante ; CL=c̄, limites c̄±3√c̄, LCL≥0. u : défauts par unité/exposition variable ; ū=total défauts/total exposition, limites ū±3√(ū/ni), LCL≥0. c/u supposent un modèle de type Poisson ; surdispersion, dépendance ou opportunités non comparables exigent investigation et éventuellement une autre méthode.",
-        "Une unité peut contenir plusieurs défauts ; p/np et c/u ne surveillent pas le même résultat. À faibles comptes, les limites normales approximatives peuvent être peu adaptées ; envisager limites exactes ou méthodes alternatives."
+        "Une unité peut contenir plusieurs défauts ; p/np et c/u ne surveillent pas le même résultat. À faibles comptes, les limites normales approximatives peuvent être peu adaptées ; envisager limites exactes ou méthodes alternatives.",
+        "Quatre cartes en chiffres. Pour 100 unités par lot et p̄ = 0,04, la carte np a pour centre 4 et pour écart-type √3,84. Pour un nombre de défauts de Poisson par surface fixe de moyenne 9, la carte c va de 0 à 18. Si la surface varie et que 45 défauts sont observés sur 15 m², ū = 3 par m². Pour 12 m², la carte u donne 3 ± 3√(3/12), soit [1,5 ; 4,5]. Une surface de 12 m² avec 48 défauts donne 4 par m², à l’intérieur des limites."
       ],
       "example": "p̄=0,10, n=100 : écart-type de p≈0,03, limites 0,01 et 0,19. Un lot de 20% signale selon cette règle, même si les spécifications sont différentes.",
       "exercise": "ū=0,2 défaut/unité, n=50 : limites 3σ approximatives ?",
-      "solution": "SE=√(0,2/50)=0,06325 ; LCL≈0,0103 ; UCL≈0,3897."
+      "solution": "SE=√(0,2/50)=0,06325 ; LCL≈0,0103 ; UCL≈0,3897.",
+      "refs": "5.2.4–6 / VI.A",
+      "workshop": {
+        "prompt": "Deux lots présentent 2 unités défectueuses sur 50 puis 12 sur 150. Calcule le centre p et les limites hautes.",
+        "solution": "p̄ = 14/200 = 0,07. La moyenne simple des pourcentages donnerait à tort 6 %. La limite haute vaut p̄ + 3√[p̄(1−p̄)/n], soit environ 17,83 % et 13,25 %. Borne les limites à [0,1]. Avec de petits effectifs attendus, contrôle l’approximation binomiale par des limites exactes. Pour plusieurs défauts par unité et exposition variable, choisis u."
+      }
     },
     {
       "id": "C06",
@@ -703,7 +962,12 @@
       ],
       "example": "EWMA : Z précédent 10, nouvelle valeur 14, λ=0,2 ; Z=0,2×14+0,8×10=10,8.",
       "exercise": "Z précédent 50, X=60, λ=0,3. Calcule Z.",
-      "solution": "53. Le lissage retient une partie de l'information antérieure."
+      "solution": "53. Le lissage retient une partie de l'information antérieure.",
+      "refs": "5.2.8–9 / VI.A",
+      "workshop": {
+        "prompt": "Cible 10, observations 12 puis 11. Calcule EWMA avec λ = 0,2 et CUSUM supérieur en unités brutes avec k = 0,5.",
+        "solution": "Initialise Z₀ = 10. Z₁ = 0,2×12 + 0,8×10 = 10,4 puis Z₂ = 10,52. Initialise C₀ = 0. Cₜ = max(0,C précédent + x−10−0,5), donc 1,5 puis 2. Compare à un seuil h conçu pour le décalage visé. Les limites EWMA dépendent de λ, du temps et de la variabilité. Les limites de la carte I ne conviennent pas directement."
+      }
     },
     {
       "id": "C07",
@@ -717,7 +981,12 @@
       ],
       "example": "Un projet réduit les reprises de 18% à 5%. L'owner reçoit un plan mensuel, seuil d'alerte, audit d'échantillon, liste de règles EAM et actions si un contrôle échoue.",
       "exercise": "Crée un plan de contrôle pour les dossiers complets.",
-      "solution": "CTQ=complétude première soumission ; mesure=nombre complet/total ; fréquence hebdomadaire ; source vérifiée ; owner ; seuil défini ; action de containment, analyse et correction ; audit mensuel et revue."
+      "solution": "CTQ=complétude première soumission ; mesure=nombre complet/total ; fréquence hebdomadaire ; source vérifiée ; owner ; seuil défini ; action de containment, analyse et correction ; audit mensuel et revue.",
+      "refs": "5.3.1–3 / VI.B",
+      "workshop": {
+        "prompt": "Un contrôle coûte 12 000 € au départ et 500 € par mois. Il évite 1 500 € de pertes mensuelles. Construis le transfert.",
+        "solution": "Le gain net mensuel vaut 1 000 €. Le délai de récupération simple est de douze mois, sans actualisation. Documente la caractéristique, la méthode, la fréquence, le responsable, le signal et la réaction. Fais exécuter une réaction simulée par le propriétaire du processus et vérifie les économies après transfert."
+      }
     },
     {
       "id": "C08",
@@ -731,7 +1000,12 @@
       ],
       "example": "Données entièrement inventées : ne pas utiliser comme résultats CERN. Une preuve professionnelle nécessite données autorisées, mesure avant/après et validation du sponsor.",
       "exercise": "Le pilote atteint 6% de retours mais conformité documentaire passe de 99% à 96%. La cible est-elle atteinte ?",
-      "solution": "Non dans son ensemble : la qualité de conformité se dégrade. Contenir, rechercher la cause, ajuster et revalider."
+      "solution": "Non dans son ensemble : la qualité de conformité se dégrade. Contenir, rechercher la cause, ajuster et revalider.",
+      "refs": "5.3.2 / VI.B",
+      "workshop": {
+        "prompt": "Sur 200 ordres, 8 doublons sont retirés. Douze des dossiers restants n’ont pas de date et 18 des dossiers datés sont en retard. Encadre le taux réel.",
+        "solution": "Il reste 192 dossiers distincts dont 180 évaluables. Taux observé parmi les datés 18/180 = 10 %. Si tous les inconnus sont à temps, le taux global vaut 18/192 = 9,38 %. Si tous sont en retard, il vaut 30/192 = 15,63 %. Affiche cette sensibilité et recherche la cause des dates absentes."
+      }
     },
     {
       "id": "C09",
@@ -745,7 +1019,12 @@
       ],
       "example": "Un tableau EAM indique les dossiers bloqués pour preuve manquante. Chaque alerte possède une échéance, un owner et une procédure de résolution, avec escalade si risque critique.",
       "exercise": "Conçois un Andon numérique pour un stock de pièces.",
-      "solution": "Seuil défini, signal visible, responsable, délai de réponse, contrôle de la commande et règle d'exception pour pièces critiques."
+      "solution": "Seuil défini, signal visible, responsable, délai de réponse, contrôle de la commande et règle d'exception pour pièces critiques.",
+      "refs": "5.1.1–3 / VI.C",
+      "workshop": {
+        "prompt": "Un voyant rouge apparaît mais personne ne réagit pendant une heure. Distingue signal, décision et résolution.",
+        "solution": "L’Andon rend l’anomalie visible. Le jidoka intègre la détection et la capacité d’interrompre le processus concerné lorsqu’une anomalie le justifie. Définis qui accuse réception, protège le flux, détermine le périmètre touché et autorise la reprise. Sépare les horodatages du signal, de la prise en charge et de la résolution."
+      }
     },
     {
       "id": "C10",
@@ -759,7 +1038,12 @@
       ],
       "example": "Une nouvelle instruction de saisie est mise en vigueur. L'owner vérifie que l'ancienne version n'est plus utilisée, que les équipes savent gérer les exceptions et que les données restent conformes.",
       "exercise": "Classer audit interne de l'atelier, audit de fournisseur par son client et certification indépendante.",
-      "solution": "Première, deuxième et troisième parties, respectivement."
+      "solution": "Première, deuxième et troisième parties, respectivement.",
+      "refs": "5.2.10 / VI.A–B",
+      "workshop": {
+        "prompt": "Trois sous-groupes donnent (1,3,20), (2,4,6), (3,5,7). Calcule les médianes et construis un contrôle documentaire.",
+        "solution": "Les médianes valent 3, 4 et 5. Leur moyenne vaut 4. Les étendues valent 19, 4 et 4. La première médiane masque une dispersion atypique. Avec une méthode médiane–étendue, utilise le facteur spécifique à n et à la convention de centrage. Documente la table utilisée, sa version, le calcul et le test de compétence. Trois groupes ne permettent pas d’établir une base robuste."
+      }
     }
   ],
   "questions": [
@@ -5370,6 +5654,870 @@
       ],
       "answer": 1,
       "explanation": "Payback simple=18000/8000=2,25 ans. Ignore actualisation et flux ultérieurs."
+    },
+    {
+      "id": "Case-D01",
+      "lesson": "D01",
+      "level": "Y",
+      "options": [
+        "Un graphique sans définition de Y",
+        "La seule liste des irritants",
+        "Une solution préférée du sponsor",
+        "Une cause étayée par les observations"
+      ],
+      "answer": 3,
+      "explanation": "Une cause étayée par les observations — Pour le nouveau service, DMADV traduit les besoins en exigences mesurables, compare des architectures puis vérifie la conception en conditions représentatives. IDOV insiste sur l’optimisation de la conception avant vérification. Pour le service existant, DMAIC part d’un écart mesuré. Avant Improve, exige une définition commune de Y, une mesure crédible et des preuves reliant certains X à Y. Une liste d’opinions ne franchit pas ce jalon.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "Un centre prépare une filière entièrement nouvelle. Une deuxième équipe veut fiabiliser une filière existante. Quels livrables attendre avant de tester une solution ? En DMAIC, quelle preuve justifie le passage d’Analyze à Improve ?"
+    },
+    {
+      "id": "Case-D02",
+      "lesson": "D02",
+      "level": "Y",
+      "options": [
+        "Effet causal d’une intervention",
+        "Trajets et distances",
+        "Temps de panne",
+        "Dispersion entre opérateurs"
+      ],
+      "answer": 1,
+      "explanation": "Trajets et distances — Le déplacement humain inutile relève de Motion. Le trajet des dossiers relève de Transportation. La double saisie relève de l’excès de traitement. Trace séparément les parcours sur un plan spaghetti, mesure les fréquences et vérifie pourquoi les deux saisies existent. Une vérification indépendante exigée doit conserver sa fonction si tu modifies le flux.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "Un opérateur parcourt 80 m à vide pour chercher un chariot, déplace ensuite les dossiers sur 80 m et ressaisit leurs numéros. Distingue les gaspillages. Que mesure d’abord un diagramme spaghetti sur plan à l’échelle ?"
+    },
+    {
+      "id": "Case-D03",
+      "lesson": "D03",
+      "level": "Y",
+      "options": [
+        "Temps de recherche et ruptures",
+        "Étiquettes et armoires",
+        "Heures d’audit et réunions",
+        "Photos prises et diffusées"
+      ],
+      "answer": 0,
+      "explanation": "Temps de recherche et ruptures — Après tri, rangement et nettoyage, fixe une photo de référence, un responsable de zone et des critères observables. Pour maintenir, vérifie à différents moments et mesure le temps de recherche ainsi que les ruptures. Un excellent score esthétique avec davantage de ruptures révèle un standard mal conçu. Traite les causes du retour des objets plutôt que leur seul déplacement.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "Un chantier 5S libère 12 m². Un mois après, le désordre revient. Construis le contrôle. Quel couple vérifie le bénéfice et son effet indésirable ?"
+    },
+    {
+      "id": "Case-D04",
+      "lesson": "D04",
+      "level": "Y",
+      "options": [
+        "50 %",
+        "8,33 %",
+        "5 %",
+        "91,67 %"
+      ],
+      "answer": 1,
+      "explanation": "8,33 % — Le délai total vaut 120 minutes. Le temps actif vaut 10 minutes. Avec la convention où seul le traitement transforme le résultat pour le client, le ratio de valeur ajoutée est 6/120 = 5 %. Les 4 minutes nécessaires restent explicites. Une VSM ajoute flux d’information, stocks et déclencheurs. Un SIPOC définit d’abord frontières, entrées et destinataires.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "Un dossier attend 90 minutes, subit 6 minutes de traitement utile, attend 20 minutes puis passe 4 minutes de contrôle obligatoire. Dresse la ligne de temps. Le contrôle est un temps actif. Quelle proportion du délai correspond à toute activité, contrôle inclus ?"
+    },
+    {
+      "id": "Case-D05",
+      "lesson": "D05",
+      "level": "Y",
+      "options": [
+        "B avec 42",
+        "B avec 60",
+        "Égalité à 48",
+        "A avec 50"
+      ],
+      "answer": 1,
+      "explanation": "B avec 60 — La maison de la qualité relie les demandes client aux caractéristiques techniques. Calcule par colonne. A vaut 5×9 + 3×1 = 48. B vaut 5×3 + 3×9 = 42. Examine ensuite les incompatibilités techniques dans le toit de la matrice. Si le second besoin est obligatoire, une préférence pondérée ne l’annule pas. Un CTX peut viser le coût ou la livraison en plus de la qualité.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "Deux besoins ont des poids 5 et 3. La caractéristique A a des relations 9 et 1, B des relations 3 et 9. Établis la priorité QFD. Si les deux poids deviennent 5, qui passe devant ?"
+    },
+    {
+      "id": "Case-D06",
+      "lesson": "D06",
+      "level": "Y",
+      "options": [
+        "Le même budget annuel",
+        "Une définition identique du défaut",
+        "Une marque commune de scanner",
+        "La seule taille du site"
+      ],
+      "answer": 1,
+      "explanation": "Une définition identique du défaut — Précise le défaut observé, son volume, la population et les limites du processus. Exemple fictif, ramener les erreurs d’identification de 6 à 2 % des dossiers entrants avant juin sans augmenter les rejets injustifiés. Compare ensuite avec une équipe interne ou un processus analogue externe. Harmonise unité, période et mix. Le scanner reste une hypothèse à tester.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "« Installer un scanner avant juin » est proposé comme objectif. Réécris la charte et définis un benchmark. Quel élément rend le benchmark exploitable ?"
+    },
+    {
+      "id": "Case-D07",
+      "lesson": "D07",
+      "level": "Y",
+      "options": [
+        "Suppression des propositions minoritaires",
+        "Vote après le discours du sponsor",
+        "Production individuelle avant partage",
+        "Premier avis donné par le chef"
+      ],
+      "answer": 2,
+      "explanation": "Production individuelle avant partage — En phase de tension ou storming, sépare le désaccord technique du conflit de rôle. Demande une génération silencieuse, puis un tour de table sans débat, une clarification et un classement individuel. Cette technique de groupe nominal rend visibles les avis minoritaires. Le facilitateur protège la méthode, le sponsor arbitre les moyens, le propriétaire du processus assurera le maintien. Documente les objections vérifiables.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "Le sponsor impose sa solution, les techniciens se taisent. Comment organiser une décision exploitable ? Quelle étape réduit directement l’ancrage sur le premier avis ?"
+    },
+    {
+      "id": "Case-D08",
+      "lesson": "D08",
+      "level": "Y",
+      "options": [
+        "0,03",
+        "0,81",
+        "0,10",
+        "0,12"
+      ],
+      "answer": 0,
+      "explanation": "0,03 — FTY de A = 90 %. Le rendement conditionnel de B sur ce flux est 81/90 = 90 %. Le rendement cumulé sans reprise vaut 81 %. DPU = 12/100 = 0,12. DPMO = 12/400 × 10⁶ = 30 000. La proportion de dossiers défectueux vaut 10 %. Distingue événements et dossiers touchés.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "Sur 100 dossiers, 90 passent A du premier coup. Parmi ces 90, 81 passent B sans reprise. Douze défauts sont relevés sur dix dossiers avec quatre opportunités chacun. Calcule les indicateurs. Quel est le DPO ?"
+    },
+    {
+      "id": "Case-D09",
+      "lesson": "D09",
+      "level": "Y",
+      "options": [
+        "360 €",
+        "620 €",
+        "740 €",
+        "860 €"
+      ],
+      "answer": 2,
+      "explanation": "740 € — Présente les deux. La fréquence place la première cause en tête. Le coût donne 120, 240 et 500 €, soit 860 €. La troisième cause représente 58,1 % du coût. Vérifie la part réellement évitable. Les défaillances avant livraison sont internes, celles découvertes par le client externes. Prévention et évaluation complètent le coût de la qualité.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "Trois causes entraînent respectivement 60, 30 et 10 reprises à 2, 8 et 50 € pièce. Quel Pareto présenter ? Quel coût cumulé représentent les deux postes les plus coûteux ?"
+    },
+    {
+      "id": "Case-D10",
+      "lesson": "D10",
+      "level": "Y",
+      "options": [
+        "3 par heure",
+        "30 par heure",
+        "17,14 par heure",
+        "20 par heure"
+      ],
+      "answer": 3,
+      "explanation": "20 par heure — Le takt est de 3 minutes par demande. Le second poste plafonne à 120 dossiers par période sans perte. Il manque 20 dossiers de capacité. Redistribuer 0,5 minute transférable vers le premier donnerait 2,5 et 3 minutes. Cela laisse peu de marge pour la variabilité. Vérifie la durée réelle, les ressources et la file après essai.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "Sur 420 minutes disponibles, 140 demandes arrivent. Deux postes en série prennent 2 et 3,5 minutes par dossier. Localise le problème. Quelle cadence horaire exige la demande ?"
+    },
+    {
+      "id": "Case-D11",
+      "lesson": "D11",
+      "level": "G",
+      "options": [
+        "PDPC",
+        "Réseau de précédence",
+        "Histogramme",
+        "Matrice d’affinité"
+      ],
+      "answer": 0,
+      "explanation": "PDPC — Regroupe d’abord par affinité. Un diagramme des relations repère les influences supposées. Un arbre décompose l’objectif en moyens. Une matrice montre les liens entre deux ensembles, une grille de priorité compare des choix. Un PDPC anticipe ce qui pourrait échouer et les parades. Un réseau ordonne les dépendances. Ajoute SWOT pour séparer forces et faiblesses internes des opportunités et menaces externes.",
+      "phase": "D",
+      "kind": "concept",
+      "stem": "Choisis un outil pour chaque étape d’une réunion réunissant 60 idées, des influences croisées et des risques de mise en œuvre. Quel outil associe explicitement obstacles potentiels et contre-mesures ?"
+    },
+    {
+      "id": "Case-D12",
+      "lesson": "D12",
+      "level": "G",
+      "options": [
+        "14 jours",
+        "11 jours",
+        "13 jours",
+        "12 jours"
+      ],
+      "answer": 3,
+      "explanation": "12 jours — A finit à 3. B finit à 9 et C à 7. D commence à 9 et finit à 11. Le chemin A-B-D est critique. C dispose de deux jours de marge totale si les ressources sont disponibles. La WBS décompose les livrables, le réseau donne les dépendances et le Gantt les situe dans le calendrier.",
+      "phase": "D",
+      "kind": "calcul",
+      "stem": "A dure 3 jours. B et C suivent A en parallèle pendant 6 et 4 jours. D dure 2 jours après les deux. Détermine le chemin critique. Si C prend trois jours de plus, quelle est la nouvelle durée ?"
+    },
+    {
+      "id": "Case-M01",
+      "lesson": "M01",
+      "level": "Y",
+      "options": [
+        "Encore ouvert en fin d’observation",
+        "Dossier hors périmètre",
+        "Terminé avec heure connue",
+        "Doublon confirmé"
+      ],
+      "answer": 0,
+      "explanation": "Encore ouvert en fin d’observation — Les dossiers encore ouverts, souvent les plus longs, disparaissent de l’analyse. Définis une cohorte d’entrées, fixe une date d’observation et publie le nombre de dossiers en cours avec leur âge. Pour une cible à 48 heures, suis chaque entrée pendant au moins 48 heures. Consigne réouvertures, fuseau, pauses admises et provenance des horodatages.",
+      "phase": "M",
+      "kind": "concept",
+      "stem": "Le temps de clôture est calculé uniquement pour les dossiers terminés vendredi. Pourquoi le chiffre peut-il sous-estimer l’attente ? Quel dossier est censuré à droite pour la durée finale ?"
+    },
+    {
+      "id": "Case-M02",
+      "lesson": "M02",
+      "level": "Y",
+      "options": [
+        "83,3 %",
+        "33,3 %",
+        "50 %",
+        "66,7 %"
+      ],
+      "answer": 2,
+      "explanation": "50 % — Dans un diagramme tiges et feuilles, la tige 1 reçoit les feuilles 1, 2, 2, 8 et la tige 2 reçoit 1, 9. La clé indique que 2 suivi de 1 représente 21. Quatre valeurs sur six sont au plus égales à 18. Un histogramme regroupe les valeurs en classes et perd ce détail. Pour des classes inégales, utilise la densité de fréquence.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Avec 11, 12, 12, 18, 21, 29 minutes, construis une représentation conservant les valeurs et calcule la fréquence cumulée à 18. Quelle fraction est strictement inférieure à 18 ?"
+    },
+    {
+      "id": "Case-M03",
+      "lesson": "M03",
+      "level": "Y",
+      "options": [
+        "0",
+        "5",
+        "28",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "0 — La somme vaut 25. Autour de la moyenne 5, les écarts sont −3, −1, −1, 1, 4 et leurs carrés totalisent 28. La variance estimée vaut 28/(5−1) = 7 et s ≈ 2,65. La médiane et le mode valent 4. Si les cinq valeurs constituent toute la population décrite, la variance descriptive avec diviseur 5 vaut 5,6.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Pour la série entière [2 | 4 | 4 | 6 | 9], calcule moyenne, médiane, mode et variance d’échantillon. Quelle est la somme des écarts signés à la moyenne ?"
+    },
+    {
+      "id": "Case-M04",
+      "lesson": "M04",
+      "level": "Y",
+      "options": [
+        "0,9",
+        "10",
+        "0,1",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "0,9 — La binomiale donne (1−0,1)¹⁰ ≈ 0,349. La loi de Poisson donne exp(−1) ≈ 0,368. Même espérance, modèles différents. La première borne le nombre de succès à dix. La seconde modélise des événements sur une exposition. Une normale est continue. Un graphique quantile-quantile compare les quantiles observés aux quantiles théoriques et révèle notamment les écarts dans les queues.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Compare la probabilité d’aucun événement pour dix essais indépendants de risque 0,1 et pour un comptage de Poisson de moyenne 1. Quelle est la variance de la binomiale décrite ?"
+    },
+    {
+      "id": "Case-M05",
+      "lesson": "M05",
+      "level": "Y",
+      "options": [
+        "10 %",
+        "50 %",
+        "20 %",
+        "Environ 36 %"
+      ],
+      "answer": 3,
+      "explanation": "Environ 36 % — Le plan surreprésente la nuit pour gagner en précision locale. Pondère les taux selon la population, 0,9×0,04 + 0,1×0,20 = 5,6 %. La moyenne brute de 12 % correspond à un autre mix. Pour planifier une proportion en sondage aléatoire simple, n ≈ z²p(1−p)/e². À 95 %, p = 0,5 et e = 0,05 donnent 385 après arrondi supérieur avant correction de population finie.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Un site traite 900 dossiers de jour et 100 de nuit. Tu prélèves 50 dans chaque strate et observes 4 % et 20 % de défauts. Estime le taux global. Quelle part des défauts estimés provient de la nuit ?"
+    },
+    {
+      "id": "Case-M06",
+      "lesson": "M06",
+      "level": "Y",
+      "options": [
+        "Une probabilité causale de 74 %",
+        "Une priorité d’investigation selon les poids choisis",
+        "Une économie de 74 unités",
+        "Une variance expliquée de 74 %"
+      ],
+      "answer": 1,
+      "explanation": "Une priorité d’investigation selon les poids choisis — L’arête de poisson organise les hypothèses par famille. La matrice les hiérarchise. X1 reçoit 8×3 + 2×9 = 42 et X2 reçoit 8×9 + 2×1 = 74. Pour X2, écris la prédiction observable et le facteur susceptible de créer une fausse association. Recueille ensuite les données contradictoires autant que favorables.",
+      "phase": "M",
+      "kind": "concept",
+      "stem": "Deux sorties ont pour poids 8 et 2. Les liens supposés de X1 valent 3 et 9, ceux de X2 valent 9 et 1. Construis la matrice X-Y. Que démontre le score 74 ?"
+    },
+    {
+      "id": "Case-M07",
+      "lesson": "M07",
+      "level": "Y",
+      "options": [
+        "Contrôler dix saisies par semaine",
+        "Ajouter une réunion quotidienne",
+        "Afficher un identifiant unique dans le sélecteur",
+        "Former les agents au formulaire actuel"
+      ],
+      "answer": 2,
+      "explanation": "Afficher un identifiant unique dans le sélecteur — La DFMEA étudie la conception, ici l’ambiguïté des identifiants affichés. La PFMEA étudie l’exécution du travail, ici la confirmation omise. Pour chaque mode, remonte à la cause puis descends vers l’effet client. Deux notes 10×2×3 et 3×5×4 donnent 60 mais les gravités diffèrent. Évalue les effets critiques indépendamment du classement et vérifie les actions avant recotation.",
+      "phase": "M",
+      "kind": "concept",
+      "stem": "Une interface permet de sélectionner deux actifs homonymes. Un agent saute aussi l’étape de confirmation. Distingue DFMEA et PFMEA. Quel changement agit d’abord sur la conception ?"
+    },
+    {
+      "id": "Case-M08",
+      "lesson": "M08",
+      "level": "Y",
+      "options": [
+        "0,05",
+        "3",
+        "0",
+        "1,05"
+      ],
+      "answer": 0,
+      "explanation": "0,05 — Les biais sont +1, +3 et +5. Une correction de trois laisserait −2, 0 et +2. Le biais varie avec le niveau, ce qui indique un problème possible de linéarité. Répète aux différents niveaux pour quantifier l’incertitude. Suis aussi une référence dans le temps pour la stabilité. Des lectures très groupées peuvent rester biaisées.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Trois références 10, 50, 90 donnent en moyenne 11, 53, 95. Un décalage fixe de trois suffit-il ? Quelle est la pente des biais observés en fonction des références ?"
+    },
+    {
+      "id": "Case-M09",
+      "lesson": "M09",
+      "level": "Y",
+      "options": [
+        "23,8 %",
+        "44,7 %",
+        "7,45 %",
+        "48,8 %"
+      ],
+      "answer": 1,
+      "explanation": "44,7 % — Les variances s’ajoutent. GRR vaut √5 et l’écart-type total √21. La contribution en variance est 5/21 = 23,8 %. Le pourcentage de variation d’étude vaut √(5/21) = 48,8 %. Précise le dénominateur avant de comparer des rapports. En étude croisée, les mêmes pièces sont relues à l’aveugle par chaque opérateur dans un ordre aléatoire. Une mesure destructive peut exiger un plan imbriqué.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Les composantes indépendantes de répétabilité, reproductibilité et pièce à pièce ont des écarts-types 2, 1 et 4. Quantifie la mesure. Avec une tolérance totale de 30, que vaut 6σGRR/tolérance ?"
+    },
+    {
+      "id": "Case-M10",
+      "lesson": "M10",
+      "level": "Y",
+      "options": [
+        "0,83",
+        "1,67",
+        "0,67",
+        "0,33"
+      ],
+      "answer": 0,
+      "explanation": "0,83 — Cp = 20/12 = 1,67. Le côté supérieur limite Cpk à 4/6 = 0,67. Pp = 20/24 = 0,83 et Ppk = 4/12 = 0,33. Le décentrage pénalise la capacité et la dispersion globale suggère une variation supplémentaire à explorer chronologiquement. Vérifie la stabilité et le modèle de distribution avant de prédire une proportion hors limites.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Spécifications 90 et 110, moyenne 106, sigma interne 2, écart-type global 4. Interprète les quatre indices. Si la moyenne revient à 100 sans modifier les dispersions, que devient Ppk ?"
+    },
+    {
+      "id": "Case-M11",
+      "lesson": "M11",
+      "level": "Y",
+      "options": [
+        "0 %",
+        "0,3 %",
+        "3 %",
+        "5 %"
+      ],
+      "answer": 1,
+      "explanation": "0,3 % — Cherche le taux p pour lequel la chance de zéro vaut 5 %. Résous (1−p)¹⁰⁰ = 0,05. La borne supérieure exacte est 1−0,05^(1/100) ≈ 2,95 %. Il faut au moins 299 essais sans échec pour passer sous 1 % avec cette méthode. Ce calcul suppose un plan fixé et des essais représentatifs.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Aucun échec sur 100 essais indépendants de même probabilité. Peut-on défendre un taux inférieur à 1 % avec 95 % de confiance unilatérale ? Avec 1 000 essais sans échec, quel ordre de grandeur pour la même borne ?"
+    },
+    {
+      "id": "Case-M12",
+      "lesson": "M12",
+      "level": "G",
+      "options": [
+        "512",
+        "56",
+        "24",
+        "336"
+      ],
+      "answer": 3,
+      "explanation": "336 — Il existe C(8,3) = 56 choix équiprobables sans ordre. Parmi eux, C(6,3) = 20 évitent les erreurs. Le complément donne 36/56 = 64,3 %. Le tirage suit un schéma hypergéométrique. Avec remise, les probabilités resteraient constantes et le complément vaudrait 1−(6/8)³. Ne mélange pas permutations et combinaisons.",
+      "phase": "M",
+      "kind": "calcul",
+      "stem": "Une commission choisit trois dossiers parmi huit sans remise. Deux des huit sont erronés. Calcule la probabilité d’en détecter au moins un. Combien de sélections ordonnées de trois dossiers distincts existe-t-il ?"
+    },
+    {
+      "id": "Case-M13",
+      "lesson": "M13",
+      "level": "G",
+      "options": [
+        "Cp",
+        "Cpk",
+        "Cpm",
+        "Pp"
+      ],
+      "answer": 2,
+      "explanation": "Cpm — La moyenne quadratique autour de la cible combine variance et biais au carré. La racine vaut √(9+16) = 5. Cpm vaut 20/(6×5) = 0,667. Cp vaut 1,111. Cpk vaut aussi 0,667 ici par coïncidence. Cpm pénalise l’éloignement de la cible, Cpk se fonde sur la limite la plus proche.",
+      "phase": "M",
+      "kind": "concept",
+      "stem": "Limites 40 et 60, cible 50, moyenne 54 et sigma 3. Comment la perte par rapport à la cible modifie-t-elle l’indice ? Si la cible seule passe à 54, quel indice change ?"
+    },
+    {
+      "id": "Case-A01",
+      "lesson": "A01",
+      "level": "Y",
+      "options": [
+        "Deux moyennes de journées",
+        "Deux opérateurs sur deux lots différents",
+        "Gauche et droite de la même pièce",
+        "Deux pièces de fournisseurs différents"
+      ],
+      "answer": 2,
+      "explanation": "Gauche et droite de la même pièce — Dans chaque pièce, relie les deux positions pour voir la variation interne. Compare ensuite les centres des pièces dans une même période, puis les centres des périodes. Un décalage gauche-droite constant suggère une piste spatiale. Si seul l’opérateur change le soir, heure et opérateur restent confondus. Croise les opérateurs et périodes avant de conclure.",
+      "phase": "A",
+      "kind": "concept",
+      "stem": "Trois pièces consécutives sont mesurées à gauche et à droite le matin puis le soir. Comment séparer les sources de variation ? Quelle comparaison isole au mieux la position ?"
+    },
+    {
+      "id": "Case-A02",
+      "lesson": "A02",
+      "level": "G",
+      "options": [
+        "1",
+        "0,5",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "1 — L’erreur-type de la moyenne vaut 12/√36 = 2. Le score standardisé est (34−30)/2 = 2. Sous approximation normale la queue supérieure vaut environ 2,28 %. Le théorème central limite concerne les moyennes répétées. Une forte asymétrie peut rendre l’approximation médiocre et une dépendance invalide la formule simple.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Une population de délais a une moyenne de 30 minutes et un écart-type de 12. On moyenne 36 observations indépendantes. Estime la chance de dépasser 34. Si la taille passe à 144, quelle est l’erreur-type ?"
+    },
+    {
+      "id": "Case-A03",
+      "lesson": "A03",
+      "level": "G",
+      "options": [
+        "95 %",
+        "20 %",
+        "5 %",
+        "80 %"
+      ],
+      "answer": 1,
+      "explanation": "20 % — Avec le test bilatéral associé, zéro est exclu mais toute la plage reste sous le seuil métier. Fixe avant collecte l’effet à détecter. Pour deux moyennes indépendantes équilibrées, approximation normale n par bras ≈ 2(1,96+0,84)²σ²/δ² à 5 % bilatéral et 80 % de puissance. Avec σ = 3 et δ = 1, arrondis 141,12 à 142 puis affine pour le test réel.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Un gain estimé de 0,4 minute a un IC à 95 % de 0,1 à 0,7. Le gain minimal utile est une minute. Décide. Quel est le risque bêta pour l’effet prévu à 80 % de puissance ?"
+    },
+    {
+      "id": "Case-A04",
+      "lesson": "A04",
+      "level": "G",
+      "options": [
+        "Les paires dont le statut change",
+        "Les paires doublement conformes seules",
+        "Les durées moyennes",
+        "Les deux totaux sans appariement"
+      ],
+      "answer": 0,
+      "explanation": "Les paires dont le statut change — Pour le temps, travaille sur les 18 différences et vérifie leur distribution pour un t apparié. Randomise l’ordre pour limiter l’apprentissage. Pour la conformité appariée, McNemar exploite les paires discordantes. Avec peu de discordances, une version binomiale exacte est appropriée. Les 36 enregistrements ne représentent pas 36 personnes indépendantes.",
+      "phase": "A",
+      "kind": "concept",
+      "stem": "On compare deux outils en chronométrant les mêmes 18 personnes. Puis on classe chaque essai conforme ou non. Peut-on garder le même test ? Quels résultats alimentent directement le test de McNemar ?"
+    },
+    {
+      "id": "Case-A05",
+      "lesson": "A05",
+      "level": "G",
+      "options": [
+        "3",
+        "0,75",
+        "1,5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "1,5 — Erreur-type = 4/4 = 1. Le t observé vaut 3 avec 15 degrés de liberté. La valeur critique bilatérale à 5 % vaut environ 2,131. L’intervalle est [0,869 ; 5,131]. Pour la variance, χ² = 15×16/9 = 26,67 avec 15 degrés de liberté. Compare aux bornes 6,262 et 27,488. La variance de référence reste compatible au seuil bilatéral de 5 %.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Seize différences indépendantes approximativement normales ont moyenne 3 et écart-type 4. Teste une moyenne nulle et prépare un test de variance contre 9. Pour le test de moyenne, en gardant la moyenne mais en doublant s, quel devient t ?"
+    },
+    {
+      "id": "Case-A06",
+      "lesson": "A06",
+      "level": "G",
+      "options": [
+        "57,1 %",
+        "87,5 %",
+        "75 %",
+        "42,9 %"
+      ],
+      "answer": 0,
+      "explanation": "57,1 % — Les degrés de liberté valent 2 et 12. Les carrés moyens valent 24 et 3. F = 8 dépasse le seuil à 5 % voisin de 3,89. Au moins une moyenne diffère. Examine indépendance, graphique normal des résidus et dispersion par groupe. Si les variances sont très différentes, envisage Welch. Pour localiser les différences, contrôle la multiplicité avec une procédure adaptée comme Tukey sous variances communes.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Trois groupes indépendants de cinq observations donnent une somme des carrés intergroupes de 48 et résiduelle de 36. Construis l’ANOVA. La somme intergroupes vaut 48 et la somme résiduelle 36. Quelle part descriptive de la somme des carrés est intergroupes ?"
+    },
+    {
+      "id": "Case-A07",
+      "lesson": "A07",
+      "level": "G",
+      "options": [
+        "Mann-Whitney",
+        "Friedman",
+        "Test de Mood indépendant",
+        "Kruskal-Wallis"
+      ],
+      "answer": 1,
+      "explanation": "Friedman — Cinq signes positifs sur six. Sous équiprobabilité, p bilatérale exacte = 2×(6+1)/64 = 0,21875. Pour Wilcoxon, classe les valeurs absolues puis restitue les signes. W+ = 1+3+4+5+6 = 19 et W− = 2. Sous symétrie et sans ex æquo, seules les sommes 0, 1 et 2 dans chaque queue sont aussi extrêmes, soit 6/64. Aucune des deux méthodes ne rejette à 5 %.",
+      "phase": "A",
+      "kind": "concept",
+      "stem": "Différences appariées +1, −2, +3, +4, +5, +6. Calcule le test du signe et prépare Wilcoxon. Pour trois méthodes évaluées par les mêmes six agents, quel test par rangs respecte les blocs ?"
+    },
+    {
+      "id": "Case-A08",
+      "lesson": "A08",
+      "level": "G",
+      "options": [
+        "82",
+        "88",
+        "76",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "82 — Sous H0, la proportion groupée vaut 0,18. Les effectifs attendus sont 18 et 82 par groupe. L’erreur-type sous H0 vaut √(0,18×0,82×0,02) = 0,0543. Le z vaut −2,21 et le χ² de Pearson sans correction vaut z² ≈ 4,88 à un degré de liberté. p ≈ 0,027. La différence observée est de 12 points. Pour un intervalle usuel sur la différence, estime séparément les variances.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Deux échantillons indépendants présentent 12 défauts sur 100 et 24 sur 100, au plus un par unité. Teste l’égalité. Si chaque groupe contient 100 unités, combien de conformes attend-on dans le second sous H0 ?"
+    },
+    {
+      "id": "Case-A09",
+      "lesson": "A09",
+      "level": "G",
+      "options": [
+        "5 points",
+        "−2,73 points",
+        "7,5 points",
+        "15 points"
+      ],
+      "answer": 2,
+      "explanation": "7,5 points — A obtient 90 % contre 85 % dans la première strate et 80 % contre 70 % dans la seconde. Pourtant A totalise 89/110 contre 92/110 pour B. Ce renversement de Simpson vient du poids des strates. Standardise à 50/50 pour obtenir 85 % et 77,5 %. Le nom donné aux catégories ne détermine pas leur taux observé.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "L’équipe A réussit 9/10 dossiers du circuit 1 et 80/100 du circuit 2. B réussit 85/100 du circuit 1 et 7/10 du circuit 2. Le classement global est-il fiable ? Quel est l’écart standardisé A moins B à poids égaux ?"
+    },
+    {
+      "id": "Case-A10",
+      "lesson": "A10",
+      "level": "G",
+      "options": [
+        "5 %",
+        "0,25 %",
+        "0,05 %",
+        "2,5 %"
+      ],
+      "answer": 1,
+      "explanation": "0,25 % — La probabilité d’au moins un faux positif vaut 1−0,95²⁰ ≈ 64,2 %. Déclare les analyses exploratoires, choisis une prédiction précise et valide-la sur de nouvelles données. Pour une famille de vingt tests confirmatoires, Bonferroni utilise 0,05/20 par test pour borner le risque familial. Cette protection peut réduire la puissance.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Une analyse exploratoire teste vingt hypothèses indépendantes toutes nulles à 5 %. Pourquoi refaire un essai ciblé ? Quel est le seuil individuel de Bonferroni ici ?"
+    },
+    {
+      "id": "Case-A11",
+      "lesson": "A11",
+      "level": "G",
+      "options": [
+        "0,30",
+        "0,28",
+        "0,02",
+        "0,32"
+      ],
+      "answer": 0,
+      "explanation": "0,30 — ET exige les deux événements, soit 0,02. OU inclusif vaut 0,1+0,2−0,02 = 0,28. Une dépendance impose d’estimer l’intersection autrement. Pour une analyse d’écart, compare ce résultat à l’objectif et explore les événements élémentaires modifiables. Un arbre logique explicite les combinaisons là où les cinq pourquoi suivent souvent une seule branche.",
+      "phase": "A",
+      "kind": "calcul",
+      "stem": "Deux causes indépendantes ont des probabilités 0,1 et 0,2 pendant la même période. Calcule le sommet d’un arbre de défaillance selon la porte. Si les événements sont mutuellement exclusifs, combien vaut le OU ?"
+    },
+    {
+      "id": "Case-I01",
+      "lesson": "I01",
+      "level": "Y",
+      "options": [
+        "Égalité",
+        "A de 1,4",
+        "A de 0,2",
+        "B de 0,2"
+      ],
+      "answer": 2,
+      "explanation": "A de 0,2 — A obtient 2,8 et B 4,2. Pour un poids w sur la facilité, A = 2+2w et B = 5−2w. L’égalité survient à 75 %. Teste ensuite la faisabilité et les exigences obligatoires. Les scores représentent des jugements à documenter. Une échelle ordinale arbitraire ne justifie pas une fausse précision.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Deux solutions A et B obtiennent 4 et 3 sur la facilité, 2 et 5 sur la fiabilité. Poids 40 % et 60 %. Détermine le choix puis sa sensibilité. À 80 % sur la facilité, quelle solution domine ?"
+    },
+    {
+      "id": "Case-I02",
+      "lesson": "I02",
+      "level": "Y",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "3 — La demande pendant le délai vaut 36×25/60 = 15 pièces. La marge donne 18 pièces. Quatre bacs sont nécessaires avec cette convention de dimensionnement, car 3,6 bacs ne suffisent pas. Précise si la boucle inclut le bac en consommation. Mesure ensuite ruptures et encours. La marge de 20 % reste une hypothèse à tester.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Demande de 36 pièces par heure, délai de réapprovisionnement de 25 minutes, marge de 20 %, bac de 5. Dimensionne une boucle Kanban. Si le délai descend à 15 minutes avec la même marge, combien de bacs faut-il ?"
+    },
+    {
+      "id": "Case-I03",
+      "lesson": "I03",
+      "level": "G",
+      "options": [
+        "80 %",
+        "70 %",
+        "96 %",
+        "87,5 %"
+      ],
+      "answer": 0,
+      "explanation": "80 % — Disponibilité 420/480, performance 350/420, qualité 336/350. Le produit se simplifie en 336/480 = 70 %. En SMED, préparer en externe ce qui peut l’être réduit l’arrêt. En TPM, distingue ces pertes des microarrêts et défauts. Une amélioration locale n’augmente le débit global que si le système peut l’utiliser.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Sur 480 minutes planifiées, arrêt de 60 minutes, 350 unités dont 336 bonnes, cycle idéal une minute. Retrouve l’OEE par deux voies. À production bonne constante, que vaut l’OEE si le temps planifié devient 420 minutes ?"
+    },
+    {
+      "id": "Case-I04",
+      "lesson": "I04",
+      "level": "G",
+      "options": [
+        "+0,5",
+        "−0,5",
+        "+0,25",
+        "+0,75"
+      ],
+      "answer": 0,
+      "explanation": "+0,5 — Les moyennes valent 2 et 3. La somme des produits centrés vaut 1 et la somme des carrés de x vaut 2. La pente vaut 0,5 et l’ordonnée à l’origine 2. Les prédictions sont 2,5, 3 et 3,5. Les résidus observé moins prédit valent −0,5, 1 et −0,5. SSE = 1,5 et SST = 2 donnent R² = 0,25. Trois points ne valident pas la forme du modèle.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Pour x = 1, 2, 3 et y = 2, 4, 3, estime la droite et les résidus. Quelle est la corrélation linéaire de cet échantillon ?"
+    },
+    {
+      "id": "Case-I05",
+      "lesson": "I05",
+      "level": "G",
+      "options": [
+        "Intervalle de prédiction",
+        "Intervalle de la pente",
+        "Intervalle de l’ordonnée à l’origine",
+        "Intervalle de confiance de la moyenne"
+      ],
+      "answer": 0,
+      "explanation": "Intervalle de prédiction — À charge identique, le rapport des médianes conditionnelles est exp(−0,20) ≈ 0,819 si les erreurs ont une médiane conditionnelle nulle. Soit environ 18,1 % de moins. Pour la moyenne, tenir compte de la retransformation. Box-Cox sur y positif donne (y^λ−1)/λ et ln(y) à λ = 0. Vérifie courbure, variance et ordre des résidus, colinéarité et validation hors échantillon.",
+      "phase": "I",
+      "kind": "concept",
+      "stem": "Le modèle prévoit ln(délai) = 2 + 0,10×charge − 0,20×outil, outil codé 0 ou 1. Comment lire l’effet ? Quel intervalle inclut en plus la dispersion d’une future observation individuelle ?"
+    },
+    {
+      "id": "Case-I06",
+      "lesson": "I06",
+      "level": "G",
+      "options": [
+        "8",
+        "15",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "2 — L’effet A vaut (14+24)/2−(10+12)/2 = 8. B vaut 6. L’effet de A passe de 4 à 12 selon B. L’effet factoriel AB vaut (10+24−14−12)/2 = 4. Avec codage ±1, les coefficients de régression sont la moitié des effets. Randomise les essais, bloque les nuisances identifiées et prévois des répétitions indépendantes pour estimer l’erreur.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Plan 2². Les moyennes pour (−,−), (+,−), (−,+), (+,+) valent 10, 14, 12, 24. Calcule les effets. Le premier signe code A et le second B. Quel est le coefficient AB codé ±1 ?"
+    },
+    {
+      "id": "Case-I07",
+      "lesson": "I07",
+      "level": "G",
+      "options": [
+        "−6 minutes",
+        "−4 minutes",
+        "−3 minutes",
+        "+6 minutes"
+      ],
+      "answer": 0,
+      "explanation": "−6 minutes — La variation du pilote vaut −6, celle du témoin −3. La différence des différences vaut −3 minutes. Une lecture causale exige notamment des tendances parallèles crédibles sans intervention et l’absence de choc spécifique. Examine plusieurs périodes avant le changement, contrôle le mix et fixe les conditions de retour arrière.",
+      "phase": "I",
+      "kind": "calcul",
+      "stem": "Un pilote réduit le délai de 20 à 14 minutes. Sur un site témoin il baisse de 18 à 15. Estime l’amélioration différentielle. Si le témoin reste à 18, quelle est la différence des différences ?"
+    },
+    {
+      "id": "Case-I08",
+      "lesson": "I08",
+      "level": "G",
+      "options": [
+        "Comparer ses sorties à des observations réservées",
+        "Relancer la même graine",
+        "Augmenter artificiellement la capacité",
+        "Vérifier la syntaxe seulement"
+      ],
+      "answer": 0,
+      "explanation": "Comparer ses sorties à des observations réservées — Vérifie d’abord la logique avec une arrivée et un service connus. Compare ensuite le modèle au fonctionnement historique sur une période réservée. Observe médiane, queue de distribution et encours. Répète avec des graines différentes et teste les pointes. Une maquette physique rapide permet de déceler des gestes oubliés par le modèle.",
+      "phase": "I",
+      "kind": "concept",
+      "stem": "Un modèle de file annonce un délai moyen de cinq minutes. Comment valider une simulation avant déploiement ? Quelle étape teste la validité prédictive du modèle dans le contexte étudié ?"
+    },
+    {
+      "id": "Case-C01",
+      "lesson": "C01",
+      "level": "Y",
+      "options": [
+        "Numéro existant associé au mauvais parent",
+        "Police plus grande",
+        "Répétition d’un cas valide",
+        "Champ vide seul"
+      ],
+      "answer": 0,
+      "explanation": "Numéro existant associé au mauvais parent — Un champ obligatoire assure la présence. Vérifier format, existence et compatibilité avec l’objet sélectionné réduit les erreurs de contenu. Teste un identifiant valide associé au mauvais dossier, un doublon et une source indisponible. Prévois une procédure d’exception tracée et un responsable de résolution.",
+      "phase": "C",
+      "kind": "concept",
+      "stem": "Le formulaire exige un numéro mais accepte 0000. Propose une prévention et un test négatif. Quel essai vérifie l’intégrité du lien ?"
+    },
+    {
+      "id": "Case-C02",
+      "lesson": "C02",
+      "level": "Y",
+      "options": [
+        "Seulement pour une carte p",
+        "Oui, par définition",
+        "Oui, si la moyenne est centrée",
+        "Non, le temps d’attente est aléatoire"
+      ],
+      "answer": 3,
+      "explanation": "Non, le temps d’attente est aléatoire — La probabilité par point vaut environ 0,0027. La longueur moyenne avant signal est donc 1/0,0027 ≈ 370 points. Sur 100 points, le risque d’au moins un signal est 1−0,9973¹⁰⁰ ≈ 23,7 %. Des règles de séries additionnelles changent cette fréquence. Fige les règles et enquête avant de régler le procédé.",
+      "phase": "C",
+      "kind": "concept",
+      "stem": "Sous un modèle normal indépendant avec paramètres connus, quelle est la fréquence des fausses alarmes au-delà de ±3σ ? Une moyenne de 370 points signifie-t-elle un signal garanti avant le point 370 ?"
+    },
+    {
+      "id": "Case-C03",
+      "lesson": "C03",
+      "level": "G",
+      "options": [
+        "12",
+        "24",
+        "25",
+        "23"
+      ],
+      "answer": 1,
+      "explanation": "24 — Moyenne 12. Étendues mobiles absolues 2, 1, 4, 3 de moyenne 2,5. Pour des paires, σ estimé = 2,5/1,128 ≈ 2,216. Limites individuelles 12 ± 6,65. Limite haute MR ≈ 3,267×2,5 = 8,17 et basse zéro. Cinq points illustrent le calcul mais donnent une base fragile. Vérifie autocorrélation et stabilité sur une période représentative.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Mesures successives 10, 12, 11, 15, 12. Construis une carte I-MR illustrative. Combien d’étendues mobiles de longueur deux pour 25 valeurs successives sans manque ?"
+    },
+    {
+      "id": "Case-C04",
+      "lesson": "C04",
+      "level": "G",
+      "options": [
+        "0,3",
+        "4,1",
+        "8,6",
+        "8,4"
+      ],
+      "answer": 2,
+      "explanation": "8,6 — Carte R de 0 à 8,456. Vérifie sa stabilité avant d’interpréter les moyennes. Carte X̄ de 47,692 à 52,308. Une moyenne de 52,5 signale une variation même si toutes les pièces satisfont leur spécification. Pour X̄-S, remplace R̄ par s̄ et utilise A₃, B₃ et B₄ adaptés à n.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Sous-groupes de cinq, moyenne générale 50, étendue moyenne 4. Utilise A₂ = 0,577, D₃ = 0, D₄ = 2,114. Quelle étendue déclenche ici un signal au-delà des limites ?"
+    },
+    {
+      "id": "Case-C05",
+      "lesson": "C05",
+      "level": "G",
+      "options": [
+        "Les deux sont identiques",
+        "Le nombre de défauts seul décide",
+        "50",
+        "150"
+      ],
+      "answer": 3,
+      "explanation": "150 — p̄ = 14/200 = 0,07. La moyenne simple des pourcentages donnerait à tort 6 %. La limite haute vaut p̄ + 3√[p̄(1−p̄)/n], soit environ 17,83 % et 13,25 %. Borne les limites à [0,1]. Avec de petits effectifs attendus, contrôle l’approximation binomiale par des limites exactes. Pour plusieurs défauts par unité et exposition variable, choisis u.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Deux lots présentent 2 unités défectueuses sur 50 puis 12 sur 150. Calcule le centre p et les limites hautes. Quel effectif donne la bande la plus étroite ?"
+    },
+    {
+      "id": "Case-C06",
+      "lesson": "C06",
+      "level": "G",
+      "options": [
+        "−1,5",
+        "2",
+        "0,5",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "0 — Initialise Z₀ = 10. Z₁ = 0,2×12 + 0,8×10 = 10,4 puis Z₂ = 10,52. Initialise C₀ = 0. Cₜ = max(0,C précédent + x−10−0,5), donc 1,5 puis 2. Compare à un seuil h conçu pour le décalage visé. Les limites EWMA dépendent de λ, du temps et de la variabilité. Les limites de la carte I ne conviennent pas directement.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Cible 10, observations 12 puis 11. Calcule EWMA avec λ = 0,2 et CUSUM supérieur en unités brutes avec k = 0,5. Le CUSUM supérieur démarre à zéro, avec k = 0,5. Si la troisième observation vaut 7, que devient le CUSUM supérieur ?"
+    },
+    {
+      "id": "Case-C07",
+      "lesson": "C07",
+      "level": "Y",
+      "options": [
+        "15 000 €",
+        "27 000 €",
+        "18 000 €",
+        "6 000 €"
+      ],
+      "answer": 3,
+      "explanation": "6 000 € — Le gain net mensuel vaut 1 000 €. Le délai de récupération simple est de douze mois, sans actualisation. Documente la caractéristique, la méthode, la fréquence, le responsable, le signal et la réaction. Fais exécuter une réaction simulée par le propriétaire du processus et vérifie les économies après transfert.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Un contrôle coûte 12 000 € au départ et 500 € par mois. Il évite 1 500 € de pertes mensuelles. Construis le transfert. Quel est le solde cumulé après 18 mois, investissement compris ?"
+    },
+    {
+      "id": "Case-C08",
+      "lesson": "C08",
+      "level": "G",
+      "options": [
+        "6,25 %",
+        "6 %",
+        "9,38 %",
+        "10 %"
+      ],
+      "answer": 0,
+      "explanation": "6,25 % — Il reste 192 dossiers distincts dont 180 évaluables. Taux observé parmi les datés 18/180 = 10 %. Si tous les inconnus sont à temps, le taux global vaut 18/192 = 9,38 %. Si tous sont en retard, il vaut 30/192 = 15,63 %. Affiche cette sensibilité et recherche la cause des dates absentes.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Sur 200 ordres, 8 doublons sont retirés. Douze des dossiers restants n’ont pas de date et 18 des dossiers datés sont en retard. Encadre le taux réel. Quel est le taux de dates manquantes après dédoublonnage ?"
+    },
+    {
+      "id": "Case-C09",
+      "lesson": "C09",
+      "level": "Y",
+      "options": [
+        "Délai signal–accusé de réception",
+        "Volume journalier produit",
+        "Délai total de réparation",
+        "Nombre de voyants"
+      ],
+      "answer": 0,
+      "explanation": "Délai signal–accusé de réception — L’Andon rend l’anomalie visible. Le jidoka intègre la détection et la capacité d’interrompre le processus concerné lorsqu’une anomalie le justifie. Définis qui accuse réception, protège le flux, détermine le périmètre touché et autorise la reprise. Sépare les horodatages du signal, de la prise en charge et de la résolution.",
+      "phase": "C",
+      "kind": "concept",
+      "stem": "Un voyant rouge apparaît mais personne ne réagit pendant une heure. Distingue signal, décision et résolution. Quel indicateur isole la réactivité initiale ?"
+    },
+    {
+      "id": "Case-C10",
+      "lesson": "C10",
+      "level": "G",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "20 — Les médianes valent 3, 4 et 5. Leur moyenne vaut 4. Les étendues valent 19, 4 et 4. La première médiane masque une dispersion atypique. Avec une méthode médiane–étendue, utilise le facteur spécifique à n et à la convention de centrage. Documente la table utilisée, sa version, le calcul et le test de compétence. Trois groupes ne permettent pas d’établir une base robuste.",
+      "phase": "C",
+      "kind": "calcul",
+      "stem": "Trois sous-groupes donnent (1,3,20), (2,4,6), (3,5,7). Calcule les médianes et construis un contrôle documentaire. Quelle valeur explique le mieux la grande étendue du premier groupe ?"
     }
   ],
   "labs": [
@@ -5987,7 +7135,8 @@
       "minutes": 258,
       "pass": null,
       "weights": {
-        "D": 31,
+        "O": 11,
+        "D": 20,
         "M": 20,
         "A": 18,
         "I": 16,
@@ -5995,7 +7144,7 @@
       },
       "filter": "all",
       "extra": 10,
-      "note": "100 questions notées + 10 d'entraînement non notées. Overview et Define sont regroupés. Score brut indicatif, pas le score officiel ASQ. Examen ASQ réel en anglais et open book."
+      "note": "11 questions de notions générales et 20 de Define. 100 notées et 10 hors score. Simulation en français, examen ASQ en anglais. Le résultat brut ne reproduit pas le barème ASQ."
     }
   }
 }

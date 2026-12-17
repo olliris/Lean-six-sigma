@@ -4,11 +4,17 @@ Site d'apprentissage autonome en français. Aucune dépendance externe ni compte
 
 ## Contenu
 - 54 chapitres avec théorie, exemples et exercices corrigés.
-- 288 questions (161 exercices de calcul, 127 concepts et cas).
+- 342 questions et 54 cas de synthèse corrigés en complément des exercices initiaux.
 - 8 ateliers approfondis, 63 cartes de vocabulaire, 34 formules et 8 calculateurs.
 - Progression locale, favoris, questions ratées, historique, export/import JSON.
 - Examens blancs IASSC Yellow (60, 120 min), Green (100, 180 min) et entraînement de type ASQ Green (100 notées + 10 non notées, 258 min). Questions en français ; l'examen ASQ Green réel est en anglais et son score est calculé selon les règles de l'organisme. Le mode ASQ du site fournit un score brut, pas un verdict de certification.
 - Jeu CSV synthétique pour travailler le nettoyage, les comparaisons avant/après, les effets de mix et les tableaux de bord. Ce jeu est un exercice indépendant ; ses données ne représentent pas un employeur réel ni nécessairement les chiffres de tous les ateliers.
+
+## Révision
+
+Le plan de révision sur l’accueil et dans Cours indique les chapitres lus et les questions réussies à la dernière tentative. Les références sont des rapprochements pédagogiques PeopleCert Green 2021 / ASQ CSSGB 2022. Certains chapitres communs dépassent le niveau Yellow.
+
+Résous les cas sur papier avant de déplier la correction. Reprends les calculs avec un tableur, indique les hypothèses, puis explique la décision que tu prendrais. Les simulations diversifient les chapitres avant de reprendre une deuxième question du même chapitre. Le mode ASQ sépare les 11 questions générales des 20 de Define. Les classements des questions entre domaines restent approximatifs.
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → main → / (root) → Save.

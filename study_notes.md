@@ -20,6 +20,17 @@ Y=f(X) indique qu'un résultat dépend de facteurs d'entrée. Il faut tester ces
 
 **Correction :** Correction directe, DMAIC, puis DMADV ou méthode de conception adaptée.
 
+**Cas de synthèse · 1.1.1–4 · 1.4.1–3 / I.A, I.C.1**
+
+Un centre prépare une filière entièrement nouvelle. Une deuxième équipe veut fiabiliser une filière existante. Quels livrables attendre avant de tester une solution ?
+
+<details><summary>Correction</summary>
+
+Pour le nouveau service, DMADV traduit les besoins en exigences mesurables, compare des architectures puis vérifie la conception en conditions représentatives. IDOV insiste sur l’optimisation de la conception avant vérification. Pour le service existant, DMAIC part d’un écart mesuré. Avant Improve, exige une définition commune de Y, une mesure crédible et des preuves reliant certains X à Y. Une liste d’opinions ne franchit pas ce jalon.
+
+</details>
+
+
 ## D02 — Valeur, gaspillage, Gemba et flux (Tronc commun)
 
 La valeur dépend des exigences du client interne ou externe, du service et des obligations. Une activité qui transforme utilement le résultat et est bien réalisée peut être à valeur ajoutée. Certaines activités sans valeur directe sont indispensables : sécurité, conformité, traçabilité. Les supprimer sans analyse serait dangereux.
@@ -33,6 +44,17 @@ La théorie des contraintes identifie le goulot, exploite sa capacité sans sacr
 **Exercice :** Classe une attente de signature, un dossier refait, un déplacement inutile et un contrôle obligatoire.
 
 **Correction :** Attente ; défaut/reprise ; mouvement ; activité nécessaire sans valeur directe, à optimiser sans supprimer l'exigence.
+
+**Cas de synthèse · 1.4.4 / I.B**
+
+Un opérateur parcourt 80 m à vide pour chercher un chariot, déplace ensuite les dossiers sur 80 m et ressaisit leurs numéros. Distingue les gaspillages.
+
+<details><summary>Correction</summary>
+
+Le déplacement humain inutile relève de Motion. Le trajet des dossiers relève de Transportation. La double saisie relève de l’excès de traitement. Trace séparément les parcours sur un plan spaghetti, mesure les fréquences et vérifie pourquoi les deux saisies existent. Une vérification indépendante exigée doit conserver sa fonction si tu modifies le flux.
+
+</details>
+
 
 ## D03 — 5S, management visuel et standard work (Tronc commun)
 
@@ -48,6 +70,17 @@ Mesure temps de recherche, erreurs, distances et sécurité avant/après ; une b
 
 **Correction :** Inventaire, tri autorisé, emplacements, nettoyage/inspection, standard, propriétaire, audits ; comparer temps de recherche et erreurs sur plusieurs mois.
 
+**Cas de synthèse · 1.4.5 / I.B, VI.C**
+
+Un chantier 5S libère 12 m². Un mois après, le désordre revient. Construis le contrôle.
+
+<details><summary>Correction</summary>
+
+Après tri, rangement et nettoyage, fixe une photo de référence, un responsable de zone et des critères observables. Pour maintenir, vérifie à différents moments et mesure le temps de recherche ainsi que les ruptures. Un excellent score esthétique avec davantage de ruptures révèle un standard mal conçu. Traite les causes du retour des objets plutôt que leur seul déplacement.
+
+</details>
+
+
 ## D04 — Processus, SIPOC, cartographie et VSM (Tronc commun)
 
 Définis le processus par son début, sa fin, ses clients, sa population et ses exclusions. Le SIPOC (Suppliers, Inputs, Process, Outputs, Customers) fournit une vue macro de quelques étapes et interfaces. Une carte détaillée (flowchart) décrit séquence et décisions ; une swimlane sépare les rôles et transmissions. Observe le processus réel (as-is), exceptions incluses.
@@ -61,6 +94,17 @@ Little's Law : dans un système stable en moyenne, WIP = throughput × lead time
 **Exercice :** 60 dossiers en cours, 12 terminés/jour : estime le délai moyen.
 
 **Correction :** 60/12 = 5 jours selon Little, sous hypothèse de stabilité moyenne.
+
+**Cas de synthèse · 2.1.2 / I.B.2, II.A, III.A**
+
+Un dossier attend 90 minutes, subit 6 minutes de traitement utile, attend 20 minutes puis passe 4 minutes de contrôle obligatoire. Dresse la ligne de temps.
+
+<details><summary>Correction</summary>
+
+Le délai total vaut 120 minutes. Le temps actif vaut 10 minutes. Avec la convention où seul le traitement transforme le résultat pour le client, le ratio de valeur ajoutée est 6/120 = 5 %. Les 4 minutes nécessaires restent explicites. Une VSM ajoute flux d’information, stocks et déclencheurs. Un SIPOC définit d’abord frontières, entrées et destinataires.
+
+</details>
+
 
 ## D05 — VOC, VOB, VOE, CTQ et Kano (Tronc commun)
 
@@ -76,6 +120,17 @@ Valide les CTQ avec les parties concernées et traduis-les en indicateurs. Si le
 
 **Correction :** Identifiants uniques vérifiés pour 99% des actifs critiques ; concordance de 98% des enregistrements de test avec les preuves dans un échantillon défini. Seuils à valider.
 
+**Cas de synthèse · 1.1.5 · 1.2.2 / II.B**
+
+Deux besoins ont des poids 5 et 3. La caractéristique A a des relations 9 et 1, B des relations 3 et 9. Établis la priorité QFD.
+
+<details><summary>Correction</summary>
+
+La maison de la qualité relie les demandes client aux caractéristiques techniques. Calcule par colonne. A vaut 5×9 + 3×1 = 48. B vaut 5×3 + 3×9 = 42. Examine ensuite les incompatibilités techniques dans le toit de la matrice. Si le second besoin est obligatoire, une préférence pondérée ne l’annule pas. Un CTX peut viser le coût ou la livraison en plus de la qualité.
+
+</details>
+
+
 ## D06 — Charte, sélection du projet et business case (Tronc commun)
 
 Évalue un projet selon impact client, stratégie, coût, risque, données, périmètre, soutien et ressources. Évite de partir d'une solution déjà imposée. Le benchmarking interne, concurrentiel ou fonctionnel exige des conditions et définitions comparables.
@@ -89,6 +144,17 @@ Un Green Belt peut diriger une amélioration locale significative. Le scope cree
 **Exercice :** Rédige une charte pour réduire les retards de maintenance.
 
 **Correction :** Périmètre, baseline vérifiée, objectif sur taux de retard, sponsor et owner, exclusions, conformité comme garde-fou, calendrier DMAIC.
+
+**Cas de synthèse · 1.3.1–2 / II.A, II.C**
+
+« Installer un scanner avant juin » est proposé comme objectif. Réécris la charte et définis un benchmark.
+
+<details><summary>Correction</summary>
+
+Précise le défaut observé, son volume, la population et les limites du processus. Exemple fictif, ramener les erreurs d’identification de 6 à 2 % des dossiers entrants avant juin sans augmenter les rejets injustifiés. Compare ensuite avec une équipe interne ou un processus analogue externe. Harmonise unité, période et mix. Le scanner reste une hypothèse à tester.
+
+</details>
+
 
 ## D07 — Rôles, équipe, RACI et planification (Tronc commun)
 
@@ -104,6 +170,17 @@ Gantt, WBS et dépendances aident à planifier ; le chemin critique détermine l
 
 **Correction :** max(3,5)+2=7 jours. B-C est critique.
 
+**Cas de synthèse · 1.1.6 / II.F**
+
+Le sponsor impose sa solution, les techniciens se taisent. Comment organiser une décision exploitable ?
+
+<details><summary>Correction</summary>
+
+En phase de tension ou storming, sépare le désaccord technique du conflit de rôle. Demande une génération silencieuse, puis un tour de table sans débat, une clarification et un classement individuel. Cette technique de groupe nominal rend visibles les avis minoritaires. Le facilitateur protège la méthode, le sponsor arbitre les moyens, le propriétaire du processus assurera le maintien. Documente les objections vérifiables.
+
+</details>
+
+
 ## D08 — DPU, DPO, DPMO, FTY et RTY (Tronc commun)
 
 Un défaut est une non-conformité ; une unité défectueuse possède au moins un défaut et peut en avoir plusieurs. Définis les opportunités réellement pertinentes et comparables. DPU = défauts/unités ; DPO = défauts/opportunités totales ; DPMO = DPO × 1 000 000. Le taux d'unités défectueuses utilise les unités non conformes. FTY (first time yield) mesure le passage correct du premier coup, sans retouche. RTY (rolled throughput yield) est le produit des rendements conditionnels de chaque étape d'un parcours cohérent. Un rendement final élevé peut masquer des reprises.
@@ -117,6 +194,17 @@ Compare des périodes de même périmètre, documente les changements de mix et 
 **Exercice :** 500 unités, 3 opportunités chacune, 30 défauts sur 25 unités : calcule DPU, DPMO et taux défectueux.
 
 **Correction :** 0,06 ; 20 000 ; 5%.
+
+**Cas de synthèse · 1.2.5 / II.E**
+
+Sur 100 dossiers, 90 passent A du premier coup. Parmi ces 90, 81 passent B sans reprise. Douze défauts sont relevés sur dix dossiers avec quatre opportunités chacun. Calcule les indicateurs.
+
+<details><summary>Correction</summary>
+
+FTY de A = 90 %. Le rendement conditionnel de B sur ce flux est 81/90 = 90 %. Le rendement cumulé sans reprise vaut 81 %. DPU = 12/100 = 0,12. DPMO = 12/400 × 10⁶ = 30 000. La proportion de dossiers défectueux vaut 10 %. Distingue événements et dossiers touchés.
+
+</details>
+
 
 ## D09 — COPQ, Pareto et bénéfices financiers (Tronc commun)
 
@@ -132,6 +220,17 @@ Les bénéfices comparent le scénario amélioré à la baseline ajustée au vol
 
 **Correction :** Coûts 40,60,400,50 : troisième catégorie domine. Les deux premières représentent 70% des fréquences.
 
+**Cas de synthèse · 1.2.3–4 · 1.3.3 / II.E**
+
+Trois causes entraînent respectivement 60, 30 et 10 reprises à 2, 8 et 50 € pièce. Quel Pareto présenter ?
+
+<details><summary>Correction</summary>
+
+Présente les deux. La fréquence place la première cause en tête. Le coût donne 120, 240 et 500 €, soit 860 €. La troisième cause représente 58,1 % du coût. Vérifie la part réellement évitable. Les défaillances avant livraison sont internes, celles découvertes par le client externes. Prévention et évaluation complètent le coût de la qualité.
+
+</details>
+
+
 ## D10 — Takt, débit, capacité et contraintes (Tronc commun)
 
 Takt time = temps net disponible / demande sur la même période. Il indique le rythme nécessaire, pas le temps réel d'une opération. Le débit mesure les unités conformes par période. La capacité effective tient compte de disponibilité, mix, interruptions et compétences. Compare les ressources au takt et identifie le goulot.
@@ -146,6 +245,17 @@ Mesure ensemble délai de bout en bout, débit, défauts, charge et disponibilit
 
 **Correction :** Takt=8 min ; capacité théorique=36 unités/jour avant pertes. Écart de capacité.
 
+**Cas de synthèse · 1.2.1 / I.B, V.C**
+
+Sur 420 minutes disponibles, 140 demandes arrivent. Deux postes en série prennent 2 et 3,5 minutes par dossier. Localise le problème.
+
+<details><summary>Correction</summary>
+
+Le takt est de 3 minutes par demande. Le second poste plafonne à 120 dossiers par période sans perte. Il manque 20 dossiers de capacité. Redistribuer 0,5 minute transférable vers le premier donnerait 2,5 et 3 minutes. Cela laisse peu de marge pour la variabilité. Vérifie la durée réelle, les ressources et la file après essai.
+
+</details>
+
+
 ## D11 — Les sept outils de management et la facilitation d'équipe (Green Belt)
 
 Les outils de management structurent un problème complexe avant qu'il devienne quantifiable. Un diagramme d'affinités regroupe des idées par thèmes sans imposer de catégories dès le départ. Un diagramme de relations (interrelationship digraph) représente les influences supposées entre facteurs et aide à repérer ceux qui ont beaucoup de conséquences. Un arbre décompose un objectif en moyens et actions. Une matrice représente les liens entre deux ensembles (besoins et caractéristiques, causes et CTQ) ; une matrice de priorisation compare des alternatives selon critères. Un PDPC (process decision program chart) explore ce qui pourrait échouer dans un plan et prévoit des contre-mesures. Un réseau d'activités représente dépendances et délais ; un SWOT distingue forces/faiblesses internes et opportunités/menaces externes.
@@ -157,6 +267,17 @@ En réunion, le brainstorming génère des idées sans jugement immédiat. La no
 **Exercice :** Quel outil utiliser pour anticiper les défaillances d'un plan de migration et préparer les réponses ?
 
 **Correction :** PDPC, complété par un registre de risques et des tests selon criticité.
+
+**Cas de synthèse · — / II.D, II.F**
+
+Choisis un outil pour chaque étape d’une réunion réunissant 60 idées, des influences croisées et des risques de mise en œuvre.
+
+<details><summary>Correction</summary>
+
+Regroupe d’abord par affinité. Un diagramme des relations repère les influences supposées. Un arbre décompose l’objectif en moyens. Une matrice montre les liens entre deux ensembles, une grille de priorité compare des choix. Un PDPC anticipe ce qui pourrait échouer et les parades. Un réseau ordonne les dépendances. Ajoute SWOT pour séparer forces et faiblesses internes des opportunités et menaces externes.
+
+</details>
+
 
 ## D12 — PERT, chemin critique, risques et dossier de projet (Green Belt)
 
@@ -170,6 +291,17 @@ Un registre de risques de projet identifie événement, cause, conséquence sur 
 
 **Correction :** (2+20+14)/6=6 jours ; variance=(12/6)²=4 jours².
 
+**Cas de synthèse · 1.3.1 / II.C**
+
+A dure 3 jours. B et C suivent A en parallèle pendant 6 et 4 jours. D dure 2 jours après les deux. Détermine le chemin critique.
+
+<details><summary>Correction</summary>
+
+A finit à 3. B finit à 9 et C à 7. D commence à 9 et finit à 11. Le chemin A-B-D est critique. C dispose de deux jours de marge totale si les ressources sont disponibles. La WBS décompose les livrables, le réseau donne les dépendances et le Gantt les situe dans le calendrier.
+
+</details>
+
+
 ## M01 — Plan de collecte et définition opérationnelle (Tronc commun)
 
 Une mesure est exploitable si deux personnes appliquant la même règle obtiennent un résultat comparable. Définis la population, l'unité d'observation, le début et la fin, les exclusions, la période, la source, le responsable, la fréquence et le traitement des valeurs manquantes. Pour une donnée continue, précise unité, résolution et arrondi ; pour un attribut, donne la règle de classement et des exemples limites.
@@ -181,6 +313,17 @@ Un export EAM peut contenir des changements de statut tardifs, des dates manuell
 **Exercice :** Définis le taux de PM dans les délais.
 
 **Correction :** PM exigibles pendant la période et techniquement terminées avant ou à l'échéance / toutes les PM exigibles selon les règles de périmètre ; source et contrôles de dates documentés.
+
+**Cas de synthèse · — / III.D.2**
+
+Le temps de clôture est calculé uniquement pour les dossiers terminés vendredi. Pourquoi le chiffre peut-il sous-estimer l’attente ?
+
+<details><summary>Correction</summary>
+
+Les dossiers encore ouverts, souvent les plus longs, disparaissent de l’analyse. Définis une cohorte d’entrées, fixe une date d’observation et publie le nombre de dossiers en cours avec leur âge. Pour une cible à 48 heures, suis chaque entrée pendant au moins 48 heures. Consigne réouvertures, fuseau, pauses admises et provenance des horodatages.
+
+</details>
+
 
 ## M02 — Types de données, échelles et graphiques (Tronc commun)
 
@@ -196,6 +339,17 @@ Choisis axes, unités et classes explicites. Une valeur atypique peut être rée
 
 **Correction :** Boxplots par atelier, volumes et histogrammes si nécessaire. Vérifier conditions et mix avant comparaison.
 
+**Cas de synthèse · 2.2.4 / III.D.1,4**
+
+Avec 11, 12, 12, 18, 21, 29 minutes, construis une représentation conservant les valeurs et calcule la fréquence cumulée à 18.
+
+<details><summary>Correction</summary>
+
+Dans un diagramme tiges et feuilles, la tige 1 reçoit les feuilles 1, 2, 2, 8 et la tige 2 reçoit 1, 9. La clé indique que 2 suivi de 1 représente 21. Quatre valeurs sur six sont au plus égales à 18. Un histogramme regroupe les valeurs en classes et perd ce détail. Pour des classes inégales, utilise la densité de fréquence.
+
+</details>
+
+
 ## M03 — Moyenne, médiane, variance et écart-type (Tronc commun)
 
 La moyenne est la somme/n ; la médiane est la valeur centrale des données triées, ou la moyenne des deux centrales pour n pair. Le mode est le plus fréquent. La moyenne est sensible aux extrêmes ; la médiane décrit souvent mieux un délai asymétrique. Range=max−min ; IQR=Q3−Q1. Les conventions de quartiles varient selon le logiciel.
@@ -209,6 +363,17 @@ Décris centre, dispersion, forme et taille d'échantillon ensemble. Deux atelie
 **Exercice :** Calcule moyenne, médiane et s pour 4,6,8.
 
 **Correction :** Moyenne=6 ; médiane=6 ; s²=(4+0+4)/2=4 ; s=2.
+
+**Cas de synthèse · 2.2.1–2 / III.D.3**
+
+Pour la série entière [2 | 4 | 4 | 6 | 9], calcule moyenne, médiane, mode et variance d’échantillon.
+
+<details><summary>Correction</summary>
+
+La somme vaut 25. Autour de la moyenne 5, les écarts sont −3, −1, −1, 1, 4 et leurs carrés totalisent 28. La variance estimée vaut 28/(5−1) = 7 et s ≈ 2,65. La médiane et le mode valent 4. Si les cinq valeurs constituent toute la population décrite, la variance descriptive avec diviseur 5 vaut 5,6.
+
+</details>
+
 
 ## M04 — Probabilités, distributions et normalité (Tronc commun)
 
@@ -224,6 +389,17 @@ Inspecte histogramme et Q-Q plot et interprète Shapiro-Wilk ou Anderson-Darling
 
 **Correction :** Binomiale : np=5, variance=4,75.
 
+**Cas de synthèse · 2.2.3 · 3.1.2 / III.B–C**
+
+Compare la probabilité d’aucun événement pour dix essais indépendants de risque 0,1 et pour un comptage de Poisson de moyenne 1.
+
+<details><summary>Correction</summary>
+
+La binomiale donne (1−0,1)¹⁰ ≈ 0,349. La loi de Poisson donne exp(−1) ≈ 0,368. Même espérance, modèles différents. La première borne le nombre de succès à dix. La seconde modélise des événements sur une exposition. Une normale est continue. Un graphique quantile-quantile compare les quantiles observés aux quantiles théoriques et révèle notamment les écarts dans les queues.
+
+</details>
+
+
 ## M05 — Échantillonnage, biais et taille d'échantillon (Tronc commun)
 
 Un échantillon doit représenter la population d'intérêt. Le tirage aléatoire simple donne à chaque unité une chance connue ; le systématique prélève chaque k-ième unité après un départ aléatoire (attention à la périodicité) ; le stratifié prélève dans des groupes ; le cluster sélectionne des groupes et crée souvent une dépendance intra-groupe. Un échantillon de convenance est rapide mais potentiellement biaisé.
@@ -237,6 +413,17 @@ Les historiques peuvent être biaisés si les dossiers ouverts sont exclus ou si
 **Exercice :** σ=6 min, précision ±2 min, z=1,96 : taille approximative ?
 
 **Correction :** (1,96×6/2)²=34,57 ; 35.
+
+**Cas de synthèse · 3.2.2 / III.D.2**
+
+Un site traite 900 dossiers de jour et 100 de nuit. Tu prélèves 50 dans chaque strate et observes 4 % et 20 % de défauts. Estime le taux global.
+
+<details><summary>Correction</summary>
+
+Le plan surreprésente la nuit pour gagner en précision locale. Pondère les taux selon la population, 0,9×0,04 + 0,1×0,20 = 5,6 %. La moyenne brute de 12 % correspond à un autre mix. Pour planifier une proportion en sondage aléatoire simple, n ≈ z²p(1−p)/e². À 95 %, p = 0,5 et e = 0,05 donnent 385 après arrondi supérieur avant correction de population finie.
+
+</details>
+
 
 ## M06 — Fishbone, 5 Whys et matrice X-Y (Tronc commun)
 
@@ -252,6 +439,17 @@ Définis les données nécessaires pour vérifier chaque hypothèse : source, me
 
 **Correction :** X1=48 ; X2=42. X1 à examiner d'abord selon cette matrice, sans conclure causalité.
 
+**Cas de synthèse · 2.1.1,3 / IV.C**
+
+Deux sorties ont pour poids 8 et 2. Les liens supposés de X1 valent 3 et 9, ceux de X2 valent 9 et 1. Construis la matrice X-Y.
+
+<details><summary>Correction</summary>
+
+L’arête de poisson organise les hypothèses par famille. La matrice les hiérarchise. X1 reçoit 8×3 + 2×9 = 42 et X2 reçoit 8×9 + 2×1 = 74. Pour X2, écris la prédiction observable et le facteur susceptible de créer une fausse association. Recueille ensuite les données contradictoires autant que favorables.
+
+</details>
+
+
 ## M07 — FMEA : analyse des défaillances et priorités (Tronc commun)
 
 Failure Modes and Effects Analysis étudie les façons dont un produit ou processus peut échouer, effets, causes et contrôles. Design FMEA étudie la conception ; Process FMEA l'exécution. Commence par fonctions et exigences, identifie modes, effets locaux et finaux, causes, contrôles de prévention et détection. Évalue gravité S, occurrence O et détectabilité D avec des critères convenus. RPN classique=S×O×D ; une détectabilité élevée sur certaines échelles signifie détection difficile.
@@ -265,6 +463,17 @@ Attribue actions, responsables, échéances et vérification. Réévalue après 
 **Exercice :** S=9, O=3, D=4 ; après contrôle O=2,D=2. RPN avant/après ?
 
 **Correction :** 108 puis 36. Gravité 9 demeure ; vérifier efficacité et critères de risque.
+
+**Cas de synthèse · 2.1.4 / I.C.2–3**
+
+Une interface permet de sélectionner deux actifs homonymes. Un agent saute aussi l’étape de confirmation. Distingue DFMEA et PFMEA.
+
+<details><summary>Correction</summary>
+
+La DFMEA étudie la conception, ici l’ambiguïté des identifiants affichés. La PFMEA étudie l’exécution du travail, ici la confirmation omise. Pour chaque mode, remonte à la cause puis descends vers l’effet client. Deux notes 10×2×3 et 3×5×4 donnent 60 mais les gravités diffèrent. Évalue les effets critiques indépendamment du classement et vérifie les actions avant recotation.
+
+</details>
+
 
 ## M08 — MSA : biais, précision, linéarité et stabilité (Tronc commun)
 
@@ -280,6 +489,17 @@ En service, la mesure peut être une règle de classification ou un horodatage E
 
 **Correction :** Premier peu biaisé mais moins précis ; second plus précis et biaisé +0,8. Aptitude dépend des tolérances, incertitudes et corrections autorisées.
 
+**Cas de synthèse · 2.3.1–2 / III.E**
+
+Trois références 10, 50, 90 donnent en moyenne 11, 53, 95. Un décalage fixe de trois suffit-il ?
+
+<details><summary>Correction</summary>
+
+Les biais sont +1, +3 et +5. Une correction de trois laisserait −2, 0 et +2. Le biais varie avec le niveau, ce qui indique un problème possible de linéarité. Répète aux différents niveaux pour quantifier l’incertitude. Suis aussi une référence dans le temps pour la stabilité. Des lectures très groupées peuvent rester biaisées.
+
+</details>
+
+
 ## M09 — Gage R&R variable et accord attribut (Tronc commun)
 
 Un Gage R&R sépare répétabilité et reproductibilité. Un plan croisé typique utilise plusieurs pièces couvrant la variation réelle, plusieurs opérateurs et répétitions, en ordre aléatoire et si possible aveugle. Plan imbriqué possible si mesure destructive. L'ANOVA estime les composantes de variance et interaction opérateur×pièce. σGRR = racine de la somme des composantes pertinentes. La variation totale inclut variation entre pièces. %study variation=100×σGRR/σtotal ; %contribution=100×σGRR²/σtotal² ; %tolerance=100×6σGRR/(USL−LSL), sous convention 6σ. Ce sont des mesures différentes. Les seuils courants <10%, 10–30%, >30% sont des guides contextuels, pas des règles universelles. ndc≈1,41×σpièce/σGRR, tronqué selon méthode, exprime la capacité de discrimination.
@@ -291,6 +511,19 @@ Pour un classement attribut, fais évaluer des cas représentatifs plusieurs foi
 **Exercice :** σGRR=0,1, tolérance totale 4. %tolerance avec 6σ ?
 
 **Correction :** 6×0,1/4×100=15%. Évaluer selon usage et risque.
+
+Accord attribut. Sur 100 décisions, deux évaluateurs acceptent ensemble 70 pièces et refusent ensemble 10. Chacun en accepte 10 que l’autre refuse. Accord observé 80 %. Chacun accepte 80 %, donc accord attendu selon les marges 0,8²+0,2² = 0,68. Kappa = (0,80−0,68)/(1−0,68) = 0,375. Pour mesurer la justesse, compare séparément à un étalon et distingue faux rejets et fausses acceptations.
+
+**Cas de synthèse · 2.3.3–4 / III.E**
+
+Les composantes indépendantes de répétabilité, reproductibilité et pièce à pièce ont des écarts-types 2, 1 et 4. Quantifie la mesure.
+
+<details><summary>Correction</summary>
+
+Les variances s’ajoutent. GRR vaut √5 et l’écart-type total √21. La contribution en variance est 5/21 = 23,8 %. Le pourcentage de variation d’étude vaut √(5/21) = 48,8 %. Précise le dénominateur avant de comparer des rapports. En étude croisée, les mêmes pièces sont relues à l’aveugle par chaque opérateur dans un ordre aléatoire. Une mesure destructive peut exiger un plan imbriqué.
+
+</details>
+
 
 ## M10 — Stabilité, capabilité : Cp, Cpk, Pp, Ppk (Tronc commun)
 
@@ -306,6 +539,17 @@ Un modèle non normal peut nécessiter transformation justifiée, distribution a
 
 **Correction :** Cp=1,67 ; Cpk=1,33.
 
+**Cas de synthèse · 2.4.1–2 / III.F**
+
+Spécifications 90 et 110, moyenne 106, sigma interne 2, écart-type global 4. Interprète les quatre indices.
+
+<details><summary>Correction</summary>
+
+Cp = 20/12 = 1,67. Le côté supérieur limite Cpk à 4/6 = 0,67. Pp = 20/24 = 0,83 et Ppk = 4/12 = 0,33. Le décentrage pénalise la capacité et la dispersion globale suggère une variation supplémentaire à explorer chronologiquement. Vérifie la stabilité et le modèle de distribution avant de prédire une proportion hors limites.
+
+</details>
+
+
 ## M11 — Baseline, capabilité attribut et incertitude (Tronc commun)
 
 Une baseline décrit avant intervention avec période, population, règles et sources explicites. Trace la série temporelle et stratifie : un indicateur unique peut cacher changements de volume, de mix ou de définition. Les données attribut se prêtent aux taux d'unités non conformes (binomial) et aux défauts par unité/exposition (Poisson si hypothèses). Pour p̂=x/n, une approximation simple de l'erreur standard est racine[p̂(1−p̂)/n] ; près de 0 ou 1 ou pour petit n, privilégie un intervalle Wilson ou exact. Après zéro événement sur n essais indépendants, borne supérieure unilatérale 95% ≈3/n, ordre de grandeur.
@@ -317,6 +561,17 @@ Le niveau sigma conventionnel peut être dérivé d'un rendement à une queue av
 **Exercice :** 48 unités non conformes sur 600 et 65 défauts en tout. Taux défectueux et DPU ?
 
 **Correction :** 8% ; 65/600≈0,1083.
+
+**Cas de synthèse · 2.4.3–4 / III.F**
+
+Aucun échec sur 100 essais indépendants de même probabilité. Peut-on défendre un taux inférieur à 1 % avec 95 % de confiance unilatérale ?
+
+<details><summary>Correction</summary>
+
+Cherche le taux p pour lequel la chance de zéro vaut 5 %. Résous (1−p)¹⁰⁰ = 0,05. La borne supérieure exacte est 1−0,05^(1/100) ≈ 2,95 %. Il faut au moins 299 essais sans échec pour passer sous 1 % avec cette méthode. Ce calcul suppose un plan fixé et des essais représentatifs.
+
+</details>
+
 
 ## M12 — Combinatoire et distributions d'inférence (Green Belt)
 
@@ -332,6 +587,17 @@ Pour un graphique de fréquence, classe les observations, calcule fréquence et 
 
 **Correction :** C(10,2)=45.
 
+**Cas de synthèse · — / III.B–C**
+
+Une commission choisit trois dossiers parmi huit sans remise. Deux des huit sont erronés. Calcule la probabilité d’en détecter au moins un.
+
+<details><summary>Correction</summary>
+
+Il existe C(8,3) = 56 choix équiprobables sans ordre. Parmi eux, C(6,3) = 20 évitent les erreurs. Le complément donne 36/56 = 64,3 %. Le tirage suit un schéma hypergéométrique. Avec remise, les probabilités resteraient constantes et le complément vaudrait 1−(6/8)³. Ne mélange pas permutations et combinaisons.
+
+</details>
+
+
 ## M13 — Cpm, court terme, long terme et conversion sigma (Green Belt)
 
 Cp mesure le potentiel lié à la dispersion ; Cpk combine dispersion et distance à la spécification la plus proche ; Pp/Ppk utilisent la dispersion globale. Cpm pénalise également l'écart à la cible T : Cpm=(USL−LSL)/[6√(σ²+(μ−T)²)], avec conventions d'estimation explicites. Le centrage à la cible peut être important même lorsque les unités sont dans les spécifications. Un indice ne remplace ni analyse de stabilité, ni validation des mesures, ni étude des queues de distribution.
@@ -346,6 +612,17 @@ Des valeurs Cp=1,5 et Pp=0,9 indiquent une dispersion globale supérieure à la 
 
 **Correction :** 20/(6×2)=1,667 ; égale Cp dans cet exemple centré à la cible.
 
+**Cas de synthèse · 2.4.1 / III.F**
+
+Limites 40 et 60, cible 50, moyenne 54 et sigma 3. Comment la perte par rapport à la cible modifie-t-elle l’indice ?
+
+<details><summary>Correction</summary>
+
+La moyenne quadratique autour de la cible combine variance et biais au carré. La racine vaut √(9+16) = 5. Cpm vaut 20/(6×5) = 0,667. Cp vaut 1,111. Cpk vaut aussi 0,667 ici par coïncidence. Cpm pénalise l’éloignement de la cible, Cpk se fonde sur la limite la plus proche.
+
+</details>
+
+
 ## A01 — Stratification, Pareto et Multi-Vari (Tronc commun)
 
 Avant de choisir un test statistique, explore les données. Stratifie par variables pertinentes : type de matériel, équipe, heure, volume, urgence, fournisseur, méthode. Compare taux et non simples nombres lorsque les dénominateurs diffèrent. Un Pareto classe catégories, mais un effet agrégé peut disparaître ou s'inverser après stratification (paradoxe de Simpson). Un diagramme Multi-Vari distingue variation au sein d'une unité, entre unités et dans le temps ou selon un autre plan. Il aide à repérer les sources dominantes de variation sans prouver automatiquement leur causalité.
@@ -357,6 +634,17 @@ Définis la source possible, le mécanisme et la donnée nécessaire pour chaque
 **Exercice :** Deux fournisseurs livrent 20 défauts/1000 et 12/200. Compare.
 
 **Correction :** 2% contre 6%. Examiner les conditions, type d'actif et incertitude avant d'attribuer l'écart au fournisseur.
+
+**Cas de synthèse · 3.1.1 / IV.A**
+
+Trois pièces consécutives sont mesurées à gauche et à droite le matin puis le soir. Comment séparer les sources de variation ?
+
+<details><summary>Correction</summary>
+
+Dans chaque pièce, relie les deux positions pour voir la variation interne. Compare ensuite les centres des pièces dans une même période, puis les centres des périodes. Un décalage gauche-droite constant suggère une piste spatiale. Si seul l’opérateur change le soir, heure et opérateur restent confondus. Croise les opérateurs et périodes avant de conclure.
+
+</details>
+
 
 ## A02 — Inférence, distribution d'échantillonnage et théorème central limite (Green Belt)
 
@@ -372,6 +660,17 @@ Une différence statistiquement détectable n'est pas forcément utile. Définis
 
 **Correction :** SE=2 ; 80±3,92 = [76,08;83,92]. Utiliser t exact si approprié.
 
+**Cas de synthèse · 3.2.1,3 / III.B**
+
+Une population de délais a une moyenne de 30 minutes et un écart-type de 12. On moyenne 36 observations indépendantes. Estime la chance de dépasser 34.
+
+<details><summary>Correction</summary>
+
+L’erreur-type de la moyenne vaut 12/√36 = 2. Le score standardisé est (34−30)/2 = 2. Sous approximation normale la queue supérieure vaut environ 2,28 %. Le théorème central limite concerne les moyennes répétées. Une forte asymétrie peut rendre l’approximation médiocre et une dépendance invalide la formule simple.
+
+</details>
+
+
 ## A03 — Tests d'hypothèses, alpha, beta, puissance (Green Belt)
 
 Un test compare des données à une hypothèse nulle H0 (par exemple différence moyenne=0) et une alternative H1. Définis avant la collecte si le test est bilatéral ou unilatéral selon la question ; ne choisis pas le sens après avoir vu les données. Alpha est la probabilité de rejeter H0 lorsqu'elle est vraie (type I) sous les conditions du test. Beta est le risque de ne pas rejeter H0 pour un effet alternatif spécifié (type II), puissance=1−beta. Augmenter n tend à augmenter puissance pour un effet donné.
@@ -385,6 +684,17 @@ Les comparaisons multiples augmentent le risque de faux positifs ; planifie anal
 **Exercice :** p=0,08, alpha=0,05. Quelle conclusion et limite ?
 
 **Correction :** Ne pas rejeter H0 ; données insuffisantes pour conclure à une différence au seuil choisi, mais pas preuve d'égalité.
+
+**Cas de synthèse · 3.3.1–4 / IV.B**
+
+Un gain estimé de 0,4 minute a un IC à 95 % de 0,1 à 0,7. Le gain minimal utile est une minute. Décide.
+
+<details><summary>Correction</summary>
+
+Avec le test bilatéral associé, zéro est exclu mais toute la plage reste sous le seuil métier. Fixe avant collecte l’effet à détecter. Pour deux moyennes indépendantes équilibrées, approximation normale n par bras ≈ 2(1,96+0,84)²σ²/δ² à 5 % bilatéral et 80 % de puissance. Avec σ = 3 et δ = 1, arrondis 141,12 à 142 puis affine pour le test réel.
+
+</details>
+
 
 ## A04 — Choisir le test statistique : arbre de décision (Green Belt)
 
@@ -400,6 +710,17 @@ Les observations avant/après non appariées ne deviennent pas appariées parce 
 
 **Correction :** Test de deux proportions (ou exact selon effectifs) ; ANOVA ou Welch ANOVA selon hypothèses.
 
+**Cas de synthèse · 3.3.4 / IV.B**
+
+On compare deux outils en chronométrant les mêmes 18 personnes. Puis on classe chaque essai conforme ou non. Peut-on garder le même test ?
+
+<details><summary>Correction</summary>
+
+Pour le temps, travaille sur les 18 différences et vérifie leur distribution pour un t apparié. Randomise l’ordre pour limiter l’apprentissage. Pour la conformité appariée, McNemar exploite les paires discordantes. Avec peu de discordances, une version binomiale exacte est appropriée. Les 36 enregistrements ne représentent pas 36 personnes indépendantes.
+
+</details>
+
+
 ## A05 — Tests t et variance : calcul et interprétation (Green Belt)
 
 Pour un échantillon, t=(x̄−μ0)/(s/√n), ddl=n−1. Pour un t apparié, calcule di=après−avant puis t=(d̄−0)/(sd/√n). Pour deux échantillons indépendants, Welch utilise t=(x̄1−x̄2)/√(s1²/n1+s2²/n2) et ddl approchés ; le t pooled suppose variances égales et utilise une variance combinée. Les tests supposent indépendance et distribution appropriée des données/différences ; robustesse dépend de taille et forme.
@@ -413,6 +734,21 @@ Calcule statistique, ddl, p ou compare au seuil critique ; donne la différence 
 **Exercice :** n=16, différence moyenne appariée −3, sd=4. t et ddl ?
 
 **Correction :** SE=1 ; t=−3 ; ddl=15. Comparer à t critique selon alpha ; interpréter le signe.
+
+Deux groupes indépendants. Pour n₁ = n₂ = 10, moyennes 15 et 12, écarts-types 4 et 2, pose a = 16/10 et b = 4/10. Welch donne t = 3/√(a+b) = 2,121. Les degrés de liberté valent (a+b)²/[a²/9+b²/9] ≈ 13,24. Le seuil bilatéral de 5 % est proche de 2,16. Le résultat ne permet pas de rejeter l’égalité. Ce n’est pas une preuve d’équivalence.
+
+Pour tester l’égalité des variances de ces deux populations supposées normales, le rapport fixé dans cet ordre est 16/4 = 4. Les degrés de liberté sont 9 et 9. La borne supérieure bilatérale à 5 % est environ 4,026. Le rapport est juste en dessous. N’utilise pas ce résultat comme preuve que les variances sont identiques. Une analyse de sensibilité avec Levene centré sur la médiane est utile quand les queues sont lourdes.
+
+**Cas de synthèse · 3.4.1–2 / IV.B**
+
+Seize différences indépendantes approximativement normales ont moyenne 3 et écart-type 4. Teste une moyenne nulle et prépare un test de variance contre 9.
+
+<details><summary>Correction</summary>
+
+Erreur-type = 4/4 = 1. Le t observé vaut 3 avec 15 degrés de liberté. La valeur critique bilatérale à 5 % vaut environ 2,131. L’intervalle est [0,869 ; 5,131]. Pour la variance, χ² = 15×16/9 = 26,67 avec 15 degrés de liberté. Compare aux bornes 6,262 et 27,488. La variance de référence reste compatible au seuil bilatéral de 5 %.
+
+</details>
+
 
 ## A06 — ANOVA, égalité des variances et post-hoc (Green Belt)
 
@@ -428,6 +764,21 @@ Dimensionne l'expérience selon effet minimal et dispersion, avec répartition r
 
 **Correction :** MSB=30 ; MSW=5 ; F=6, ddl(3,36).
 
+Planifier une ANOVA. Pour trois groupes équilibrés de moyennes attendues 10, 12, 14 avec sigma commun 4, la moyenne générale cible vaut 12. L’effet standardisé f = √[(4+0+4)/3]/4 ≈ 0,408. Pour n par groupe, cherche le premier n donnant au moins la puissance voulue sous une loi F non centrale, degrés de liberté 2 et 3n−3, non-centralité 3nf². Le seuil critique vient de la F centrale au quantile 1−α. Prévois les exclusions avant de lancer les mesures. À α = 5 % et pour une puissance de 80 %, on obtient 21 observations par groupe, soit 63 au total et une puissance calculée de 81,5 %.
+
+Normalité et dispersion. Sur un graphique quantile-quantile des résidus, inspecte les extrémités, puis les écarts par groupe. Un Shapiro-Wilk à p = 0,18 ne prouve pas la normalité. Un Levene à p = 0,01 fournit un signal contre l’homogénéité au seuil de 5 %. Si les observations sont indépendantes et le modèle de moyenne pertinent, compare l’ANOVA de Welch au résultat classique. En cas de répétitions sur les mêmes personnes, revois d’abord le plan.
+
+**Cas de synthèse · 3.4.3 / IV.B**
+
+Trois groupes indépendants de cinq observations donnent une somme des carrés intergroupes de 48 et résiduelle de 36. Construis l’ANOVA.
+
+<details><summary>Correction</summary>
+
+Les degrés de liberté valent 2 et 12. Les carrés moyens valent 24 et 3. F = 8 dépasse le seuil à 5 % voisin de 3,89. Au moins une moyenne diffère. Examine indépendance, graphique normal des résidus et dispersion par groupe. Si les variances sont très différentes, envisage Welch. Pour localiser les différences, contrôle la multiplicité avec une procédure adaptée comme Tukey sous variances communes.
+
+</details>
+
+
 ## A07 — Tests non paramétriques et données ordinales (Green Belt)
 
 Les tests non paramétriques ne sont pas exempts d'hypothèses. Mann-Whitney compare deux groupes indépendants sur les rangs (interprétation de décalage de médiane seulement si formes compatibles). Kruskal-Wallis étend aux groupes indépendants multiples ; Mood's median test compare des proportions de valeurs de part et d'autre d'une médiane commune, sous conditions. Friedman compare plusieurs traitements appariés/blocs via rangs. Le test du signe analyse le sens des différences autour d'une médiane ; Wilcoxon signed-rank utilise rangs des différences appariées et suppose notamment une symétrie appropriée pour l'interprétation de décalage.
@@ -441,6 +792,25 @@ Un délai très asymétrique peut justifier une transformation, un modèle adapt
 **Exercice :** Même 20 techniciens notent deux interfaces sur échelle ordinale ; quelles options ?
 
 **Correction :** Test du signe pour direction des différences, ou Wilcoxon signed-rank si les différences/rangs et hypothèses conviennent.
+
+Deux groupes indépendants. Pour A = 1, 2, 4 et B = 3, 5, 6, classe les six valeurs ensemble. La somme des rangs de A est 7. U_A = 7 − 3×4/2 = 1 et U_B = 9−1 = 8. Sur les 20 répartitions équiprobables de trois rangs, deux donnent U_A ≤ 1. Par symétrie p bilatérale exacte = 4/20 = 0,20. Un petit U ne suffit donc pas pour conclure avec si peu de données.
+
+Trois groupes indépendants. Pour A = 1,2, B = 3,4 et C = 5,6, les sommes de rangs sont 3,7,11. Kruskal-Wallis donne H = 12/[6×7] × (9/2+49/2+121/2) − 3×7 ≈ 4,57. Les groupes sont trop petits pour privilégier l’approximation χ². Sur 90 répartitions étiquetées, les six permutations des trois paires adjacentes maximisent H. La probabilité exacte vaut 6/90 ≈ 0,067. Corrige les ex æquo dans les cas réels.
+
+Test de la médiane de Mood. A = 1,2,3,8 et B = 4,5,6,7. La médiane commune est 4,5. A compte trois valeurs en dessous et une au-dessus. B en compte une et trois. Les effectifs théoriques valent deux partout. Utilise ici Fisher bilatéral, 34/70 ≈ 0,486, plutôt que le χ² asymptotique. Précise le traitement des égalités à la médiane. Réduire les valeurs à deux catégories fait perdre de l’information.
+
+Trois méthodes dans quatre blocs. Classe les temps à l’intérieur de chaque bloc. Si chaque bloc donne A premier, B deuxième et C troisième, les sommes sont 4, 8 et 12. Friedman donne 12/(4×3×4) × (16+64+144) − 3×4×4 = 8. Sous permutations indépendantes dans chaque bloc, six configurations sur 6⁴ atteignent ce maximum, soit p ≈ 0,00463. La variabilité du niveau moyen entre agents est ainsi neutralisée.
+
+**Cas de synthèse · 3.5.1–6 / IV.B**
+
+Différences appariées +1, −2, +3, +4, +5, +6. Calcule le test du signe et prépare Wilcoxon.
+
+<details><summary>Correction</summary>
+
+Cinq signes positifs sur six. Sous équiprobabilité, p bilatérale exacte = 2×(6+1)/64 = 0,21875. Pour Wilcoxon, classe les valeurs absolues puis restitue les signes. W+ = 1+3+4+5+6 = 19 et W− = 2. Sous symétrie et sans ex æquo, seules les sommes 0, 1 et 2 dans chaque queue sont aussi extrêmes, soit 6/64. Aucune des deux méthodes ne rejette à 5 %.
+
+</details>
+
 
 ## A08 — Proportions, tableaux de contingence et khi-deux (Green Belt)
 
@@ -456,6 +826,17 @@ Les tests et IC de proportions doivent être choisis selon le plan, par exemple 
 
 **Correction :** 40×30/100=12.
 
+**Cas de synthèse · 3.5.7–8 / IV.B**
+
+Deux échantillons indépendants présentent 12 défauts sur 100 et 24 sur 100, au plus un par unité. Teste l’égalité.
+
+<details><summary>Correction</summary>
+
+Sous H0, la proportion groupée vaut 0,18. Les effectifs attendus sont 18 et 82 par groupe. L’erreur-type sous H0 vaut √(0,18×0,82×0,02) = 0,0543. Le z vaut −2,21 et le χ² de Pearson sans correction vaut z² ≈ 4,88 à un degré de liberté. p ≈ 0,027. La différence observée est de 12 points. Pour un intervalle usuel sur la différence, estime séparément les variances.
+
+</details>
+
+
 ## A09 — Corrélation, causalité et validation des causes (Green Belt)
 
 Le coefficient de Pearson r mesure la relation linéaire entre deux variables quantitatives, entre −1 et +1 ; r≈0 n'exclut pas une relation non linéaire. Spearman utilise rangs et mesure association monotone. Les points influents et plages restreintes peuvent modifier r. Une relation peut être due à une troisième variable, une causalité inverse, une tendance temporelle commune ou un biais de sélection.
@@ -469,6 +850,17 @@ Crée un registre des causes potentielles : mécanisme, données à vérifier, m
 **Exercice :** r=0,85 entre nombre de dossiers et erreurs totales. Comment vérifier si la qualité se dégrade ?
 
 **Correction :** Utiliser taux par opportunité/unité, analyser le mix et la charge, contrôler facteurs confondants ; comptes seuls augmentent mécaniquement avec volume.
+
+**Cas de synthèse · 4.1.1 / IV.A**
+
+L’équipe A réussit 9/10 dossiers du circuit 1 et 80/100 du circuit 2. B réussit 85/100 du circuit 1 et 7/10 du circuit 2. Le classement global est-il fiable ?
+
+<details><summary>Correction</summary>
+
+A obtient 90 % contre 85 % dans la première strate et 80 % contre 70 % dans la seconde. Pourtant A totalise 89/110 contre 92/110 pour B. Ce renversement de Simpson vient du poids des strates. Standardise à 50/50 pour obtenir 85 % et 77,5 %. Le nom donné aux catégories ne détermine pas leur taux observé.
+
+</details>
+
 
 ## A10 — Synthèse Analyze : preuves, décision et jalon (Green Belt)
 
@@ -484,6 +876,17 @@ Pour un processus rare ou critique, les événements observés sont peu nombreux
 
 **Correction :** Évaluer importance pratique ; chercher les facteurs dominants, sans ignorer la cause si critique.
 
+**Cas de synthèse · 3.3.2 / IV.C**
+
+Une analyse exploratoire teste vingt hypothèses indépendantes toutes nulles à 5 %. Pourquoi refaire un essai ciblé ?
+
+<details><summary>Correction</summary>
+
+La probabilité d’au moins un faux positif vaut 1−0,95²⁰ ≈ 64,2 %. Déclare les analyses exploratoires, choisis une prédiction précise et valide-la sur de nouvelles données. Pour une famille de vingt tests confirmatoires, Bonferroni utilise 0,05/20 par test pour borner le risque familial. Cette protection peut réduire la puissance.
+
+</details>
+
+
 ## A11 — Gap analysis et arbre de défaillances (Green Belt)
 
 La gap analysis compare un état actuel et un état futur à l'aide de métriques prédéfinies. Quantifie le gap absolu (points de pourcentage, heures, CHF) et relatif si utile, avec baseline, objectif et horizon. Analyse le mécanisme de l'écart, le volume concerné et les contraintes. Un écart de 12% à 8% est une baisse de 4 points, soit 33,3% relative ; évite de confondre.
@@ -497,6 +900,17 @@ Combine preuves de terrain, chronologie et données ; ne transforme pas un arbre
 **Exercice :** Deux événements indépendants pA=0,1 et pB=0,2. P(AND), P(OR) ?
 
 **Correction :** 0,02 et 0,28.
+
+**Cas de synthèse · — / IV.C**
+
+Deux causes indépendantes ont des probabilités 0,1 et 0,2 pendant la même période. Calcule le sommet d’un arbre de défaillance selon la porte.
+
+<details><summary>Correction</summary>
+
+ET exige les deux événements, soit 0,02. OU inclusif vaut 0,1+0,2−0,02 = 0,28. Une dépendance impose d’estimer l’intersection autrement. Pour une analyse d’écart, compare ce résultat à l’objectif et explore les événements élémentaires modifiables. Un arbre logique explicite les combinaisons là où les cinq pourquoi suivent souvent une seule branche.
+
+</details>
+
 
 ## I01 — Générer des solutions et choisir un futur processus (Tronc commun)
 
@@ -512,6 +926,17 @@ Dessine le futur état avec séquence, responsables, décisions, exceptions et c
 
 **Correction :** La solution est non admissible dans cet état ; la modifier et vérifier la preuve avant de considérer le gain.
 
+**Cas de synthèse · — / V.B**
+
+Deux solutions A et B obtiennent 4 et 3 sur la facilité, 2 et 5 sur la fiabilité. Poids 40 % et 60 %. Détermine le choix puis sa sensibilité.
+
+<details><summary>Correction</summary>
+
+A obtient 2,8 et B 4,2. Pour un poids w sur la facilité, A = 2+2w et B = 5−2w. L’égalité survient à 75 %. Teste ensuite la faisabilité et les exigences obligatoires. Les scores représentent des jugements à documenter. Une échelle ordinale arbitraire ne justifie pas une fausse précision.
+
+</details>
+
+
 ## I02 — Kaizen, flux tiré, Kanban et réduction du WIP (Tronc commun)
 
 Kaizen est une démarche d'amélioration continue impliquant les équipes, souvent par petites expérimentations. Un événement Kaizen concentre l'effort sur un problème défini pendant une période courte, mais exige une préparation et un suivi. Utilise PDCA (Plan, Do, Check, Act) : planifier un changement et ses mesures, tester à petite échelle, comparer les résultats, puis standardiser ou ajuster.
@@ -525,6 +950,17 @@ FIFO sert à gérer l'ordre d'arrivée sauf exceptions justifiées (urgence, pé
 **Exercice :** D=20 pièces/jour, L=3 jours, s=20%, C=15 pièces : combien de conteneurs Kanban ?
 
 **Correction :** ceil(20×3×1,2/15)=ceil(4,8)=5. Valider la variabilité réelle et le risque de rupture.
+
+**Cas de synthèse · 5.1.2 / V.C**
+
+Demande de 36 pièces par heure, délai de réapprovisionnement de 25 minutes, marge de 20 %, bac de 5. Dimensionne une boucle Kanban.
+
+<details><summary>Correction</summary>
+
+La demande pendant le délai vaut 36×25/60 = 15 pièces. La marge donne 18 pièces. Quatre bacs sont nécessaires avec cette convention de dimensionnement, car 3,6 bacs ne suffisent pas. Précise si la boucle inclut le bac en consommation. Mesure ensuite ruptures et encours. La marge de 20 % reste une hypothèse à tester.
+
+</details>
+
 
 ## I03 — SMED, équilibrage du travail, TPM et OEE (Green Belt)
 
@@ -540,6 +976,17 @@ OEE (Overall Equipment Effectiveness) = availability × performance × quality. 
 
 **Correction :** 0,9×0,8×0,95=68,4%.
 
+**Cas de synthèse · — / V.C, VI.C**
+
+Sur 480 minutes planifiées, arrêt de 60 minutes, 350 unités dont 336 bonnes, cycle idéal une minute. Retrouve l’OEE par deux voies.
+
+<details><summary>Correction</summary>
+
+Disponibilité 420/480, performance 350/420, qualité 336/350. Le produit se simplifie en 336/480 = 70 %. En SMED, préparer en externe ce qui peut l’être réduit l’arrêt. En TPM, distingue ces pertes des microarrêts et défauts. Une amélioration locale n’augmente le débit global que si le système peut l’utiliser.
+
+</details>
+
+
 ## I04 — Régression linéaire simple et interprétation (Green Belt)
 
 La régression linéaire simple modélise Y=β0+β1X+ε. La méthode des moindres carrés estime une droite minimisant la somme des résidus au carré. La pente estime le changement moyen de Y pour une unité de X, dans la plage et sous le modèle. L'interception représente la valeur ajustée pour X=0, qui peut être hors du domaine utile. R² mesure la proportion de variation de Y expliquée dans l'échantillon par le modèle, pas la causalité ni la performance future garantie. Dans une régression simple avec constante, R²=r².
@@ -553,6 +1000,19 @@ Une droite peut être utile pour prévoir dans la plage observée, mais extrapol
 **Exercice :** Y=2+1,2X. À X=5, Y observé=9. Prédiction et résidu ?
 
 **Correction :** 8 ; résidu=9−8=+1.
+
+Quantifier l’incertitude. Pour n = 12, x̄ = 5, Σ(x−x̄)² = 40 et écart-type résiduel 2, au centre x₀ = 5 le levier h = 1/n + (x₀−x̄)²/40 vaut 1/12. Avec t critique 2,228, demi-largeur pour la moyenne = 2,228×2√h ≈ 1,29. Pour une observation, remplace h par 1+h, soit 4,64. Les bandes s’élargissent en s’éloignant du centre sous les hypothèses usuelles de la régression normale à variance constante.
+
+**Cas de synthèse · 4.1.1–3 / IV.A**
+
+Pour x = 1, 2, 3 et y = 2, 4, 3, estime la droite et les résidus.
+
+<details><summary>Correction</summary>
+
+Les moyennes valent 2 et 3. La somme des produits centrés vaut 1 et la somme des carrés de x vaut 2. La pente vaut 0,5 et l’ordonnée à l’origine 2. Les prédictions sont 2,5, 3 et 3,5. Les résidus observé moins prédit valent −0,5, 1 et −0,5. SSE = 1,5 et SST = 2 donnent R² = 0,25. Trois points ne valident pas la forme du modèle.
+
+</details>
+
 
 ## I05 — Régression multiple, non-linéarité et transformations (Green Belt)
 
@@ -568,6 +1028,19 @@ Des termes quadratiques ou transformations (log, racine, Box-Cox pour réponses 
 
 **Correction :** 10 ; à X1 fixé, une unité de X2 est associée à −0,5 unité de Y sous le modèle.
 
+Courbure ou non-linéarité. Le modèle a + bx + cx² est courbe en x mais linéaire en ses coefficients. Pour y = a(1−exp(−bx)), le paramètre b entre non linéairement. On peut minimiser numériquement la somme des résidus au carré en proposant plusieurs valeurs initiales. Compare les erreurs sur l’échelle métier et sur des données réservées. Une bonne interpolation ne justifie pas une extrapolation.
+
+**Cas de synthèse · 4.2.1–5 / IV.A**
+
+Le modèle prévoit ln(délai) = 2 + 0,10×charge − 0,20×outil, outil codé 0 ou 1. Comment lire l’effet ?
+
+<details><summary>Correction</summary>
+
+À charge identique, le rapport des médianes conditionnelles est exp(−0,20) ≈ 0,819 si les erreurs ont une médiane conditionnelle nulle. Soit environ 18,1 % de moins. Pour la moyenne, tenir compte de la retransformation. Box-Cox sur y positif donne (y^λ−1)/λ et ln(y) à λ = 0. Vérifie courbure, variance et ordre des résidus, colinéarité et validation hors échantillon.
+
+</details>
+
+
 ## I06 — Design of Experiments : facteurs, effets et interactions (Green Belt)
 
 Le DOE planifie des essais pour étudier plusieurs facteurs simultanément. Définis réponse, facteurs contrôlables, niveaux, contraintes, unité expérimentale et effet minimal pertinent. Randomiser l'ordre limite les effets de dérive ; réplication estime l'erreur expérimentale ; blocs regroupent une nuisance connue. La répétition de lectures sur une même unité n'est pas une réplication indépendante. Un plan factoriel complet à deux niveaux de k facteurs comporte 2^k combinaisons par réplication ; il estime effets principaux et interactions sous hypothèses.
@@ -581,6 +1054,17 @@ Les points centraux aident à détecter une courbure dans un plan à deux niveau
 **Exercice :** Plan factoriel complet à 4 facteurs, 2 niveaux et 3 répétitions indépendantes. Nombre d'essais ?
 
 **Correction :** 2⁴×3=48.
+
+**Cas de synthèse · — / V.A**
+
+Plan 2². Les moyennes pour (−,−), (+,−), (−,+), (+,+) valent 10, 14, 12, 24. Calcule les effets.
+
+<details><summary>Correction</summary>
+
+L’effet A vaut (14+24)/2−(10+12)/2 = 8. B vaut 6. L’effet de A passe de 4 à 12 selon B. L’effet factoriel AB vaut (10+24−14−12)/2 = 4. Avec codage ±1, les coefficients de régression sont la moitié des effets. Randomise les essais, bloque les nuisances identifiées et prévois des répétitions indépendantes pour estimer l’erreur.
+
+</details>
+
 
 ## I07 — Pilote, validation et plan d'implémentation (Green Belt)
 
@@ -596,6 +1080,17 @@ Documente les cas limites : indisponibilité, erreur d'interface, données manqu
 
 **Correction :** Identité correcte, doublons et exceptions, temps de traitement, concordance avec preuves, taux d'erreurs, tests hors connexion, autorisation, rollback, critères d'acceptation et owner.
 
+**Cas de synthèse · — / V.B**
+
+Un pilote réduit le délai de 20 à 14 minutes. Sur un site témoin il baisse de 18 à 15. Estime l’amélioration différentielle.
+
+<details><summary>Correction</summary>
+
+La variation du pilote vaut −6, celle du témoin −3. La différence des différences vaut −3 minutes. Une lecture causale exige notamment des tendances parallèles crédibles sans intervention et l’absence de choc spécifique. Examine plusieurs périodes avant le changement, contrôle le mix et fixe les conditions de retour arrière.
+
+</details>
+
+
 ## I08 — Preuve de concept, simulation et try-storming (Green Belt)
 
 Une preuve de concept vérifie qu'une idée est techniquement possible dans un périmètre limité ; elle ne démontre pas la performance en production. Le try-storming consiste à tester rapidement des solutions simples et réversibles avec les utilisateurs, par exemple un prototype de formulaire. Une simulation représente le système et ses hypothèses, permet d'explorer volumes, files, ressources et scénarios ; sa validité dépend des données, du modèle et de la vérification des résultats. Un pilote teste une solution dans des conditions représentatives et autorisées avec critères d'entrée, de succès, de sécurité et de retour arrière.
@@ -609,6 +1104,17 @@ Une amélioration doit être validée par les personnes habilitées, intégrée 
 **Exercice :** Quelle preuve demander avant d'étendre un pilote réussi sur un seul type de matériel à dix classes ?
 
 **Correction :** Tests représentatifs des classes et exceptions, validation des règles métier, mesure des CTQ, risques et plan de retour arrière.
+
+**Cas de synthèse · — / V.B**
+
+Un modèle de file annonce un délai moyen de cinq minutes. Comment valider une simulation avant déploiement ?
+
+<details><summary>Correction</summary>
+
+Vérifie d’abord la logique avec une arrivée et un service connus. Compare ensuite le modèle au fonctionnement historique sur une période réservée. Observe médiane, queue de distribution et encours. Répète avec des graines différentes et teste les pointes. Une maquette physique rapide permet de déceler des gestes oubliés par le modèle.
+
+</details>
+
 
 ## C01 — Standardiser, Poka-Yoke et plan de réaction (Tronc commun)
 
@@ -624,6 +1130,17 @@ Le plan de contrôle associe chaque caractéristique critique à une définition
 
 **Correction :** Identification distincte, validation de référence selon besoin, confirmation contrôlée avant utilisation, test de cas limites, responsable et réaction aux anomalies.
 
+**Cas de synthèse · 5.1.3 · 5.3.3 / VI.B**
+
+Le formulaire exige un numéro mais accepte 0000. Propose une prévention et un test négatif.
+
+<details><summary>Correction</summary>
+
+Un champ obligatoire assure la présence. Vérifier format, existence et compatibilité avec l’objet sélectionné réduit les erreurs de contenu. Teste un identifiant valide associé au mauvais dossier, un doublon et une source indisponible. Prévois une procédure d’exception tracée et un responsable de résolution.
+
+</details>
+
+
 ## C02 — Variation commune, spéciale et règles SPC (Tronc commun)
 
 Statistical Process Control (SPC) surveille le comportement d'un processus dans le temps. Les causes communes sont la variation inhérente au système actuel ; les causes spéciales sont des changements ou événements atypiques. Une carte de contrôle comporte des données dans l'ordre, une ligne centrale et des limites calculées selon le modèle. Les limites de contrôle décrivent la variation attendue d'un processus stable, pas les exigences du client. Une valeur conforme peut être un signal statistique, et un processus stable peut être incapable.
@@ -637,6 +1154,17 @@ Une réaction à chaque variation ordinaire (tampering) peut augmenter la disper
 **Exercice :** Un processus stable produit 8% de défauts au lieu des 2% attendus. Quelle action ?
 
 **Correction :** Améliorer les causes communes du système et vérifier sa capabilité ; ne pas déplacer les spécifications ni ajuster chaque observation.
+
+**Cas de synthèse · 5.2.1,10 / VI.A**
+
+Sous un modèle normal indépendant avec paramètres connus, quelle est la fréquence des fausses alarmes au-delà de ±3σ ?
+
+<details><summary>Correction</summary>
+
+La probabilité par point vaut environ 0,0027. La longueur moyenne avant signal est donc 1/0,0027 ≈ 370 points. Sur 100 points, le risque d’au moins un signal est 1−0,9973¹⁰⁰ ≈ 23,7 %. Des règles de séries additionnelles changent cette fréquence. Fige les règles et enquête avant de régler le procédé.
+
+</details>
+
 
 ## C03 — Carte I-MR : observations individuelles (Green Belt)
 
@@ -652,6 +1180,17 @@ Construis d'abord des limites de référence sur une période représentative, i
 
 **Correction :** 20±2,66×2 = [14,68;25,32]. UCL MR=6,534.
 
+**Cas de synthèse · 5.2.2 / VI.A**
+
+Mesures successives 10, 12, 11, 15, 12. Construis une carte I-MR illustrative.
+
+<details><summary>Correction</summary>
+
+Moyenne 12. Étendues mobiles absolues 2, 1, 4, 3 de moyenne 2,5. Pour des paires, σ estimé = 2,5/1,128 ≈ 2,216. Limites individuelles 12 ± 6,65. Limite haute MR ≈ 3,267×2,5 = 8,17 et basse zéro. Cinq points illustrent le calcul mais donnent une base fragile. Vérifie autocorrélation et stabilité sur une période représentative.
+
+</details>
+
+
 ## C04 — Cartes Xbar-R et Xbar-S : sous-groupes rationnels (Green Belt)
 
 Un sous-groupe rationnel regroupe des mesures réalisées sous conditions proches afin que sa variation interne estime les causes communes de court terme. L'ordre des sous-groupes doit révéler les changements temporels. Pour Xbar-R, calcule moyenne et étendue de chaque sous-groupe, puis moyenne des moyennes X̄̄ et moyenne des étendues R̄. Limites Xbar = X̄̄±A2R̄ ; limites R = D3R̄ et D4R̄. Les constantes dépendent de la taille n ; pour n=5, A2=0,577, D3=0, D4=2,114. Contrôle la dispersion avant d'interpréter le centre.
@@ -665,6 +1204,19 @@ Un point sur Xbar représente une moyenne de sous-groupe, non une unité individ
 **Exercice :** n=5, X̄̄=40 et R̄=2. Limites Xbar et R ?
 
 **Correction :** [38,846;41,154] ; R [0;4,228].
+
+Application X̄-S. Pour des sous-groupes de dix, utilise A₃ = 0,975, B₃ = 0,284 et B₄ = 1,716. Si s̄ = 2 et la moyenne générale 30, S va de 0,568 à 3,432. X̄ va de 28,05 à 31,95. Un sous-groupe de moyenne 30 et s = 4 signale donc une dispersion anormale malgré son centrage parfait.
+
+**Cas de synthèse · 5.2.3,7 / VI.A**
+
+Sous-groupes de cinq, moyenne générale 50, étendue moyenne 4. Utilise A₂ = 0,577, D₃ = 0, D₄ = 2,114.
+
+<details><summary>Correction</summary>
+
+Carte R de 0 à 8,456. Vérifie sa stabilité avant d’interpréter les moyennes. Carte X̄ de 47,692 à 52,308. Une moyenne de 52,5 signale une variation même si toutes les pièces satisfont leur spécification. Pour X̄-S, remplace R̄ par s̄ et utilise A₃, B₃ et B₄ adaptés à n.
+
+</details>
+
 
 ## C05 — Cartes attributs p, np, c et u (Green Belt)
 
@@ -680,6 +1232,19 @@ Une unité peut contenir plusieurs défauts ; p/np et c/u ne surveillent pas le 
 
 **Correction :** SE=√(0,2/50)=0,06325 ; LCL≈0,0103 ; UCL≈0,3897.
 
+Quatre cartes en chiffres. Pour 100 unités par lot et p̄ = 0,04, la carte np a pour centre 4 et pour écart-type √3,84. Pour un nombre de défauts de Poisson par surface fixe de moyenne 9, la carte c va de 0 à 18. Si la surface varie et que 45 défauts sont observés sur 15 m², ū = 3 par m². Pour 12 m², la carte u donne 3 ± 3√(3/12), soit [1,5 ; 4,5]. Une surface de 12 m² avec 48 défauts donne 4 par m², à l’intérieur des limites.
+
+**Cas de synthèse · 5.2.4–6 / VI.A**
+
+Deux lots présentent 2 unités défectueuses sur 50 puis 12 sur 150. Calcule le centre p et les limites hautes.
+
+<details><summary>Correction</summary>
+
+p̄ = 14/200 = 0,07. La moyenne simple des pourcentages donnerait à tort 6 %. La limite haute vaut p̄ + 3√[p̄(1−p̄)/n], soit environ 17,83 % et 13,25 %. Borne les limites à [0,1]. Avec de petits effectifs attendus, contrôle l’approximation binomiale par des limites exactes. Pour plusieurs défauts par unité et exposition variable, choisis u.
+
+</details>
+
+
 ## C06 — CUSUM, EWMA et choix d'une carte (Green Belt)
 
 Les cartes Shewhart détectent bien certains changements brusques. CUSUM et EWMA sont utiles pour détecter de petits déplacements persistants. CUSUM accumule les écarts à une cible. Pour une version unilatérale standardisée, C+_t=max(0,C+_t−1+z_t−k), où k est une référence choisie ; signal si C+ dépasse h, le seuil défini. Une version inférieure suit les écarts négatifs. Le choix de k et h dépend du déplacement ciblé et du taux de fausses alertes.
@@ -693,6 +1258,17 @@ Choisis I-MR pour données individuelles continues, Xbar-R/S pour sous-groupes c
 **Exercice :** Z précédent 50, X=60, λ=0,3. Calcule Z.
 
 **Correction :** 53. Le lissage retient une partie de l'information antérieure.
+
+**Cas de synthèse · 5.2.8–9 / VI.A**
+
+Cible 10, observations 12 puis 11. Calcule EWMA avec λ = 0,2 et CUSUM supérieur en unités brutes avec k = 0,5.
+
+<details><summary>Correction</summary>
+
+Initialise Z₀ = 10. Z₁ = 0,2×12 + 0,8×10 = 10,4 puis Z₂ = 10,52. Initialise C₀ = 0. Cₜ = max(0,C précédent + x−10−0,5), donc 1,5 puis 2. Compare à un seuil h conçu pour le décalage visé. Les limites EWMA dépendent de λ, du temps et de la variabilité. Les limites de la carte I ne conviennent pas directement.
+
+</details>
+
 
 ## C07 — Plan de contrôle, audits, transfert et bénéfices (Tronc commun)
 
@@ -708,6 +1284,17 @@ Un contrôle stable ne signifie pas que le processus est parfait : de nouveaux o
 
 **Correction :** CTQ=complétude première soumission ; mesure=nombre complet/total ; fréquence hebdomadaire ; source vérifiée ; owner ; seuil défini ; action de containment, analyse et correction ; audit mensuel et revue.
 
+**Cas de synthèse · 5.3.1–3 / VI.B**
+
+Un contrôle coûte 12 000 € au départ et 500 € par mois. Il évite 1 500 € de pertes mensuelles. Construis le transfert.
+
+<details><summary>Correction</summary>
+
+Le gain net mensuel vaut 1 000 €. Le délai de récupération simple est de douze mois, sans actualisation. Documente la caractéristique, la méthode, la fréquence, le responsable, le signal et la réaction. Fais exécuter une réaction simulée par le propriétaire du processus et vérifie les économies après transfert.
+
+</details>
+
+
 ## C08 — Projet intégrateur : work orders et qualité des données (Green Belt)
 
 Cas fictif : un service traite 800 ordres/mois. Au départ, 18% sont retournés au moins une fois ; délai médian 18 h ouvrées ; 90e percentile 52 h. CTQ : retour ≤7%, médiane ≤12 h et aucune dégradation de la conformité documentaire. Sponsor : responsable de service ; owner : responsable du processus. Define : charte, VOC, SIPOC, limites et indicateurs. Measure : vérifier doublons et horodatages, échantillon de concordance attribut et baseline par type d'ordre. Analyze : Pareto des motifs, stratification, tests appropriés, Gemba ; le champ identifiant et la validation ambiguë sont hypothèses, à confirmer.
@@ -722,6 +1309,17 @@ Control : carte p avec période de référence stable, contrôle documentaire, p
 
 **Correction :** Non dans son ensemble : la qualité de conformité se dégrade. Contenir, rechercher la cause, ajuster et revalider.
 
+**Cas de synthèse · 5.3.2 / VI.B**
+
+Sur 200 ordres, 8 doublons sont retirés. Douze des dossiers restants n’ont pas de date et 18 des dossiers datés sont en retard. Encadre le taux réel.
+
+<details><summary>Correction</summary>
+
+Il reste 192 dossiers distincts dont 180 évaluables. Taux observé parmi les datés 18/180 = 10 %. Si tous les inconnus sont à temps, le taux global vaut 18/192 = 9,38 %. Si tous sont en retard, il vaut 30/192 = 15,63 %. Affiche cette sensibilité et recherche la cause des dates absentes.
+
+</details>
+
+
 ## C09 — Lean controls : Andon, Jidoka, Kanban et 5S durable (Tronc commun)
 
 Andon rend visible un état anormal et déclenche une réponse : voyant, tableau ou signal numérique. Jidoka désigne le principe de détecter une anomalie et interrompre ou maîtriser le processus pour éviter de transmettre un défaut ; il exige une réaction humaine ou technique adaptée et autorisée. Un système visuel utile définit anomalie, responsable, délai, escalade et retour à l'état normal. Il ne suffit pas d'afficher des couleurs.
@@ -735,6 +1333,17 @@ Le contrôle Kanban vérifie quantité, seuil, délai, déclencheur et exception
 **Exercice :** Conçois un Andon numérique pour un stock de pièces.
 
 **Correction :** Seuil défini, signal visible, responsable, délai de réponse, contrôle de la commande et règle d'exception pour pièces critiques.
+
+**Cas de synthèse · 5.1.1–3 / VI.C**
+
+Un voyant rouge apparaît mais personne ne réagit pendant une heure. Distingue signal, décision et résolution.
+
+<details><summary>Correction</summary>
+
+L’Andon rend l’anomalie visible. Le jidoka intègre la détection et la capacité d’interrompre le processus concerné lorsqu’une anomalie le justifie. Définis qui accuse réception, protège le flux, détermine le périmètre touché et autorise la reprise. Sépare les horodatages du signal, de la prise en charge et de la résolution.
+
+</details>
+
 
 ## C10 — Carte médiane, documentation, formation et audits (Green Belt)
 
@@ -751,6 +1360,17 @@ Après un projet, PDCA permet de vérifier que le processus reste maîtrisé : p
 **Correction :** Première, deuxième et troisième parties, respectivement.
 
 # Ateliers pratiques
+
+**Cas de synthèse · 5.2.10 / VI.A–B**
+
+Trois sous-groupes donnent (1,3,20), (2,4,6), (3,5,7). Calcule les médianes et construis un contrôle documentaire.
+
+<details><summary>Correction</summary>
+
+Les médianes valent 3, 4 et 5. Leur moyenne vaut 4. Les étendues valent 19, 4 et 4. La première médiane masque une dispersion atypique. Avec une méthode médiane–étendue, utilise le facteur spécifique à n et à la convention de centrage. Documente la table utilisée, sa version, le calcul et le test de compétence. Trois groupes ne permettent pas d’établir une base robuste.
+
+</details>
+
 
 ## Atelier 1 — Construire une charte de projet EAM
 
