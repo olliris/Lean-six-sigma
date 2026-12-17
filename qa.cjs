@@ -38,7 +38,7 @@ function boot(){
  assert.equal(new Set(ls.filter(l=>l.master).map(l=>lean?l.id:l.topic)).size,lean?62:58);
  ev('for(const [id,m] of Object.entries(models)) if(currentList().some(l=>l.id===id)){reader(id);assert(root.innerHTML.includes("projection"));for(let x=m[2];x<=m[3];x+=m[5])assert(!/NaN|Infinity|undefined/.test(readModel(id,x)))}');
  const books=ls.flatMap(l=>(l.book||[]).map((b,j)=>({id:l.id,j,b})));
- assert.equal(books.length,lean?30:13);
+ assert.equal(books.length,73);
  for(const {id,j,b} of books){
   ev('home()');
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.title)+'))'));
@@ -46,8 +46,8 @@ function boot(){
   assert(ev('root.innerHTML.includes("reading-'+id+'-'+j+'")'));
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.answer)+'))'));
  }
- assert.equal(qs.length,lean?451:480);
- for(const q of qs.filter(x=>['D01','M1-L01','M1-D01'].includes(x.lesson))){
+ assert.equal(qs.length,477);
+ for(const q of qs.filter(x=>["C6-10-A", "C6-10-B", "C6-11-A", "C6-11-B", "C6-12-A", "C6-12-B", "C6-12-C", "C6-13-A", "C6-13-B", "C6-2-A", "C6-2-B", "C6-2-C", "C6-2-D", "C6-2-E", "C6-2-F", "C6-3-A", "C6-3-B", "C6-3-C", "C6-3-D", "C6-5-A", "C6-5-B", "C6-6-V", "C6-7-P", "C6-7-Y", "C6-8-O", "C6-8-S", "Case-D01", "Case-D06", "Case-D12", "Field-D01-1", "Field-D01-2", "Field-D06-1", "Field-D12-1", "Field-D13-1", "Field-D14-1", "Field-D14-2", "Field-M01-1", "LSS-001", "LSS-002", "LSS-003", "LSS-004", "LSS-005", "LSS-006", "LSS-009", "LSS-011", "LSS-012", "LSS-016", "LSS-017", "LSS-019", "LSS-021", "LSS-048", "LSS-055", "LSS-056", "LSS-057", "LSS-059", "LSS-060", "LSS-061", "LSS-064", "LSS-065", "LSS-069", "LSS-070", "LSS-073", "LSS-074", "LSS-075", "LSS-083", "LSS-089", "LSS-109", "LSS-128", "LSS-136", "LSS-152", "LSS-157", "Trace-C1-A", "Trace-C1-B", "Trace-C1-C", "Trace-C1-D", "Trace-C1-E", "Trace-C1-F", "Trace-C1-G", "Trace-C1-H", "Trace-C1-I", "Trace-C1-J"].includes(x.id))){
   assert.equal(q.reasons.length,q.options.length);
   const c=ev('contrast('+JSON.stringify(q)+')');
   q.reasons.forEach((v,j)=>{if(j!==q.answer)assert(c.includes(ev('safe('+JSON.stringify(v)+')')))});

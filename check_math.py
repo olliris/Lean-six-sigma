@@ -155,3 +155,83 @@ assert 12/8000*1e6==1500 and 4/800==.5*6/600
 assert [(n*600-5500,n*250-800)for n in [10,20]]==[(500,1700),(6500,4200)]
 assert 2*233==466 and (9000-7000,6000-3000)==(2000,3000)
 print("Ch.1 · tables, rates, case economics OK")
+
+
+from fractions import Fraction
+assert (16-10)/2==3 and 2/1000==2000/1e6
+assert (20-18)/20==.10 and 18/900==20/1000==20000/1e6
+assert 40_000*.005*25==5000 and (10_000/500,12_000/800)==(20,15)
+assert (12000-10000)/10000==.2 and (20-15)/20==.25
+assert 3*100+20*8-4*100==60
+assert (30/50,30/40,20/50,10/40)==(.6,.75,.4,.25)
+assert (100-80)*4==80 and (1000-800)*4==800
+assert 600*10*8/2/60==400
+assert round(Fraction(400*5*10,60),2)==Fraction(33333,100) and round(400*5*10*52/60,2)==17333.33
+assert 6.5*5*10==325 and 60*3/60==3 and 60*4==240
+assert 20-6*3==2 and 6*5-20==10
+print("CSSC ch. 2–5 · rates, work in progress, valuation and shortage checks passed")
+
+
+
+def cssc_ch6_9():
+    from statistics import stdev,pstdev,variance,pvariance
+    from math import isclose
+    x=[67,68,73,74,81,85,88,88,90,90,90,93,94,98,99]
+    assert sum(x)==1278 and pvariance(x)==99.76 and round(pstdev(x),3)==9.988 and round(stdev(x),3)==10.339
+    assert round(stdev([2,3.5,2.3,2,2.5,3.1,2.2,3.2,4]),3)==.720
+    assert round(pstdev([4,10,16]),3)==4.899 and stdev([4,10,16])==stdev([6,12,18])==6
+    m=[18012,13245,10215,4548,2154,1423,526]
+    assert sum(m)==50123 and round(100*sum(m[:3])/sum(m),2)==82.74
+    assert round(2e6/900)==2222 and 9/50==.18 and round(10/12,3)==.833
+    assert round(100*.90*80/95*65/85,2)==57.96 and round(100*580/643,2)==90.20 and round(100*(545/643)*(580/590),2)==83.32
+    assert sum([50*2,30*4,15*20,5*5])==545 and round(30000/545,2)==55.05
+    assert 8/20==.4 and 12/200==.06 and 8/200==.04 and 12e6/(200*4)==15000
+    assert stdev([4,6,8])==2 and round(8e6/300)==26667 and isclose(90*.8*.96,69.12) and 400*12/60*40==3200
+    assert 48/400==.12 and 48-400*.05==28 and round(15000/108000*100-7,2)==6.89 and isclose(15000-.07*108000,7440) and 4*372000==1488000
+    assert 9+max(4,7)+2==18 and 9+4+7+2==22 and 12+30-25-4==13
+    assert 192/200==.96 and 190/200==.95 and (600+300+20*15/60*40+2*150)/20000==.07 and 600/(180-120)==10
+cssc_ch6_9()
+
+
+
+# CSSC Green v2.0, pp. 127–177. Original classroom checks against printed examples.
+from fractions import Fraction as _Frac
+def _check_cssc_10_13():
+    assert 6+5-(40-28-4)==3
+    assert [sum(x)for x in [(1,8,9,10),(5,5,4,6),(10,2,2,2)]]==[28,20,16]
+    assert [[w*a+b+c for a,b,c in [(5,2,3),(3,5,4)]] for w in (1,3)]==[[10,12],[20,18]]
+    weights=(3,4,3,3,1,5,5,3,4,3,5,3,5,2,5)
+    responses=(2,5,3,5,4,5,4,3,4,3,3,1,2,5,2)
+    assert [sum(w for w,x in zip(weights,responses) if x==r) for r in range(1,6)]==[3,13,14,10,14]
+    score=sum(_Frac(w*r,3)for w,r in zip(weights,responses))/sum(_Frac(w,3)for w in weights)
+    assert score==_Frac(181,54) and round(float(score),2)==3.35
+    assert round(59.4/18.1,2)==3.28
+    assert sum(k*w for k,w in enumerate([4,8,12,8,4],1))==108==3*sum([4,8,12,8,4])
+    assert len(set(range(1,4))|set(range(2,7)))==6
+    assert 5+max(5,1)+10==20
+    assert [max(3+6+2,3+n+2)for n in (4,6,7)]==[11,11,12]
+    assert 11-2-4-3==2
+    assert 1800+1000+900==3700 and 3700+20*80==5300
+    assert 4000-3700==300 and 5300-4000==1300
+    assert [x/200 for x in (192,198,30,18)]==[.96,.99,.15,.09]
+    assert (30-18)/30==.4 and (30-18)/200==.06
+    assert 24/120==.2 and 120*.1==12 and (24-12)/4==3 and 24/4==6
+    print('CSSC 10–13 · selection, schedule, charter and performance checked')
+_check_cssc_10_13()
+assert 90/500 == .18 and 3+5-2==6
+
+
+
+from statistics import median
+assert 8*10*7==560 and 9*1*2==18 and (8*4*6,8*4*2)==(192,64)
+assert (800*5/50+200*15/50)/1000==.14 and 100/20==5
+assert 8.5-.25*(8.5-5)==7.625 and 5+(8.5-5)/1.25==7.8
+trials='PPPFP PPPPP PPPPP FPFFF PPPPP FFFFP FPPFF PPPFF FFFFF PPPPP'.split()
+assert sum(len(set(t[1:]))==1 for t in trials)==5
+for col,expected in [(1,(9,8,17)),(3,(8,7,16))]:
+ pairs=[(t[0],t[col:col+2])for t in trials]
+ assert (sum(s[0]==s[1] for v,s in pairs),sum(s==v*2 for v,s in pairs),sum(s.count(v)for v,s in pairs))==expected
+rates=[100*x/y for x,y in zip([105,95,125,140,215,200,190,245,225,270,285,250],[3500,2200,2500,2800,3000,2900,2700,3300,3100,3700,4000,4200])]
+assert round(median(rates),5)==6.96679 and round(1400/300,2)==4.67 and round(100*.95**20,2)==35.85
+print('Ch14 FMEA, bias, R&R and baseline OK')
+

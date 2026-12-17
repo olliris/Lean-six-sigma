@@ -6,6 +6,76 @@ Formation indépendante non agréée ; exemples et QCM originaux, données ficti
 
 ## D01 · Lean, Six Sigma et choix de méthode
 
+#### DMADV · reconnaître quand le flux doit être reconçu
+
+*CSSC · Yellow + Green · CSSC ch. 12, p. 154–158 et 163–165 · Yellow et Green*
+
+Un centre vise la remise immédiate d’un reçu lorsque le réseau est indisponible. Le produit actuel exige un accès au serveur pour chaque opération. Avant d’accuser les utilisateurs ou d’optimiser un délai, démontre la contrainte technique. Si aucune modification locale ne satisfait le besoin, fais approuver une réorientation du DMAIC vers une conception. Révise ressources, calendrier, risques et autorisations de changement.
+
+Dans DMADV, Define formalise les besoins et la gouvernance du changement. Measure quantifie les conditions à supporter, par exemple durée des interruptions et nombre d’opérations en attente. Analyze compare les concepts et leurs défaillances, notamment le risque de double enregistrement. Design construit la solution, le mode opératoire, les interfaces et le traitement des exceptions avec les utilisateurs et le fournisseur. Les essais limités permettent d’optimiser avant ouverture. La variante DMADOV explicite cette optimisation avant validation.
+
+Verify remonte de chaque exigence à un résultat observable et au responsable qui accepte la preuve. Teste les lots identification, stockage temporaire et rapprochement, puis rejoue toute la transaction avec une déconnexion réelle en environnement autorisé. Envisage les besoins révélés par l’usage, comme la visibilité d’une opération encore en attente. Prépare le transfert, le suivi des écarts et les missions de chacun après le projet.
+
+**La synchronisation finale est exacte mais le reçu disparaît au redémarrage avant transmission. Le lot informatique respecte son contrat limité à la synchronisation. Peut-on déclarer le service conforme ?**
+
+<details><summary>Correction</summary>
+
+Le résultat local ne couvre pas l’engagement envers l’utilisateur. Ajoute un scénario de redémarrage aux essais transversaux, précise les critères de conservation et de restitution avec les parties concernées, corrige puis vérifie aussi que la réparation ne crée aucun doublon. Une réussite technique partielle ne valide pas le service entier.
+
+</details>
+
+#### DMAIC · ce que chaque phase permet de décider
+
+*CSSC · Yellow + Green · CSSC ch. 12, p. 154–163 · Yellow et Green*
+
+Un atelier fictif reçoit des demandes incomplètes. Define délimite le trajet depuis le premier envoi jusqu’à l’acceptation, définit les utilisateurs, leur besoin et l’indicateur Y, ici la proportion des demandes retournées au moins une fois. Le sponsor accepte le mandat. Une carte SIPOC aide à repérer les fournisseurs d’informations. Un relevé préliminaire sert à fixer l’ordre de grandeur.
+
+Measure attribue une clé à chaque demande, rapproche les journaux du système des dossiers observés et vérifie que deux évaluateurs codent les retours de la même façon. Sur 200 demandes arrivées à échéance, 30 ont connu au moins un retour. Même si elles ont généré 42 échanges, la référence vaut 30 ÷ 200 = 15 %. Si le relevé contredit la charte, corrige la référence avec le sponsor en gardant la première version.
+
+Analyze prend une hypothèse X, par exemple un champ absent sur une version du formulaire. Compare des travaux et horaires semblables, vérifie la chronologie et reproduis la perte en environnement d’essai. Un Pareto classe les motifs, un diagramme de causes propose des mécanismes, la reproduction ou un essai adapté renforce la preuve. Si les équipes contestent les chiffres, fais classer ensemble quelques dossiers et corrige la règle avant de relancer le calcul.
+
+Improve confronte les solutions à la cause confirmée, au coût et au risque. Pilote une correction de formulaire sur des groupes comparables avant diffusion. Si formation et outil changent ensemble, le résultat concerne le lot de changements, sauf plan expérimental permettant de les distinguer. Control confie au propriétaire le standard versionné, le relevé périodique, le seuil de réaction et la marche à suivre. Fais jouer une dérive, puis partage les résultats et les enseignements avec les contributeurs.
+
+**Après modification, 18 demandes sur 200 sont retournées. Quel gain annoncer si les dossiers complexes ont été moins nombreux ?**
+
+<details><summary>Correction</summary>
+
+18 ÷ 200 = 9 %. L’écart observé est de 15 − 9 = 6 points de pourcentage et la réduction relative de 6 ÷ 15 = 40 %. Compare séparément les niveaux de complexité avant de créditer le formulaire. Vérifie aussi si le nouveau champ ralentit la saisie ou encourage des valeurs fictives.
+
+</details>
+
+#### Construire un modèle de retard que l’on peut contredire
+
+*CSSC · Yellow + Green · CSSC ch. 7, p. 88–89*
+
+L’écriture Y = f(X) distingue le résultat Y des entrées X susceptibles de le modifier. Pour un ordre de travail, choisis un Y observable, par exemple le nombre d’heures entre validation et disponibilité de la pièce. Note X₁ le stock au départ, X₂ la charge du préparateur et X₃ le mode d’approvisionnement. La lettre f indique que le mécanisme reste à établir. Il peut inclure une interaction, par exemple un effet du fournisseur seulement en cas de rupture.
+
+Écris une prédiction avant l’analyse. Si l’absence de stock explique les délais, les commandes en rupture devraient attendre davantage à urgence et famille de pièces comparables. Observe plusieurs périodes et recherche des cas contraires. La complexité pourrait à la fois réduire la fréquence de stockage et augmenter la durée de préparation. Une association apparente peut donc persister sans effet direct du stock.
+
+**Un responsable propose de prendre comme X le nombre de relances après trois jours. Quelle précaution prendre ?**
+
+<details><summary>Correction</summary>
+
+Le retard peut déclencher les relances. Aligne les dates et distingue les informations disponibles à la commande des réactions au retard. Pour tester une politique de relance, compare des dossiers éligibles similaires au même moment, selon un protocole défini avant le suivi.
+
+</details>
+
+#### Dimensionner la démarche avant d’ouvrir un DMAIC
+
+*CSSC · Yellow + Green · CSSC v2, ch. 3, p. 30–31*
+
+« Les frais de maintenance s’envolent » est une alerte. Avant de choisir la solution, vérifie la période, le volume, les catégories de travaux et les changements de comptabilisation. Si la cause reste incertaine, transforme le signal en résultat à expliquer. Si le sujet englobe tout le parc, commence par une famille et une frontière observables. Inscris les autres demandes au registre des suites et soumets toute extension à l’arbitrage du sponsor. Cette discipline évite la dérive du périmètre (scope creep).
+
+Face aux interactions entre équipe, âge, saison et fournisseur, cartographie le flux, compare des groupes comparables et cherche une hypothèse réfutable. Si une erreur coûte cher, estime l’incertitude et impose une preuve avant le déploiement. Par exemple, sur 40 000 dossiers annuels et à 25 € par reprise évitable, un recul de 0,5 point de pourcentage représente 40 000 × 0,005 = 200 reprises, puis 200 × 25 = 5 000 € bruts. Un gain observé sur quelques dossiers ne garantit pas cette projection.
+
+**Les dépenses passent de 10 000 € pour 500 interventions à 12 000 € pour 800. Faut-il lancer un projet contre la hausse du coût unitaire ?**
+
+<details><summary>Correction</summary>
+
+La dépense totale augmente de 2 000 €, soit 20 %. Le coût moyen passe de 10 000 / 500 = 20 € à 12 000 / 800 = 15 €, soit une baisse de 25 %. Vérifie le mix des interventions et la raison de la hausse du volume. Le problème initial peut relever du nombre d’incidents ou du budget, alors que le coût unitaire moyen a diminué.
+
+</details>
+
 #### 1 · Transformer une intuition en décision vérifiable
 
 *CSSC Green v2.0, ch. 1, p. 1–3 et 10–11*
@@ -146,6 +216,42 @@ Pour le nouveau service, DMADV traduit les besoins en exigences mesurables, comp
 
 ## D02 · Valeur, gaspillage, Gemba et flux
 
+#### Chiffrer les pertes invisibles sans retirer un contrôle utile
+
+*CSSC · Yellow + Green · CSSC v2, ch. 5, p. 56–63*
+
+Le calcul des pages 56–57 mérite une vérification. Pour 10 personnes, 600 saisies par heure et 8 heures par jour, le volume quotidien vaut 10 × 600 × 8 = 48 000 saisies. Une demi-seconde évitable par saisie représente 24 000 s, soit 400 min ou 6 h 40. Sur cinq jours à 10 dollars par heure, on obtient 400 × 5 × 10 / 60 = 333,33 dollars environ. Les 325 dollars du texte correspondent à 6,5 h par jour après troncature. Sur 52 semaines identiques, la valeur non tronquée atteint 17 333,33 dollars. Les heures libérées deviennent une économie de trésorerie seulement si une dépense disparaît.
+
+D’autres pertes échappent au relevé des gestes. Un spécialiste affecté à la copie répétitive mobilise mal son talent. Une proposition de simplification sans réponse gaspille des idées. Demande séparément les suggestions de chaque relève, nomme un responsable pour l’essai et restitue la décision. Le CSSC évoque aussi le coût d’opportunité du capital laissé inutilisé alors qu’une amélioration rentable serait possible. Compare le rendement attendu, le risque et le besoin de liquidité avant de qualifier une réserve de gaspillage.
+
+Teste la nécessité de chaque tâche sans valeur directe pour l’utilisateur. Si une obligation ou un risque résiduel empêche le retrait, classe-la en type I et améliore son exécution. Si sa suppression est immédiatement possible sans perte d’exigence ni de maîtrise, classe-la en type II. Une vérification peut changer de catégorie après prévention du défaut et réexamen des obligations par l’autorité compétente.
+
+**Un agent consacre 4 minutes à vérifier une identité exigée et 3 minutes à recopier la preuve dans un fichier inutilisé, sur 60 dossiers. Quel gain peut-on défendre ?**
+
+<details><summary>Correction</summary>
+
+Vérifie les usages et obligations de conservation. Si la copie est réellement supprimable, le type II représente 60 × 3 = 180 min, soit 3 h de capacité. Les 60 × 4 = 240 min de contrôle restent dans le périmètre nécessaire. Cherche à faciliter le contrôle sans faire disparaître la preuve.
+
+</details>
+
+#### Sept pertes à voir sur une seule commande
+
+*CSSC · Yellow + Green · CSSC v2, ch. 5, p. 51–61*
+
+Observe un kit depuis la demande jusqu’à la remise. Préparer plus de kits que prévu et autorisé est une surproduction (overproduction). Les kits qui s’accumulent deviennent un encours (inventory). L’équipe qui attend un bon de sortie subit une attente (waiting). Distingue ainsi la décision de lancer, ce qui s’accumule et le temps perdu. Une réserve approuvée pour les imprévus répond à un besoin défini.
+
+L’agent cherche la clé du magasin à vide, ce qui illustre le mouvement (motion). Le kit passe inutilement par un dépôt distant, ce qui relève du transport (conveyance). Un transfert de fichier entre plusieurs boîtes de réception peut avoir le même effet. Trace sur un plan les déplacements du personnel et ceux du produit avec deux couleurs. Répète le relevé à la relève et en période chargée. Les trajets observés indiquent où chercher, puis une observation de la tâche permet d’en préciser le motif.
+
+Un numéro incorrect exige une correction (rework). Préviens la récidive par un contrôle de compatibilité à la source et raccourcis le circuit de correction autorisé. Si chaque commande correcte reçoit en plus une mise en page sans usage, on parle de surtraitement (overprocessing). La quantité de sorties distingue souvent la surproduction du travail excessif sur chacune. Pour chiffrer les pertes, évite de compter les mêmes minutes dans deux rubriques.
+
+**Un poste prépare 100 kits par heure. Le suivant en accepte 80. Que devient l’encours en quatre heures, sans stock initial ni arrêt ?**
+
+<details><summary>Correction</summary>
+
+Il augmente de 100 − 80 = 20 kits par heure. En quatre heures, 400 entrent et 320 sortent, donc 80 attendent. La file est un symptôme. Vérifie la capacité réelle en aval et le calendrier des arrivées. Régule les lancements et réduis les lots si les kits peuvent partir séparément. Si le client attend un lot complet, étudie les coûts de préparation avant de le fractionner.
+
+</details>
+
 #### Séparer les deux formes de muda avant de supprimer une étape
 
 *CSSC v2, ch. 5, pp. 51–66*
@@ -212,6 +318,24 @@ Le déplacement humain inutile relève de Motion. Le trajet des dossiers relève
 
 ## D03 · 5S, management visuel et standard work
 
+#### Installer les 5S dans l’atelier et le dossier numérique
+
+*CSSC · Yellow + Green · CSSC v2, ch. 5, p. 63–65*
+
+Avant d’intervenir, chronomètre la recherche de la bonne référence et note les erreurs. Trier (Seiri, Sort) consiste à distinguer ce qui sert au poste, ce qui sert ailleurs et ce dont le statut exige une décision. Isole les éléments douteux avec un propriétaire et une date. Pour les fichiers, vérifie la conservation et le droit d’archiver avant tout retrait.
+
+Ranger (Seiton, Straighten) donne une place à chaque moyen selon l’ordre et la fréquence d’usage. Identifie les emplacements et rends les confusions visibles. Sur un poste partagé, stabilise les raccourcis et les chemins. Nettoyer et inspecter (Seiso, Shine) révèle un marquage détérioré, un document périmé ou une anomalie. Prévois le signalement et la remise à sa place après usage.
+
+Standardiser (Seiketsu, Standardize) fixe l’état attendu, la fréquence de vérification, le responsable et la réaction. Maintenir (Shitsuke, Sustain) fait vivre ces règles. Fais démontrer le geste à une nouvelle recrue, compare les relèves, examine la réapparition des écarts et ajuste le standard si la tâche réelle change. Vérifie le temps gagné, les erreurs et les incidents éventuels.
+
+**Une équipe affiche la photo du poste idéal. Le mois suivant, les mêmes outils manquent. Quelle phase a été amorcée et quelle action manque ?**
+
+<details><summary>Correction</summary>
+
+La photo amorce la standardisation. Le maintien suppose de comprendre et corriger la récidive. Observe le retour des outils et les emprunts, donne un responsable au suivi et contrôle après plusieurs relèves si recherche et erreurs diminuent.
+
+</details>
+
 #### Faire durer le 5S après la première semaine
 
 Trier consiste à séparer ce qui sert du reste et à décider du sort des articles douteux avec l’autorité compétente. Ranger rapproche les objets de leur usage et rend les absences visibles. Nettoyer sert aussi à inspecter. Standardiser fixe la disposition, les quantités et la responsabilité. Maintenir implique une routine d’observation et de correction.
@@ -259,6 +383,42 @@ Après tri, rangement et nettoyage, fixe une photo de référence, un responsabl
 </details>
 
 ## D04 · Processus, SIPOC, cartographie et VSM
+
+#### Atelier SIPOC de l’entreprise au message numérique
+
+*CSSC · Yellow + Green · CSSC ch. 8, p. 105–113*
+
+Nomme le processus et fixe les deux frontières. Trace cinq colonnes S, I, P, O et C. Commence par quelques verbes dans Process. Liste les sorties puis ceux qui les utilisent. Remonte aux entrées puis à leurs fournisseurs. Cet ordre de construction P, O, C, I, S évite de recenser les moyens sans savoir à quoi ils servent. Un SIPOC éclaire les interfaces. Un logigramme détaillé sert ensuite à examiner chaque décision.
+
+Au niveau d’un atelier de réparation, les exploitants et fournisseurs apportent équipements, demandes et pièces. L’atelier réceptionne, diagnostique, répare, vérifie et remet. Les équipements remis et rapports sont utilisés par les exploitants et la planification. Un même acteur peut fournir un équipement et recevoir le résultat. Cette vue aide à fixer la portée mais explique mal une erreur de synchronisation.
+
+Pour un sous-processus fictif de HxGN EAM, le terminal fournit un message de mouvement. Le service vérifie, enregistre et accuse réception. L’écriture de stock alimente le calcul de disponibilité et le rejet motivé retourne à l’opérateur. Distingue message transformé et moyens facilitateurs, ou enablers, tels que réseau et droits. La machine peut fournir une donnée ou consommer une sortie. En atelier, déplace les étiquettes avec les experts métier puis suis une opération acceptée et une rejetée pour valider la carte avec les destinataires.
+
+**Construis le SIPOC de l’envoi d’un compte rendu à partir d’un ordre validé. Où placer le serveur ?**
+
+<details><summary>Correction</summary>
+
+S, l’équipe qui valide l’ordre. I, données approuvées et destinataire. P, générer, adresser et transmettre. O, rapport transmis ou avis d’échec. C, demandeur ou gestionnaire des erreurs. Le serveur est un moyen facilitateur dans ce périmètre. S’il fournit lui-même une donnée requise, indique aussi son rôle de fournisseur. Vérifie que le destinataire peut exploiter le document.
+
+</details>
+
+#### Observer le flux à quatre niveaux
+
+*CSSC · Yellow + Green · CSSC ch. 8, p. 97–104*
+
+Un processus transforme des entrées en sorties utiles à un client. On peut le décomposer. « Préparer une intervention » contient « délivrer une pièce ». Si le problème concerne le retrait, fixe comme début la demande validée et comme fin la confirmation de remise. Observe d’abord la séquence réelle. Un magasinier vérifie la référence, réserve la quantité, prélève et fait confirmer. Note aussi le parcours d’un dossier incomplet.
+
+Ajoute le temps de traitement de chaque tâche et les attentes, en séparant périodes creuses et pointes. Identifie ensuite les dépendances. Une commande urgente attend l’autorisation amont et une équipe aval attend cette commande. Enfin, rattache aux tâches les moyens et les affectations, y compris compétence disponible, accès, terminal partagé et décisionnaire du budget. Une accélération locale peut saturer l’équipe suivante.
+
+Sur la carte détaillée, la validation reçue est l’événement déclencheur. Référence et quantité sont des entrées. Vérifier le stock est une tâche. « Quantité suffisante ? » est une décision avec deux issues. Oui entraîne le prélèvement, non déclenche une demande de réapprovisionnement. La sortie du magasin devient l’entrée du processus de maintenance. Distingue la règle du choix, la personne ou le logiciel qui l’applique et l’action qui en résulte.
+
+**Deux contrôles de 4 et 7 minutes commencent ensemble après 9 minutes d’attente. La remise finale prend 2 minutes et exige les deux résultats. Quel délai annoncer ?**
+
+<details><summary>Correction</summary>
+
+Si deux agents disponibles travaillent en parallèle, le délai est 9 + max(4, 7) + 2 = 18 minutes. La charge active vaut 4 + 7 + 2 = 13 minutes-personnes. Un terminal unique peut imposer une séquence de 9 + 4 + 7 + 2 = 22 minutes. Une carte sans affectation peut donc sous-estimer le délai.
+
+</details>
 
 #### Décrire un processus automatisé à quatre niveaux
 
@@ -328,6 +488,42 @@ Le délai total vaut 120 minutes. Le temps actif vaut 10 minutes. Avec la conven
 
 ## D05 · VOC, VOB, VOE, CTQ et Kano
 
+#### De l’attente implicite à l’arbre CTQ
+
+*CSSC · Yellow + Green · CSSC ch. 9, p. 114–120*
+
+La qualité se juge par rapport aux exigences pertinentes. L’utilisateur exprime parfois une préférence, suppose certaines fonctions acquises ou ignore une contrainte obligatoire. Note pour chacune son origine et le moyen de vérifier son respect. Dans le vocabulaire du manuel, critical to customer (CTC) correspond à ce qui compte directement pour l’utilisateur. Une caractéristique critical to quality (CTQ) peut être invisible pour lui. Quand le délai fait partie du contrat et pilote le processus, il peut relever des deux catégories.
+
+Construis une branche par besoin prioritaire issu des entretiens ou de la sortie du SIPOC. Exemple fictif, « retrouver sans erreur l’historique de mon matériel ». Premier facteur, identité exacte. Exigence, chaque recherche testée doit ouvrir le dossier correspondant au numéro gravé. Deuxième facteur, accès rapide. Exigence, au moins 95 % des recherches du mois doivent afficher une fiche complète dans les trois secondes après validation. Compte les échecs de chargement dans le dénominateur. Confronte les seuils à la demande réelle et à la faisabilité.
+
+Teste les exigences auprès des utilisateurs. Un indicateur très corrélé aux plaintes peut changer avec les habitudes. Vérifie aussi les conséquences d’un échec. La rareté d’une confusion entre deux actifs ne suffit pas pour l’écarter. Si plusieurs besoins entrent en conflit, explicite les contraintes avant de pondérer les préférences.
+
+**Sur 200 recherches, 192 affichent une fiche complète en trois secondes ou moins. Deux de ces fiches concernent le mauvais matériel. Peut-on annoncer que les deux exigences sont remplies ?**
+
+<details><summary>Correction</summary>
+
+Le critère de vitesse seul donne 192 ÷ 200 = 96 %. Les deux erreurs suffisent à invalider la règle d’identité. Si les autres ouvertures rapides sont correctes, le taux de succès combiné est (192 − 2) ÷ 200 = 95 %. Ce résultat agrégé masquerait le défaut critique.
+
+</details>
+
+#### Organiser une campagne Voice of the Customer
+
+*CSSC · Yellow + Green · CSSC ch. 6, p. 80–84*
+
+Une chute des évaluations du magasin joue le rôle d’une alerte. Lance d’abord une enquête générale auprès des équipes de jour et de nuit, sur une période définie. Rattache chaque avis au service réellement utilisé. Pose séparément une question sur le délai et une autre sur la disponibilité. Demander si le service est « rapide et fiable » laisse deux interprétations à une seule réponse.
+
+Pour approfondir le délai, demande « Raconte le dernier retrait qui a perturbé ton travail ». Reformule sans orienter la réponse. Distingue attente au guichet, préparation et défaut de notification. Un entretien ou un groupe de discussion révèle du vocabulaire et des mécanismes. Une enquête sur un échantillon bien construit estime une fréquence. Un essai utilisateur permet d’observer le problème en situation. Répète une mesure comparable avant, pendant et après le changement.
+
+Les avis spontanés et réseaux sociaux sont rapides, avec un risque d’autosélection. Le téléphone mobilise des enquêteurs et le courrier entraîne des délais et des non-réponses. Un groupe en ligne limite les déplacements mais peut exclure certains usagers. Compare la composition des répondants avec celle des utilisateurs avant d’extrapoler. Les coûts relatifs de la table p. 83 dépendent du terrain.
+
+**Une affirmation de type Likert reçoit, du désaccord maximal à l’accord maximal, 3, 5, 2, 6 et 4 réponses. Comment présenter ce résultat si la nuit est absente ?**
+
+<details><summary>Correction</summary>
+
+Sur 20 avis, (3 + 5) ÷ 20 = 40 % sont défavorables, 2 ÷ 20 = 10 % neutres et 10 ÷ 20 = 50 % favorables. Conserve les cinq effectifs pour montrer la polarisation. Les codes ordonnent les réponses. Les distances inégales du codage p. 84 influencent la moyenne. Limite la conclusion aux répondants et complète la collecte de nuit avant de parler de l’ensemble du service.
+
+</details>
+
 #### De l’entretien à l’arbre CTQ et à l’échelle de Likert
 
 *CSSC v2, ch. 6, pp. 80–84 et ch. 9, pp. 115–119*
@@ -395,6 +591,114 @@ La maison de la qualité relie les demandes client aux caractéristiques techniq
 </details>
 
 ## D06 · Charte, sélection du projet et business case
+
+#### Faire la différence entre le constat et le mandat
+
+*CSSC · Green · CSSC ch. 13, p. 174–177 · approfondissement Green*
+
+Pendant un atelier In and Out of the Box, chacun inscrit une activité, une personne ou une ressource par fiche. Regroupez d’abord les idées sans trancher. Dans la boîte, placez ce que le mandat permet de modifier. À l’extérieur, les exclusions. Sur la frontière, les éléments exigeant une autorisation ou une clarification. Pour ces derniers, nommez le décideur et fixez une date. Archivez la version approuvée avec la charte.
+
+Applique ensuite la matrice Is / Is Not aux faits. Où observe-t-on le défaut ? Au dépôt Sud sur les envois mobiles. Où aurait-on pu l’observer avec des données comparables ? Au dépôt Nord où les contrôles ne l’ont pas détecté. Quand ? Depuis la mise à jour. Quel objet ? Les nouvelles demandes, sans écart observé sur les modifications. Note les effectifs examinés. Une zone sans données reste inconnue, même si aucune plainte n’y est enregistrée.
+
+Au jalon Define, rapproche le problème complet, la charte, la carte du flux, la voix du client et la définition partagée de la réussite. Fais préciser le résultat attendu de Measure, les inconnues, le responsable et les moyens. Si une frontière non résolue empêche la mesure, fais lever l’obstacle avant de poursuivre cette partie du travail.
+
+**Une mise à jour fournisseur coïncide avec l’apparition du défaut. Le contrat est hors mandat. Comment traiter cette information ?**
+
+<details><summary>Correction</summary>
+
+Conserve la coïncidence dans la matrice des faits et demande des journaux comparables avant et après. Le contrat reste hors de la boîte. Place la demande d’accès sur sa frontière en attendant la décision de la personne habilitée. Aucune conclusion causale ni modification du contrat ne découle du seul constat.
+
+</details>
+
+#### Charte · passer de la plainte au mandat vérifiable
+
+*CSSC · Green · CSSC ch. 13, p. 166–171 et 176–177 · approfondissement Green*
+
+Un format partagé rend les dossiers lisibles pour le comité et facilite la comparaison des demandes de moyens. Renseigne progressivement la charte pendant Define. Garde en annexe les extraits, cartes détaillées et hypothèses de calcul. Indique la version, les approbateurs et les pouvoirs effectivement délégués. Le propriétaire conserve les responsabilités que le mandat ne transfère pas.
+
+Exemple fictif. Au dépôt Sud en avril, 24 demandes sur 120 ont dû être corrigées avant acceptation, soit 20 %. Chaque correction consomme en moyenne un quart d’heure, soit 24 × 0,25 = 6 heures par mois observé. Le problème décrit ce qui arrive. La justification économique explique pourquoi agir avant le pic de demandes et qui subit cette attente.
+
+La cible proposée est de descendre à 10 % au plus sur les demandes de septembre sans accroître les dossiers acceptés à tort. À volume constant, 120 × 10 % = 12 retours au maximum. Douze corrections évitées libéreraient 12 × 0,25 = 3 heures. Ne comptabilise une économie de trésorerie que si une dépense diminue réellement. Confirme les définitions et la représentativité en Measure.
+
+Ajoute les clients internes et externes concernés, les autres acteurs affectés, le sponsor, les noms et engagements de l’équipe, les événements de début et de fin, les exclusions et les dates de revue. Un Gantt de synthèse indique les échéances. Confronte les disponibilités promises aux contraintes, notamment celles de l’informatique et des achats, puis vérifie qui pourra autoriser le changement retenu.
+
+**Le sponsor exige 40 heures économisées par mois sur les seules reprises de ce périmètre. Que corriger avant d’approuver ?**
+
+<details><summary>Correction</summary>
+
+Même en supprimant toutes les reprises, six heures seulement seraient récupérées dans les conditions d’avril. Présente la fourchette réaliste, fais vérifier le temps moyen et la saisonnalité. Pour élargir le périmètre, chiffre séparément la charge et les nouveaux bénéfices puis fais approuver une nouvelle version.
+
+</details>
+
+#### Convenir du succès avant de mesurer le gain
+
+*CSSC · Yellow + Green · CSSC ch. 11, p. 153 et ch. 13, p. 170 · Yellow et Green*
+
+Une équipe veut accélérer les contrôles. Le sponsor souhaite du matériel disponible à la relève. Traduire les deux attentes exige une distinction entre durée du contrôle et délai complet jusqu’à la remise en service. Une validation en attente suffit à faire échouer le besoin opérationnel malgré un contrôle rapide.
+
+Définis le dénominateur à partir des équipements attendus à l’heure convenue, y compris ceux dont le dossier reste ouvert. Au numérateur, compte uniquement ceux remis à disposition à temps avec les preuves exigées. Ajoute un indicateur d’équilibre sur l’exhaustivité des contrôles. Documente source, heure de référence, période, traitement des données manquantes, cible et autorité d’acceptation.
+
+**La cible fictive est de 95 % à l’heure et de 100 % de dossiers complets. Sur 200 attendus, 192 sont disponibles à temps avec dossier complet. Six sont tardifs avec dossier complet, deux restent incomplets. Le projet est-il accepté ?**
+
+<details><summary>Correction</summary>
+
+Le service atteint 192 ÷ 200 = 96 %. La complétude atteint seulement (192 + 6) ÷ 200 = 99 %. La seconde condition échoue. Il faut investiguer les dossiers incomplets et vérifier les preuves avant de déclarer le succès.
+
+</details>
+
+#### Viabilité DMAIC · reconstruire et contrôler la note
+
+*CSSC · Yellow + Green · CSSC ch. 10, p. 132–140 · Yellow et Green*
+
+La grille de viabilité répond à une question précise. Peut-on chercher, appliquer puis maintenir une amélioration par DMAIC ? Prépare quinze lignes et demande une preuve pour chacune. Groupe 1, mandat et moyens. Vérifie sponsor, cohérence stratégique, disponibilité des Belts et possibilité effective de déployer. Groupe 2, diagnostic. Vérifie l’accès aux données, la définition du défaut, la maîtrise de certaines entrées et l’existence d’une solution encore à découvrir.
+
+Groupe 3, faisabilité. Le processus restera-t-il en place, peut-on l’améliorer sans refonte, terminer dans le délai indicatif de six mois et limiter les dépenses nouvelles ? Groupe 4, résultats. Documente le bénéfice client, le bénéfice pour l’organisation et le maintien de la qualité sur toute la chaîne. Vérifie par exemple qu’accélérer la clôture des ordres ne fait pas augmenter les réouvertures.
+
+Pour chaque ligne i, attribue un poids wᵢ de 1 à 5 selon son importance et une réponse rᵢ de 1 à 5 selon la solidité de la condition favorable, de non à oui, avec 3 pour possible. Multiplie chaque paire puis additionne les produits. Divise par la somme des poids. Le manuel convertit chaque poids en wᵢ ÷ 3. Le même facteur au numérateur et au dénominateur s’annule, donc conserve les poids entiers. Une forte dépense doit détériorer la note de faible investissement.
+
+Contrôle de la grille imprimée. En regroupant les poids initiaux des pages 135–136 par réponse de 1 à 5, on obtient 3, 13, 14, 10 et 14. La somme vaut 54. Le total pondéré vaut 3 × 1 + 13 × 2 + 14 × 3 + 10 × 4 + 14 × 5 = 181. Le quotient donne 3,35 au centième. La page 138 annonce 3,28. Les conversions des poids 3 et 2 de deux lignes y figurent comme 1,3 et 0,4 alors que 3 ÷ 3 = 1 et 2 ÷ 3 ≈ 0,67. Le classement reste inchangé.
+
+**Pour ton propre dossier, les sommes des poids par réponse de 1 à 5 valent 4, 8, 12, 8 et 4. La note justifie-t-elle directement un DMAIC ?**
+
+<details><summary>Correction</summary>
+
+Total des poids = 36. Produits cumulés = 4 + 16 + 36 + 32 + 20 = 108. Score = 108 ÷ 36 = 3. Dans cette grille, sous 2 le projet est inadapté à DMAIC, de 2 à 3 inclus il faut approfondir, au-dessus de 3 il est candidat. À 3 exactement, instruis les incertitudes. Si la conception doit changer entièrement, étudie DMADV. Ces seuils décrivent cet outil de sélection.
+
+</details>
+
+#### Portefeuille · choisir ce qui peut réellement démarrer
+
+*CSSC · Yellow + Green · CSSC ch. 10, p. 127–132 et 139–140 · Yellow et Green*
+
+Au magasin, le projet A veut réduire les ruptures et B accélérer le retour des pièces. Chacun paraît réalisable. Tous deux ont besoin de la même administratrice EAM. Sur ses 40 heures hebdomadaires, 28 restent nécessaires au service et quatre sont réservées aux incidents. Il reste 40 − 28 − 4 = 8 heures. A en demande six, B cinq. Lancer les deux créerait trois heures de surcharge par semaine. Répète le calcul pour chaque compétence rare, chaque semaine critique, puis vérifie financement et disponibilité de l’encadrement.
+
+Pour décider au niveau de l’organisation, procède en cinq temps. 1. Croise plaintes, attentes futures, rebuts, reprises et résultats financiers. 2. Décris chaque piste par le préjudice, le résultat espéré et la raison d’agir maintenant. 3. Écarte du circuit DMAIC les écarts non établis et redirige les corrections déjà connues. Une plainte isolée peut néanmoins révéler un risque grave à traiter immédiatement. 4. Fixe avant notation les critères métier, leur échelle et les contraintes éliminatoires. 5. Classe puis vérifie que la combinaison choisie tient dans les ressources disponibles.
+
+Au niveau local, un Pareto des retours peut isoler les références responsables de nombreuses reprises. Vérifie le volume traité et la gravité avant de privilégier la catégorie la plus fréquente. Si le propriétaire du flux peut agir sans affecter une autre unité, prépare un essai local. Si la solution modifie le référentiel commun, porte la décision au comité compétent.
+
+**A reçoit 5 pour l’impact, 2 pour le faible coût et 3 pour la disponibilité. B reçoit 3, 5 et 4. À poids égaux, quel projet engager si les autres critères sont satisfaits ? Et si l’impact compte trois fois ?**
+
+<details><summary>Correction</summary>
+
+Avec une note élevée toujours favorable, A totalise 5 + 2 + 3 = 10 et B totalise 3 + 5 + 4 = 12. B passe devant. En triplant l’importance de l’impact, A atteint 15 + 2 + 3 = 20 et B atteint 9 + 5 + 4 = 18. Le classement s’inverse. Documente la sensibilité et fais valider les priorités avant la décision. Même le premier du classement doit obtenir un créneau.
+
+</details>
+
+#### Écrire un constat puis une cible défendable
+
+*CSSC · Yellow + Green · CSSC ch. 7, p. 92–96*
+
+« L’équipe est lente, achetons des scanners » mélange jugement, cause et décision. Prépare une phrase qu’un lecteur extérieur peut vérifier. Où et quand l’écart a-t-il été observé ? Quelle population, quel événement, quelle référence et quel effet mesurable ? Exemple fictif, en mars au magasin Est, 48 des 400 retraits acceptés ont dépassé les 30 minutes prévues entre validation et remise, soit 12 % contre une tolérance de 5 %. Les demandeurs ont signalé 16 heures de travail perturbées. Vérifie que le seuil individuel de 30 minutes n’est pas confondu avec la durée moyenne.
+
+Une cible reprend la même définition. Ramener d’ici fin juin la proportion mensuelle au plus à 5 % sans hausse des erreurs de remise. À volume constant, 400 × 0,05 = 20 dépassements au plus, donc 28 de moins. Borne le projet de la validation à la remise. Une anomalie de facturation sans effet sur ce délai rejoint une liste distincte. Si elle bloque la remise, documente la dépendance et fais arbitrer l’extension de périmètre, ou scope creep.
+
+**Vérifie le cas p. 92 et 96. Pour 15 000 retours sur 108 000 colis, de combien le résultat dépasse-t-il 7 % ?**
+
+<details><summary>Correction</summary>
+
+15 000 ÷ 108 000 × 100 = 13,888… %, soit 13,9 % au dixième. La valeur de 13,8 % imprimée est tronquée. L’écart vaut 6,89 points de pourcentage. La référence autorise 108 000 × 0,07 = 7 560 retours, soit 7 440 de moins. Une économie annuelle de 4 × 372 000 = 1 488 000 dollars suppose quatre trimestres comparables et la disparition de tout le surcoût attribué à cet excès.
+
+</details>
 
 #### Fixer les frontières et tenir le jalon Define
 
@@ -484,6 +788,78 @@ Précise le défaut observé, son volume, la population et les limites du proces
 
 ## D07 · Rôles, équipe, RACI et planification
 
+#### Atelier Define · choisir les outils et impliquer les bonnes personnes
+
+*CSSC · Green · CSSC ch. 13, p. 171–174 · approfondissement Green*
+
+Avant les premiers ateliers, mets par écrit les règles d’accès aux données, de participation, de respect et d’escalade. Le responsable précise les contraintes impératives. L’équipe convient des créneaux compatibles avec les relèves, du canal de diffusion et des suppléants. Fais confirmer l’accord et attribue animation, suivi du temps et consignation. Termine chaque discussion par une décision ou une action attribuée.
+
+Choisis l’outil d’après la question. Qui fournit quoi et pour quel client ? Construis le SIPOC. Où le dossier passe-t-il réellement ? Marche dans le flux et dessine la carte. Quelle attente consomme le délai ? Chronomètre les étapes de la chaîne de valeur. Quand l’écart apparaît-il ? Trace la série temporelle. Quels mécanismes explorer ? Utilise les pourquoi successifs et conserve les pistes à vérifier.
+
+Sur une carte des acteurs, place le pouvoir d’intervention sur l’axe vertical et l’intérêt sur l’axe horizontal. Le sponsor puissant et très concerné participe aux arbitrages. Les achats puissants mais peu concernés reçoivent les informations nécessaires avant l’engagement. Les opérateurs intéressés et peu décisionnaires reçoivent les résultats et testent les scénarios. Le service éloigné, peu concerné et sans pouvoir direct reçoit une information légère. Revois ces positions si la solution change.
+
+**Le pilote nécessite désormais un nouveau contrat et les achats prennent la responsabilité de sa mise en place. Quelle adaptation immédiate effectuer ?**
+
+<details><summary>Correction</summary>
+
+Leur intérêt augmente alors que leur pouvoir était déjà important. Associe-les aux décisions sur les délais, les clauses de recette et les risques. Révise la carte et les jalons. Informer les achats après la sélection créerait un risque de choisir une option inexécutable.
+
+</details>
+
+#### Équipe · qui doit être là et qui décide ?
+
+*CSSC · Yellow + Green · CSSC ch. 11, p. 141–148 · Yellow et Green*
+
+Un conseil de direction choisit les priorités, demande les résultats et arbitre les moyens entre projets. Le sponsor ou champion porte un dossier devant cette instance et lève les blocages. Le responsable de processus reçoit la solution et assure le suivi quotidien. Il connaît les contraintes de gestion, mais un agent qui traite les exceptions peut mieux connaître le travail réel.
+
+Sur un projet de retours de pièces, compose le noyau permanent autour de la méthode Six Sigma, du propriétaire, d’une expertise terrain et du contrôle des coûts. Une personne peut réunir plusieurs fonctions. Prévois le technicien de nuit comme contributeur ponctuel pour observer un incident rare. Réserve un représentant des achats comme personne ressource pour accéder au contrat fournisseur. Un noyau d’environ cinq personnes avec plusieurs heures réservées chaque semaine est un repère du manuel, à ajuster aux charges réelles.
+
+Le Black Belt peut encadrer la méthode, un Green Belt prendre en charge une étude délimitée et le Master Black Belt aider sur un problème statistique difficile. Si un chef de projet gère le calendrier et les engagements, désigne qui tranche les choix méthodologiques. Avant chaque réunion, fixe l’arbitrage attendu, le temps par point et le responsable du compte rendu. Sépare animation et prise de notes. Archive les schémas dans l’espace autorisé et fais confirmer les décisions.
+
+**Le propriétaire du magasin refuse de libérer l’agent de nuit et propose de répondre à sa place. Comment préserver la qualité de l’étude ?**
+
+<details><summary>Correction</summary>
+
+Décris le risque de manquer les exceptions nocturnes. Négocie une observation courte avec remplacement ou une participation ciblée. En cas de blocage, demande au sponsor d’arbitrer la charge. Si la nuit reste inaccessible, borne le résultat aux équipes observées et signale cette limite avant tout déploiement.
+
+</details>
+
+#### Qui maîtrise le flux après le projet ?
+
+*CSSC · Yellow + Green · CSSC ch. 8, p. 104–105*
+
+Le process owner suit une sortie et sa contribution au service, même si plusieurs responsables hiérarchiques interviennent. Il vérifie la performance, fait tenir à jour la procédure, organise la formation et s’assure des moyens. Décris séparément son périmètre, ses indicateurs, ses décisions déléguées et les situations à remonter. Une personne peut rendre compte du délai sans pouvoir modifier seule le contrat du transporteur.
+
+Avant le transfert, fais-lui expliquer le tableau de bord, retrouver un dossier anormal et déclencher la réponse prévue. Attribue une date à la prochaine revue. Si le propriétaire ne dispose d’aucun accès aux données, la désignation seule ne suffit pas.
+
+**Le magasin respecte son délai de préparation mais le véhicule attend le transfert vers l’atelier. Qui intervient ?**
+
+<details><summary>Correction</summary>
+
+Le propriétaire du flux de remise examine l’interface avec les deux équipes, suit le délai de bout en bout et applique ses délégations. Si la modification du contrat dépasse son mandat, il documente l’impact et sollicite le décideur autorisé. Le chef de projet peut faciliter cette analyse pendant la transition.
+
+</details>
+
+#### Attribuer une mission et choisir son périmètre de révision
+
+*CSSC · Yellow + Green · CSSC v2, ch. 2, p. 19–22 · Body of Knowledge CSSC Yellow et Green*
+
+Un centre de maintenance doit départager une perte de pièces et des retards de livraison. Décris les conséquences pour le service, chiffre l’exposition, estime les ressources et présente les options au sponsor. Revois le classement si la demande ou le risque change. Définis ensuite les livrables et la personne qui peut accepter chacun d’eux.
+
+Le White Belt reconnaît le vocabulaire et suit les revues. Le Yellow Belt observe les gestes, relève les défauts selon une définition partagée et sait expliquer un Pareto ou la conclusion d’un test. Le Green Belt peut structurer un projet délimité, examiner la fiabilité des mesures, choisir un test adapté et former au contrôle local. Selon le projet, il fait revoir ses hypothèses par un Black Belt.
+
+Le Black Belt peut conduire une intervention complexe entre sites et guider la conception de l’analyse. Le Master Black Belt accompagne plusieurs responsables de projet, harmonise les pratiques et aide à résoudre des difficultés de méthode. Dans un cas réel, confirme les compétences, les délégations et la disponibilité. Une personne peut cumuler plusieurs rôles.
+
+La note page 22 recommande les chapitres 1 à 12 pour Yellow et 1 à 25 pour Green, y compris le chapitre 4 sur l’IA. Ce dernier ne possède pas de rubrique autonome dans la liste CSSC utilisée ici. On ne peut en déduire aucun nombre de questions. Distingue l’examen standard à livre ouvert de la voie progressive par chapitres. Les conditions d’un autre organisme ou d’une certification interne ne se transfèrent pas automatiquement.
+
+**Trois sites annoncent des taux de défaut très différents. Qui fait quoi avant de classer les sites ?**
+
+<details><summary>Correction</summary>
+
+Le Yellow vérifie des dossiers avec les opérateurs et relève les cas litigieux. Le Green organise une classification croisée des mêmes cas et mesure l’accord. Le Black examine les différences entre populations si le problème dépasse le site. Le Master peut harmoniser le référentiel commun. Le sponsor arbitre les ressources et le propriétaire du processus maintient le standard.
+
+</details>
+
 #### Faire fonctionner les réunions sans diluer les responsabilités
 
 *CSSC v2, ch. 11, pp. 142–153*
@@ -568,6 +944,24 @@ En phase de tension ou storming, sépare le désaccord technique du conflit de r
 
 ## D08 · DPU, DPO, DPMO, FTY et RTY
 
+#### Défauts, dossiers atteints et rendement réel
+
+*CSSC · Yellow + Green · CSSC ch. 6, p. 84–87 · ASQ Quality Glossary, First pass yield*
+
+Un dossier comporte quatre champs obligatoires. Sur 200 dossiers, 12 champs sont erronés dans 8 dossiers. Les défauts par unité, DPU, valent 12 ÷ 200 = 0,06. Le taux de dossiers défectueux vaut 8 ÷ 200 = 4 %. Le DPMO vaut 12 ÷ (200 × 4) × 1 000 000 = 15 000. Si un champ est facultatif pour certains dossiers, compte uniquement les occasions applicables. Une même erreur répétée sur un dossier ne doit pas créer des occasions fictives.
+
+Attention au vocabulaire du manuel. La page 86 appelle FTY le rapport entre sorties acceptées et entrées avant d’isoler la reprise pour le RTY. Dans le cours, « du premier coup » suit le sens strict de first pass yield, sans reprise. Avec 100 entrées, 5 rebuts et 5 autres unités réparées, 95 sont finalement bonnes et 90 passent directement. En exercice, écris le numérateur demandé avant de choisir la formule.
+
+Sur les trois étapes du livre, le rendement final est (95 ÷ 100) × (85 ÷ 95) × (80 ÷ 85) = 80 %. Le produit des rendements sans reprise vaut (90 ÷ 100) × (80 ÷ 95) × (65 ÷ 85) ≈ 57,96 %. Il estime le passage sans reprise. Pour une proportion exacte observée, suis les identifiants de bout en bout ou utilise à chaque étape les proportions conditionnelles parmi les unités restées sans défaut jusque-là. Les taux moyens par poste peuvent masquer les mêmes unités réparées plusieurs fois.
+
+**Page 87, sur 643 familles, 3 abandonnent et 50 dossiers restent incomplets. Parmi les autres, 45 ont nécessité un complément. Dix lettres sont erronées. Quel rendement peut-on établir ?**
+
+<details><summary>Correction</summary>
+
+En supposant les groupes de départ distincts, 643 − 3 − 50 = 590 lettres partent, dont 580 correctes, soit 580 ÷ 643 ≈ 90,20 % de sorties conformes. La première étape réussit directement pour 590 − 45 = 545 familles. Le produit des rendements locaux vaut (545 ÷ 643) × 1 × (580 ÷ 590) ≈ 83,32 %. Si les dix lettres erronées touchent uniquement des dossiers sans reprise antérieure, 535 familles passent directement. Si elles touchent uniquement les 45 repris, le total reste 545. Sans appariement, l’effectif exact est inconnu.
+
+</details>
+
 #### Relire le rendement du premier chapitre avec deux dénominateurs
 
 *CSSC v2, ch. 1, pp. 5–7*
@@ -631,6 +1025,42 @@ FTY de A = 90 %. Le rendement conditionnel de B sur ce flux est 81/90 = 90 %. Le
 </details>
 
 ## D09 · COPQ, Pareto et bénéfices financiers
+
+#### Piloter les coûts de qualité sans affaiblir les contrôles
+
+*CSSC · Yellow + Green · CSSC ch. 9, p. 120–126 · ASQ, Cost of Quality, Internal failure costs*
+
+Classe la dépense selon sa finalité et la frontière de livraison. Concevoir une règle qui empêche un doublon relève de la prévention. Vérifier la conformité d’un lot relève de l’évaluation, ou appraisal. Réparer une erreur trouvée avant remise est une défaillance interne. Traiter le retour d’un client après remise est une défaillance externe. La formulation de la page 121 sur la livraison est ambiguë. Utilise le moment de détection défini par l’ASQ pour distinguer ces deux dernières catégories.
+
+Sur un mois, la formation coûte 600 €, les contrôles 300 €, les reprises internes 20 × 15 minutes à 40 €/h et les retours 2 × 150 €. Les reprises représentent 300 minutes ÷ 60 = 5 heures, soit 200 €. Le coût de non-qualité CoPQ vaut 200 + 300 = 500 €. Le coût total CoQ vaut 600 + 300 + 500 = 1 400 €. Avec des ventes de 20 000 €, CoQ ÷ ventes = 7 %. Les fourchettes de la page 124 sont illustratives. On ne peut pas déduire un niveau sigma de ce seul rapport.
+
+Repère les coûts cachés, notamment replanification, capacité perdue et fidélité affectée. Sépare les pertes constatées des ventes hypothétiques. Une reprise déjà valorisée en heures ne crée pas une seconde dépense de salaire identique. Un gain de temps n’allège la trésorerie que si une dépense disparaît réellement. Compare à volume identique et vérifie avec la finance.
+
+**Un contrôle intégré coûte 120 € par mois et éviterait 180 € de retours mensuels. Son installation coûte 600 €. Quel délai de récupération prévoir ?**
+
+<details><summary>Correction</summary>
+
+À gains immédiats constants, 180 − 120 = 60 € nets par mois. Le délai simple est 600 ÷ 60 = 10 mois. Avec seulement 90 € de retours évités, le solde devient négatif. Vérifie le coût réel et les défauts après livraison durant le pilote. Conserve les vérifications obligatoires et assure la continuité de la détection avant de retirer une activité redondante.
+
+</details>
+
+#### Reconstruire un Pareto et contrôler la courbe
+
+*CSSC · Yellow + Green · CSSC ch. 6, p. 74–80 · ASQ, Pareto Chart, procédure, étape 9*
+
+Une centaine d’ordres sont retournés au préparateur. Attribue à chaque retour un motif principal selon une règle commune. Si tu acceptes plusieurs motifs, change le dénominateur et annonce que tu analyses les mentions. Le classement initial est un choix de mesure. Le motif dominant en nombre peut peser peu en coût ou en délai.
+
+Dans un tableur, associe à chaque étiquette de la colonne A son effectif en B. Trie les deux colonnes ensemble par effectif décroissant. Ici, 50 références manquantes, 30 erreurs de site, 15 pièces indisponibles et 5 autorisations absentes. Pour les lignes 2 à 5, écris =B2/SOMME($B$2:$B$5) en C2 et =SOMME($C$2:C2) en D2. Recopie jusqu’en ligne 5. Les signes $ fixent les bornes du total et le début du cumul. Les parts individuelles valent 50, 30, 15 et 5 %. Les cumuls valent 50, 80, 95 et 100 %.
+
+Trace les barres de B et relie les points de D sur une échelle secondaire de 0 à 100 %. La tendance suggérée p. 78 ajuste une droite ou une fonction aux barres. Elle ne donne pas les parts cumulées. Dans l’exemple p. 75–77, les trois premiers motifs représentent précisément 41 472 ÷ 50 123 ≈ 82,74 %. La règle des quelques causes dominantes sert à explorer. Il faut encore vérifier leurs mécanismes et examiner toute défaillance grave.
+
+**Les coûts par retour sont respectivement de 2, 4, 20 et 5 €. Quel problème présenter en premier si la priorité est la perte économique totale ?**
+
+<details><summary>Correction</summary>
+
+Les produits effectif × coût valent respectivement 100, 120, 300 et 25 €. Le total est de 545 €. Les pièces indisponibles représentent 300 ÷ 545 ≈ 55,05 % du coût pour 15 % du volume. Commence l’enquête par cette catégorie, puis évalue la part évitable et le prix de la solution.
+
+</details>
 
 #### Reconstruire le coût de la qualité sans compter deux fois
 
@@ -794,6 +1224,40 @@ Regroupe d’abord par affinité. Un diagramme des relations repère les influen
 
 ## D12 · PERT, chemin critique, risques et dossier de projet
 
+#### Revue de jalon · arbitrer une dépense et une échéance
+
+*CSSC · Yellow + Green · CSSC ch. 11, p. 151–153 · Yellow et Green*
+
+Au début de Measure, fixe des points internes pour valider les définitions, tester l’extraction puis rapprocher l’échantillon des dossiers sources. Le jalon avec le sponsor porte sur la décision de poursuivre. Présente la référence, les écarts, l’effet sur le calendrier et les risques. Fais consigner décision, réserves, responsable de chaque action et date de levée.
+
+Fixe avec la finance ce que couvre le budget. Une enveloppe de trésorerie limite les paiements supplémentaires. Une enveloppe en coût complet intègre aussi les moyens internes valorisés. Partage les tarifs agrégés autorisés pour protéger les informations individuelles. Compare des montants de même périmètre sur la même durée et vérifie que les engagements ne sont pas déjà inclus dans les dépenses constatées.
+
+**L’équipe dispose de 4 000 CHF de paiements supplémentaires. Elle a payé 1 800 CHF, engagé 1 000 CHF non payés et prévoit encore 900 CHF non engagés. Un expert interne consacre 20 heures valorisées 80 CHF/h sans paiement supplémentaire. Quelle décision présenter ?**
+
+<details><summary>Correction</summary>
+
+Prévision de trésorerie = 1 800 + 1 000 + 900 = 3 700 CHF. La marge est de 300 CHF. Le coût interne vaut 20 × 80 = 1 600 CHF. Le coût complet attendu atteint 5 300 CHF. La contrainte de trésorerie tient. Une enveloppe de coût complet de 4 000 CHF imposerait en revanche un arbitrage sur 1 300 CHF. Vérifie aussi que le travail de l’expert est autorisé.
+
+</details>
+
+#### Calendrier · passer des phases au chemin critique
+
+*CSSC · Yellow + Green · CSSC ch. 11, p. 148–152 · Yellow et Green · calcul arrière en complément*
+
+Un Gantt situe les tâches sur un calendrier. Dans le schéma p. 149, Define occupe les semaines 1 à 3 et Measure les semaines 2 à 6. Leurs durées de trois et cinq semaines couvrent six semaines distinctes, car deux sont communes. Préparer l’extraction pendant la rédaction de la charte peut être utile. Verrouiller le calcul d’un taux alors que la population reste contestée serait prématuré.
+
+Passe ensuite à un réseau. Dans un exemple fictif, constituer l’équipe A prend trois jours. Après A, configurer B prend six jours et rédiger le protocole C quatre. La recette D dure deux jours après B et C. En partant du temps zéro, A finit à 3, B à 3 + 6 = 9, C à 3 + 4 = 7. D attend la plus tardive des deux fins, commence à 9 et finit à 11. Le chemin A, B, D pilote la date finale.
+
+En revenant depuis la fin à 11, D doit commencer à 11 − 2 = 9. B doit commencer au plus tard à 9 − 6 = 3 et C à 9 − 4 = 5. A doit libérer les deux branches au plus tard à la première des dates 3 et 5, donc commencer à 0. La marge totale de C vaut 5 − 3 = 2 jours. La marge de A, B et D vaut zéro. Dans un réseau plus riche, raisonne toujours sur les dépendances complètes.
+
+**C prend deux jours supplémentaires. Peut-on conclure que la situation du projet est inchangée ?**
+
+<details><summary>Correction</summary>
+
+La durée finale reste 3 + max(6, 6) + 2 = 11 jours si les moyens sont disponibles. Les deux branches sont désormais critiques. Un jour de retard supplémentaire sur l’une ou l’autre repoussera la fin à 12. Mets à jour le réseau et avertis le sponsor si la marge de sécurité prévue a disparu.
+
+</details>
+
 #### Piloter calendrier, dépenses et modifications
 
 Décompose le livrable en lots vérifiables. Utilise le réseau des dépendances pour calculer les dates au plus tôt et au plus tard. Le Gantt communique le calendrier. Un jalon constate une décision sans durée propre. Vérifie ensuite les ressources, car deux tâches techniquement parallèles exigent parfois le même spécialiste.
@@ -843,6 +1307,98 @@ A finit à 3. B finit à 9 et C à 7. D commence à 9 et finit à 11. Le chemin 
 </details>
 
 ## D13 · De Shewhart à Six Sigma, choisir une méthode
+
+#### Du parcours usager au logiciel livré
+
+*CSSC · Yellow + Green · CSSC v2, ch. 3, p. 28–30 · Scrum Guide 2020, Scrum Events*
+
+En Customer Experience Management, remonte de la promesse vers les fonctions invisibles. Un usager attend une confirmation de retrait. Son témoignage oriente vers la relève du guichet. Mesure ensuite si la disponibilité du personnel formé coïncide avec les confirmations tardives. Un service support peut agir sur le parcours même sans rencontrer directement l’usager.
+
+Réunis en JumpStart les personnes qui voient les exceptions et produis en une séance des hypothèses et des solutions. Une modification de libellé réversible peut faire l’objet d’un essai limité. Changer les droits d’accès ou supprimer une preuve obligatoire exige des validations distinctes. Tranche selon la conséquence d’une erreur et la possibilité de retour en arrière.
+
+Le chapitre décrit préparation, développement itératif et mise en service. Pour employer Scrum avec précision, distingue le Sprint du projet entier. Le Scrum Guide limite le Sprint à un mois ou moins. À la planification, organise le travail vers un objectif. Les développeurs inspectent leur progression au Daily Scrum de quinze minutes. Un incrément utilisable doit satisfaire la Definition of Done. La revue examine le produit avec les parties prenantes. La rétrospective porte sur la manière de travailler. Ces événements peuvent se répéter pendant des mois.
+
+**L’équipe décide de vérifier la qualité seulement après le dernier Sprint. Quel risque et quelle correction ?**
+
+<details><summary>Correction</summary>
+
+Une exigence essentielle manquante pourrait rendre chaque incrément inutilisable. Intègre les contrôles nécessaires à la définition de travail terminé et vérifie-les au fil du développement. Garde les décisions de déploiement qui relèvent du responsable autorisé.
+
+</details>
+
+#### Explorer les neuf cases de Rummler-Brache
+
+*CSSC · Yellow + Green · CSSC v2, ch. 3, p. 26–28*
+
+Trace trois colonnes sur papier. La première demande quel résultat est visé (goals), la deuxième si la conception le permet (design), la troisième comment il est piloté (management). Reprends ces questions pour trois niveaux. Tu obtiens neuf angles pour examiner le même retard.
+
+Au niveau de l’organisation, compare l’objectif de disponibilité à la politique d’achat, vérifie la répartition des responsabilités entre sites et cherche qui arbitre les conflits de budget. Au niveau du processus, précise le délai promis, suis les interfaces du bon de commande à la livraison et identifie le propriétaire chargé des écarts. Au niveau de l’exécutant, vérifie ce qu’on lui demande, ses accès et sa formation, puis les conséquences de ses choix et les retours qu’il reçoit.
+
+Organise l’intervention en six temps. Obtiens l’engagement sur la priorité, délimite le chantier et son équipe, analyse le problème et conçois une réponse, mets-la à l’essai sur le terrain, surveille les effets, puis transfère la responsabilité à l’équipe permanente. Conserve une mesure du résultat à chaque transition.
+
+**L’acheteur est récompensé pour les remises par volume. Le magasin est pénalisé pour le surstock. Tous deux suivent les règles. Où agir ?**
+
+<details><summary>Correction</summary>
+
+Commence par le pilotage des objectifs entre fonctions et la manière dont ces objectifs deviennent des incitations individuelles. Définis ensemble le coût complet et le niveau de service. Vérifie ensuite si la taille des commandes et les délais du fournisseur permettent réellement la nouvelle cible. Une formation de magasinier seule laisserait les incitations intactes.
+
+</details>
+
+#### Choisir entre progrès local, qualité totale et refonte
+
+*CSSC · Yellow + Green · CSSC v2, ch. 3, p. 23–26*
+
+Une facture de fournisseur traverse trois services avant paiement. Suis un dossier jusqu’au règlement. Si deux services contrôlent le même champ sans raison distincte, un essai Lean de suppression du doublon peut raccourcir le flux. Le Kaizen rend l’amélioration quotidienne en invitant les équipes à proposer, essayer et surveiller ces petites adaptations.
+
+Si chacun masque ses propres erreurs pour tenir un quota, examine la qualité totale (Total Quality Management, TQM). Les huit éléments cités par le CSSC deviennent ici des décisions. L’éthique exige de signaler l’écart. L’intégrité protège le relevé original. La confiance rend possible le signalement. Formation et travail collectif permettent de le résoudre. Les dirigeants alignent les objectifs, communiquent la décision et reconnaissent les personnes qui ont empêché la récidive. Délègue des actions précises et vérifie le délai de bout en bout avec le taux de paiements erronés.
+
+Si l’architecture oblige trois systèmes incompatibles à recopier chaque facture, le Business Process Reengineering (BPR) pose une question plus radicale. Comment concevoir ce flux aujourd’hui ? Cartographie les dépendances, reconstruis le processus autour d’un dossier de référence et valide les contrôles avec les métiers. Teste les règles en environnement isolé, puis les interfaces, les exceptions et la reprise sur incident. Prépare un pilote limité, un déploiement par vagues et le transfert au support courant. Le coût et le risque de transition peuvent excéder le bénéfice.
+
+**Le directeur veut acheter un nouveau logiciel car les dossiers attendent deux jours une signature hebdomadaire. Quel essai précède la refonte ?**
+
+<details><summary>Correction</summary>
+
+Vérifie si l’attente dépend réellement de la fréquence des signatures. Teste une revue plus fréquente avec les mêmes délégations et contrôles. Compare délais, erreurs et temps passé. Si une contrainte technique empêche le nouveau rythme, chiffre alors la valeur d’une refonte.
+
+</details>
+
+#### De Motorola à GE, ce qui change dans les décisions
+
+*CSSC · Yellow + Green · CSSC v2, ch. 2, p. 16–19 · récit historique du manuel*
+
+Chez Motorola, le défi de qualité porté par Bob Galvin et les travaux de Bill Smith et Mikel Harry illustrent une approche partagée entre fabrication, ingénierie et services. Avant de comparer des processus, définis la même occasion de défaut. Passer de 2 défauts pour 1 000 à 2 000 par million multiplie le numérateur et le dénominateur par 1 000. L’affichage change, la précision de l’échantillon reste identique. Pour observer des événements rares, il faut aussi assez d’occasions pertinentes.
+
+Le manuel associe ABB à l’intégration des conséquences économiques dans le choix des projets, AlliedSignal à la formation des décideurs sous Larry Bossidy, puis GE à la mobilisation par Jack Welch des formations et incitations. Transpose ces trois leviers à la maintenance. Estime le coût réellement évitable des reprises, apprends au comité à vérifier les dénominateurs et fais suivre les récidives en même temps que la vitesse de clôture. Sinon une prime sur la vitesse peut encourager une clôture prématurée.
+
+La diffusion rapide de la méthode a entretenu des attentes contradictoires. Le jugement métier propose des mécanismes à tester. Le coût d’adoption comprend la formation, le temps libéré et le maintien des contrôles. Un conflit d’autorité exige un arbitrage même si les données montrent où le travail est bloqué. Les économies historiques rapportées par des entreprises ne constituent pas une prévision locale.
+
+**Un service passe de 20 reprises sur 1 000 à 18 sur 900. Le directeur annonce 10 % d’amélioration. Quelle conclusion présenter ?**
+
+<details><summary>Correction</summary>
+
+Le volume de reprises baisse de (20 − 18) / 20 = 10 %. Les taux restent à 20 / 1 000 = 18 / 900 = 2 %, soit 20 000 par million à une possibilité par dossier. Vérifie aussi que les missions et les règles de déclaration restent comparables avant d’attribuer un gain au projet.
+
+</details>
+
+#### Des courbes de Gauss à la qualité intégrée chez Toyota
+
+*CSSC · Yellow + Green · CSSC v2, ch. 2, p. 12–16 · NIST §6.3.1 · Deming Institute, PDSA and PDCA · Toyota, Toyota Production System*
+
+Une courbe en cloche place au centre la moyenne μ et exprime les écarts en unités d’écart type σ. Sur l’axe standardisé, z = (x − μ) / σ. Pour une durée de 16 min, un centre de 10 min et un écart type de 2 min, z vaut (16 − 10) / 2 = 3. La surface entre deux bornes représente une probabilité sous le modèle. Vérifie la distribution avant de l’utiliser, car des délais avec une longue queue à droite peuvent être très asymétriques.
+
+Shewhart ajoute une question décisive au contrôle statistique des procédés (SPC). Quand l’écart survient-il ? Une carte conserve l’ordre temporel et confronte une statistique à sa variation attendue. Une limite à trois écarts types de la statistique sert à détecter des signaux. Elle ne constitue ni une spécification client ni une règle pour déclarer un processus « trois sigma » insuffisant. Un signal déclenche une enquête. Une variation habituelle demande souvent d’agir sur le système entier.
+
+Le livre illustre le PDCA. Prévois une baisse des erreurs après modification du formulaire (Plan), essaie sur une équipe (Do), compare erreurs et temps de saisie (Check), puis adapte ou généralise sous contrôle (Act). Nuance historique utile pour le métier, le Deming Institute précise que Deming privilégiait PDSA. Study confronte une prédiction aux faits et révise l’explication du mécanisme.
+
+Chez Toyota, le juste-à-temps synchronise besoin et fourniture. Le jidoka détecte l’anomalie, arrête la progression du défaut et appelle une intervention. Toyota rattache ces racines au métier automatique de Sakichi Toyoda et au juste-à-temps de Kiichiro Toyoda. Eiji Toyoda et Taiichi Ohno figurent dans le récit du CSSC sur le déploiement. Au magasin, un bac vidé autorise le remplacement et une référence incompatible bloque la transaction pour examen.
+
+**Un écran vérifie les identifiants uniquement à la fin de la semaine. Est-ce du jidoka ?**
+
+<details><summary>Correction</summary>
+
+Le bilan périodique informe mais laisse passer l’erreur. Identifie la première étape où elle est détectable, empêche la transmission du dossier erroné, informe le responsable et organise une reprise contrôlée. Vérifie aussi les blocages injustifiés pour éviter de créer une autre file.
+
+</details>
 
 #### Scrum, CEM et JumpStart face à un même incident
 
@@ -913,6 +1469,42 @@ Business Process Reengineering. Reconcevoir l’enchaînement global des activit
 </details>
 
 ## D14 · IA et amélioration continue, de la suggestion à la preuve
+
+#### Adapter l’analyse à cinq fonctions de l’organisation
+
+*CSSC · Yellow + Green · CSSC v2, ch. 4, p. 38–46*
+
+En production, compare les signaux antérieurs à une panne aux mêmes signaux sur machine saine à charge comparable. Une alerte avant franchissement des limites de contrôle motive une enquête sur le capteur et les conditions du procédé. Une interaction présumée entre matière et réglage demande un essai encadré. En informatique, rapproche les changements de configuration et incidents, groupe les tickets récurrents, puis teste une prévision de charge sur une période future avant d’acheter de la capacité.
+
+Dans un hôpital fictif, étudie les files administratives, les étapes de validation et les motifs de dossiers retournés avec des données autorisées et agrégées. Distingue un changement de codification d’une variation du délai réel. En ressources humaines, étudie les étapes du recrutement, les différences de charge et la cohérence des critères d’évaluation à un niveau d’agrégation protégeant les personnes. Une corrélation entre service et absence ne permet aucune attribution de faute individuelle.
+
+En relation client, regroupe les retours par canal, déduplique les messages et recherche aussi les incidents graves peu fréquents. Pour étudier les abandons ou l’effet d’une campagne, compare les populations et la saison. Demande à l’outil de présenter les volumes, les exceptions et les hypothèses concurrentes avec des références vérifiables aux cas autorisés.
+
+**Après une campagne, le taux de conversion augmente et la clientèle change. Comment distinguer un changement de clientèle d’un effet du message ?**
+
+<details><summary>Correction</summary>
+
+Compare les taux dans chaque segment à période comparable, puis recalcule les résultats en gardant la même pondération des segments. Si l’écart disparaît, le mélange des segments suffit à expliquer le résultat agrégé observé. Un essai avec attribution aléatoire du message, lorsqu’il est possible, renforce l’interprétation causale.
+
+</details>
+
+#### Autoriser, limiter ou écarter un modèle prédictif
+
+*CSSC · Yellow + Green · CSSC v2, ch. 4, p. 32–38 et 44–50 · lecture recommandée aux deux niveaux p. 22*
+
+Un calcul automatisé applique une règle connue. Un classifieur apprend à reconnaître des catégories définies. Un regroupement (clustering) crée des familles à interpréter. Une prévision estime une valeur future. Une détection d’anomalie signale une observation inhabituelle, parfois légitime. Demande à quelle décision servira chaque sortie et ce qu’un simple tableau apporterait déjà.
+
+Avant le pilote, délimite le flux, confirme la stabilité des définitions et compare la performance au traitement existant. Sur des ordres de travail fictifs, sépare les périodes de développement et de test. N’utilise que les champs disponibles à la date de la prédiction. Le motif renseigné à la clôture donnerait une information impossible à connaître à l’ouverture. Compare les erreurs par service et par période et examine les dossiers manquants. Un historique où seules les urgences déclarées ont été revues sous-représente les urgences ignorées.
+
+Précise l’usage autorisé, la minimisation des données, le responsable, la justification accessible, la règle d’escalade et le retour au fonctionnement manuel. Un Yellow peut signaler une incohérence, le Green tester la robustesse, le Black intégrer la preuve au projet et le Master harmoniser les contrôles. Le White doit reconnaître la nécessité de vérifier. Si les informations sont trop pauvres, le besoin flou, la décision très sensible ou le responsable absent, suspends l’essai. Préserve la possibilité de contester une recommandation.
+
+**Un résumé automatique économise 4 minutes par dossier sur 100 dossiers. Chaque résumé demande 3 minutes de contrôle et 20 dossiers exigent 8 minutes de correction en plus. Quel bilan ?**
+
+<details><summary>Correction</summary>
+
+Temps évité = 4 × 100 = 400 min. Temps ajouté = 3 × 100 + 8 × 20 = 460 min. Le flux consomme 60 min de plus. Si les erreurs ou le risque diminuent, chiffre ce bénéfice séparément. Sinon le contrôle supplémentaire constitue du surtraitement.
+
+</details>
 
 #### Décider où l’IA apporte une aide mesurable dans DMAIC
 
@@ -1028,6 +1620,40 @@ Taux OTIF. Compter l’intersection des livraisons complètes et ponctuelles au 
 
 ## M01 · Plan de collecte et définition opérationnelle
 
+#### Constituer une population et prélever sans masquer la nuit
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 181–182, 185–186 et 191–193 · B161 et B166*
+
+Pour estimer la part des demandes prises en charge en moins de deux heures, définis la cohorte par date de réception. Unité de compte, une demande admissible, même si trois ordres de travail lui sont liés. Consigne l’identifiant, l’horodatage initial, le premier événement de prise en charge, le fuseau, le canal et le statut. Fixe une date d’extraction qui laisse au moins deux heures de recul. Une demande encore sans réponse après deux heures est un échec si le journal est complet. Une panne de journalisation crée un cas indéterminé.
+
+Teste d’abord la définition avec deux lecteurs sur les mêmes dossiers. Compare ensuite l’export avec le journal d’origine, recherche les doublons, les heures inversées, les décimales décalées et les périodes absentes. Conserve valeur brute, correction, motif et auteur. Un recensement de tous les dossiers du logiciel garde un biais si une équipe utilise encore un registre papier.
+
+Un tirage aléatoire simple sans remise donne à chaque ensemble de n dossiers la même chance. Pour garantir une représentation de nuit, sépare les populations jour et nuit puis tire dans chacune. Le prélèvement régulier décrit p. 192 sous le terme sequential sampling est un sondage systématique. Tire le départ au hasard, puis vérifie qu’un cycle de cinq pièces ne coïncide pas avec un pas de cinq. En statistique, un plan séquentiel peut aussi désigner une décision de poursuivre ou d’arrêter à mesure que les observations arrivent. Un choix par commodité ou à dire d’expert aide à explorer un mécanisme, sans fournir à lui seul une estimation représentative.
+
+**Sur 800 demandes de jour et 200 de nuit, tu tires 50 dans chaque groupe. On observe respectivement 5 et 15 retards. Quel taux estimer pour l’ensemble ?**
+
+<details><summary>Correction</summary>
+
+Les taux sont 5/50 = 10 % et 15/50 = 30 %. Les poids réels valent 800/1 000 = 0,8 et 200/1 000 = 0,2. L’estimation est 0,8 × 10 % + 0,2 × 30 % = 14 %. Le calcul 20/100 = 20 % décrit l’échantillon qui surreprésente la nuit.
+
+</details>
+
+#### Transformer les traces d’un processus en mesures
+
+*CSSC · Yellow + Green · CSSC ch. 8, p. 105*
+
+Une file d’ordres existe même si elle n’est pas enregistrée. Pour étudier son attente, conserve l’identifiant de l’ordre, celui du passage, l’heure d’arrivée dans la file et le début du travail. Une réaffectation peut créer un second passage. Compte les passages pour la charge et les ordres distincts pour le service rendu. Vérifie par observation qu’un changement de statut correspond bien à l’événement prévu.
+
+Reconstitue le solde de la file à partir des entrées, sorties et transferts, avec une même heure de coupure et une même unité. Confronte ce solde à l’état observé. Une différence peut provenir d’un transfert oublié ou d’un décalage d’horloge. Les dossiers encore ouverts ont déjà accumulé une attente minimale.
+
+**La file contient 12 passages au début, reçoit 30 entrées, en envoie 25 au traitement et transfère 4 autres passages ailleurs. Une capture en indique 15 à la fin. Que vérifier ?**
+
+<details><summary>Correction</summary>
+
+Le solde attendu est 12 + 30 − 25 − 4 = 13. L’écart de deux impose de vérifier les retours, les horodatages et les règles de comptage avant d’interpréter une tendance. Un écart net de deux peut cacher plusieurs erreurs qui se compensent.
+
+</details>
+
 #### Constituer une série chronologique avant les cartes de contrôle
 
 *CSSC v2, ch. 14, pp. 181–199*
@@ -1091,6 +1717,24 @@ Les dossiers encore ouverts, souvent les plus longs, disparaissent de l’analys
 </details>
 
 ## M02 · Types de données, échelles et graphiques
+
+#### Le pourcentage conserve les contraintes du comptage
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 181–184 · B162 et B163*
+
+Pose deux questions distinctes. Quelles valeurs peut prendre la variable ? Quelles opérations ont du sens ? Une durée sous-jacente est continue même si le logiciel l’arrondit. Le nombre de reprises est quantitatif discret. Une décision accepté ou refusé est binaire. Sur 20 contrôles, le taux de refus avance par pas de 1/20 = 5 points. Écrire un pourcentage ne suffit donc pas à créer une variable continue, contrairement à une lecture trop large de la p. 182.
+
+Un code de dépôt est nominal. Compare les effectifs et repère la catégorie la plus fréquente. La priorité basse, moyenne ou haute est ordinale. On peut ordonner les observations et identifier une catégorie médiane, mais aucun écart constant n’est garanti. Sur une échelle d’intervalle, par exemple en degrés Celsius, soustraire a du sens. Sur une échelle de rapport comme le temps écoulé, zéro indique une durée nulle et 20 minutes représentent deux fois 10 minutes.
+
+Conserve la mesure numérique et la règle de classement quand elles sont disponibles. La mesure permet de recalculer la conformité après un changement de seuil. La décision seule ne rend pas la mesure d’origine. Pour comparer des catégories utilise des barres, pour la forme des durées un histogramme et pour une dérive une série chronologique.
+
+**Un atelier enregistre le numéro de machine, une note de priorité de 1 à 4 et un nombre de pannes. Peut-on dire que 4 vaut deux fois 2 dans chaque colonne ?**
+
+<details><summary>Correction</summary>
+
+Seul le nombre de pannes justifie ce rapport pour des nombres d’événements. Compare aussi l’exposition avant de parler de fréquence. La machine 4 est une étiquette et la priorité 4 est une position dans un ordre défini localement.
+
+</details>
 
 #### Construire le bon graphique à partir d’une même table
 
@@ -1161,6 +1805,26 @@ Dans un diagramme tiges et feuilles, la tige 1 reçoit les feuilles 1, 2, 2, 8 e
 </details>
 
 ## M03 · Moyenne, médiane, variance et écart-type
+
+#### Lire une dispersion sans perdre de vue la cible
+
+*CSSC · Yellow + Green · CSSC ch. 6, p. 67–74 · NIST/SEMATECH §1.3.5.6, Measures of Scale*
+
+Le magasin annonce un délai de préparation de 10 minutes. Deux séries ont cette moyenne. La première vaut 10, 10, 10 minutes et la seconde 4, 10, 16. Une ligne verticale placée à la moyenne sur un graphique des durées traverse un premier groupe très serré et un second groupe étalé. Si la promesse est de livrer en huit minutes maximum, la première équipe rate pourtant toutes ses commandes. Il faut examiner ensemble le centrage, la dispersion et les exigences.
+
+Pour la seconde série, calcule la moyenne (4 + 10 + 16) ÷ 3 = 10. Les écarts signés −6, 0, +6 s’annulent. Les carrés 36, 0, 36 donnent une somme de 72 min². Si ces trois retraits forment toute la population étudiée, la variance σ² vaut 72 ÷ 3 = 24 min². La racine carrée ramène aux minutes, σ ≈ 4,899 min.
+
+Si ces observations représentent un échantillon de retraits indépendants issus du même processus, la moyenne x̄ est estimée. Deux écarts déterminent le troisième puisque leur somme vaut zéro. On dispose donc de n − 1 degrés de liberté. La variance corrigée s² = 72 ÷ (3 − 1) = 36 min² donne s = 6 min. C’est la variance qui bénéficie de la correction de biais. L’écart type reste sensible aux extrêmes. Une série complète de relevés erronés reste biaisée.
+
+Avec Excel en anglais, entrer les valeurs en A1:A3 puis comparer =STDEV.S(A1:A3) et =STDEV.P(A1:A3). L’ancienne fonction STDEV citée p. 73 correspond à l’échantillon. Contrôle du manuel p. 69–72, avec 1 496,4 pour somme des carrés et 15 notes, les arrondis au millième donnent 9,988 pour σ et 10,339 pour s. Pour les neuf durées p. 72, s ≈ 0,720 min. Conserver les décimales jusqu’au résultat.
+
+**Un affichage ajoute systématiquement deux minutes aux durées 4, 10 et 16. Quelles statistiques changent ?**
+
+<details><summary>Correction</summary>
+
+La série devient 6, 12, 18. Sa moyenne passe à 12. Les écarts autour de 12 restent −6, 0 et +6. Les deux écarts types sont donc inchangés. Un tel biais peut faire changer la décision de conformité sans alerter sur la dispersion.
+
+</details>
 
 #### Calculer la dispersion avec des données brutes
 
@@ -1310,6 +1974,22 @@ Le plan surreprésente la nuit pour gagner en précision locale. Pondère les ta
 
 ## M06 · Fishbone, 5 Whys et matrice X-Y
 
+#### Animer les cinq pourquoi sans inventer la cause
+
+*CSSC · Yellow + Green · CSSC ch. 7, p. 89–92*
+
+Réunis un opérateur, le gestionnaire des données et la personne qui reçoit le travail. Affiche un écart délimité. Un ordre arrive sans identifiant de pièce. Pourquoi ? Le formulaire l’a accepté. Pourquoi ? La règle vérifie uniquement les ordres créés au bureau. Pourquoi ? Les imports mobiles utilisent un autre chemin. Pourquoi ? Le scénario mobile manque dans les tests de réception. À chaque réponse, inscris la preuve attendue, par exemple une trace de validation, une règle de configuration ou un cas de test.
+
+Utilise les 5 Whys pour explorer rapidement un flux connu. Une réponse incertaine devient une hypothèse attribuée à un enquêteur. Si deux explications tiennent, ouvre deux branches. Pour des mécanismes multiples ou des conséquences graves, complète avec une analyse structurée des causes et des contrôles. Le nombre cinq ne fixe ni le terme de l’enquête ni le niveau de preuve.
+
+**Un dossier créé au bureau présente la même anomalie. Quelle suite donner à l’atelier ?**
+
+<details><summary>Correction</summary>
+
+Le chemin mobile ne suffit pas à expliquer tous les cas. Vérifie si l’identifiant peut disparaître après la saisie lors d’une synchronisation. Compare l’enregistrement initial et le dernier état. N’engage une correction générale qu’après avoir relié chaque famille de cas à son mécanisme.
+
+</details>
+
 #### Passer d’une cause plausible à une hypothèse réfutable
 
 Le diagramme d’Ishikawa organise les hypothèses. Les cinq pourquoi explorent une chaîne particulière. Changer de branche lorsqu’une explication concurrente reste plausible. Distingue cause d’apparition et cause de non-détection. Pour chaque hypothèse, écris ce que tu devrais observer si elle était vraie et quel résultat la rendrait moins crédible.
@@ -1360,6 +2040,24 @@ L’arête de poisson organise les hypothèses par famille. La matrice les hiér
 
 ## M07 · FMEA : analyse des défaillances et priorités
 
+#### Réévaluer une AMDEC après action
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 178–181 · B160*
+
+Un ordre de travail destiné au banc B est affecté au banc A. La mauvaise affectation est le mode de défaillance. Le retard de remise à disposition est son effet. La proximité des libellés est une cause possible. Séparer ces trois éléments évite de proposer une formation quand le mécanisme vient de l’interface.
+
+Construis une ligne par combinaison pertinente de mode, effet et cause. Inscris la tâche, les contrôles réellement utilisés et les justifications des cotations. Dans la convention CSSC, une détection difficile reçoit une note D élevée. Le nombre de priorité RPN est le produit de la gravité S, de l’occurrence O et de D. Les deux exemples p. 180 donnent 8 × 10 × 7 = 560 et 9 × 1 × 2 = 18. Le deuxième effet reste plus grave. Vérifie séparément les contraintes impératives.
+
+Pour chaque action, précise le responsable, la date, la preuve de mise en service et la manière de tester l’effet. Conserve les trois anciennes notes et les trois nouvelles, y compris O, même si la liste des colonnes p. 179 ne répète pas ce champ. Un contrôle qui repère mieux une erreur déjà commise change d’abord D. Une modification qui empêche sa survenue peut agir sur O. Vérifie qu’elle ne crée pas une autre erreur.
+
+**La cotation initiale vaut S = 8, O = 4 et D = 6. Un contrôle indépendant justifie D = 2. La gravité a-t-elle diminué de deux tiers ?**
+
+<details><summary>Correction</summary>
+
+Avant, 8 × 4 × 6 = 192. Après, 8 × 4 × 2 = 64. L’indice baisse de 128, soit 128 ÷ 192 = 2/3. S reste à 8. Ces notes sont ordinales. La réduction de l’indice ne quantifie ni la baisse du dommage ni une probabilité.
+
+</details>
+
 #### Choisir entre AMDEC de conception et de processus
 
 La DFMEA part de la fonction du produit et de ses interfaces. La PFMEA part de l’étape de fabrication ou de service. Un tag illisible à cause de sa conception et un tag mal apposé peuvent produire le même effet mais exigent des actions différentes. Décris fonction, mode de défaillance, effet, cause et contrôles actuels.
@@ -1408,6 +2106,24 @@ La DFMEA étudie la conception, ici l’ambiguïté des identifiants affichés. 
 
 ## M08 · MSA : biais, précision, linéarité et stabilité
 
+#### Déterminer dans quel sens corriger une lecture
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 184–187 · NIST/SEMATECH §2.4 · B164*
+
+Sépare la résolution de l’affichage, la fréquence d’acquisition et la justesse. Pour un intervalle de tolérance total de 5 mm, le repère du dixième donne 5 ÷ 10 = 0,5 mm par graduation. Il ne garantit pas une erreur inférieure à 0,5 mm. Même un appareil précis manque une excursion de deux minutes si les relevés ne la recouvrent jamais.
+
+Répète les mesures de références connues en bas, au centre et en haut de la plage. À chaque niveau calcule le biais moyen, lecture moyenne moins référence. Si le biais varie avec la référence, examine la linéarité. Si la même référence dérive au fil des jours, étudie la stabilité. Isole aussi les effets de montage, d’environnement et d’opérateur. Une erreur de méthode systématique peut biaiser toute la série.
+
+À la page 187, le manuel calcule 8,5 − 0,25 × (8,5 − 5) = 7,625 kg. Ce résultat suppose une correction exprimée en fonction de la lecture. Si au contraire le certificat définit la lecture L selon la masse vraie m, L = 5 + 1,25 × (m − 5), il faut inverser cette relation. Soustrais 5, divise par 1,25 et ajoute 5. Pour L = 8,5 kg, m = 5 + 3,5/1,25 = 7,8 kg. Les coefficients portent sur des grandeurs différentes.
+
+**Comment choisir entre ces deux corrections si le document ne précise pas l’abscisse de la courbe ?**
+
+<details><summary>Correction</summary>
+
+Ne choisis pas le résultat le plus favorable. Retrouve les couples référence et lecture, les unités, la plage et l’incertitude. Vérifie la formule sur un étalon indépendant. Si la fonction reste ambiguë, suspends son usage pour les décisions concernées.
+
+</details>
+
 #### Séparer biais, linéarité et stabilité
 
 Le biais est la différence entre la moyenne de lectures et une référence admise. La précision décrit leur dispersion. La linéarité en MSA étudie l’évolution du biais dans la plage de mesure. La stabilité examine son évolution dans le temps. Une seule série au milieu de la plage ne permet pas de trancher ces quatre questions.
@@ -1455,6 +2171,24 @@ Les biais sont +1, +3 et +5. Une correction de trois laisserait −2, 0 et +2. L
 </details>
 
 ## M09 · Gage R&R variable et accord attribut
+
+#### Reproduire un classement ou reconnaître la bonne classe ?
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 187–191 · NIST/SEMATECH §2.4 · B165*
+
+Pour des attributs, choisis des cas représentatifs avec des cas frontières et une référence établie indépendamment. Masque les identifiants reconnaissables et l’avis des autres lecteurs. Fais examiner les mêmes pièces à chaque personne au moins deux fois dans un ordre renouvelé. Mesure séparément la répétabilité de chaque personne, l’accord entre personnes et l’accord avec la référence. Décompose les acceptations erronées et les rejets erronés si leurs conséquences diffèrent.
+
+Dans la table p. 189, cinq pièces sur dix ont quatre décisions identiques. Les lecteurs se répètent sur 9/10 et 8/10 pièces. Pour avoir deux décisions correctes sur une même pièce, ils réussissent sur 8/10 et 7/10 pièces. En comptant chaque jugement séparément, ils obtiennent 17/20 et 16/20. Les dénominateurs expliquent la différence. Les dix pièces servent à comprendre le calcul, sans garantir une précision suffisante.
+
+Pour des mesures continues, croise pièces, opérateurs et répétitions lorsque chaque pièce reste mesurable. L’analyse de variance aide à séparer les composantes. La contribution compare les variances, la variation d’étude compare les écarts types, le pourcentage de tolérance compare une largeur de dispersion à l’intervalle spécifié. Le nombre de catégories distinctes indique le pouvoir de discrimination. Les plages p. 190 ont des bornes qui se chevauchent. Documente la règle applicable avant de classer un cas limite.
+
+**Un lecteur classe toujours une pièce défectueuse comme conforme. Quel indicateur peut rester excellent ?**
+
+<details><summary>Correction</summary>
+
+Sa répétabilité peut atteindre 100 % sur cette pièce alors que son accord avec la référence est nul. Revois les exemples limites et la méthode avec le lecteur, puis refais une étude en aveugle sur des pièces inédites.
+
+</details>
 
 #### Pourquoi séparer la variation des pièces de celle des mesures ?
 
@@ -1581,6 +2315,24 @@ Cp = 20/12 = 1,67. Le côté supérieur limite Cpk à 4/6 = 0,67. Pp = 20/24 = 0
 </details>
 
 ## M11 · Baseline, capabilité attribut et incertitude
+
+#### Tracer une référence qui résiste à un changement de volume
+
+*CSSC · Green · CSSC Green v2.0, ch. 14, p. 193–199 · B167 et B168*
+
+Un atelier compare les retours des pièces remises en circulation. Définis la cohorte par mois de remise, la fenêtre de suivi et la règle de comptage des retours multiples. Attends que chaque cohorte ait le même recul. Sinon, le mois le plus récent semble meilleur parce que les retours ont eu moins de temps pour apparaître.
+
+Dans un tableur, mets les mois en A, le nombre de pièces revenues en B, le nombre de pièces admissibles en C. En D2, calcule =B2/C2 si C2 est positif et applique un format pourcentage. Une période sans exposition reste sans taux. Pour un taux par cent en format numérique, emploie plutôt =100*B2/C2. En E2, saisis =MEDIANE($D$2:$D$13) dans une interface française et recopie. Trace D et E selon A. Cette deuxième série garde la ligne médiane à la bonne hauteur lorsque les données changent.
+
+En reconstituant les douze taux p. 195–196, les valeurs centrales triées sont 6,89655 et 7,03704 pour cent. Leur demi-somme vaut environ 6,96679. Cette ligne aide à lire les changements de niveau ou les cycles. Elle ne constitue ni une limite statistique ni une cible contractuelle. Une proportion globale pondère les mois selon leur volume, la médiane des mois les traite à égalité.
+
+**La première cohorte compte 6 retours sur 100 et la suivante 8 sur 200. Le sponsor demande de passer à Analyze. Quel dossier présenter ?**
+
+<details><summary>Correction</summary>
+
+Les retours augmentent en valeur absolue mais le taux passe de 6 % à 4 %. Le taux groupé vaut 14 ÷ 300 = 4,67 % environ. Deux points ne prouvent aucune tendance. Présente la définition, les cohortes et exclusions, la fiabilité des relevés, les variations observées, les limites de l’échantillon et le niveau sigma si les opportunités sont définies. Demande une décision explicite et complète la mesure si les comparaisons restent fragiles.
+
+</details>
 
 #### Maintenir une référence exploitable après le projet
 
@@ -2705,6 +3457,24 @@ A obtient 2,8 et B 4,2. Pour un poids w sur la facilité, A = 2+2w et B = 5−2w
 </details>
 
 ## I02 · Kaizen, flux tiré, Kanban et réduction du WIP
+
+#### Juste-à-temps et qualité du réapprovisionnement
+
+*CSSC · Yellow + Green · CSSC v2, ch. 5, p. 65–66 et p. 52–56*
+
+Le client peut être le poste suivant. Si celui-ci accepte une pièce par minute et que la demande le justifie, produire deux pièces par minute augmente l’encours. Une boucle tirée autorise le remplacement de ce qui a été consommé. La prévision sert à préparer la capacité et les réserves. La consommation réelle peut ensuite déclencher chaque ordre.
+
+Pour des documents personnalisés rarement demandés, produire à la commande évite l’obsolescence si le délai est acceptable. Pour une pièce critique avec un délai variable, mesure la demande pendant le délai et prévois un tampon validé. Réduis d’abord les retards, la fréquence des défauts et les incertitudes du fournisseur. Un faible encours peut amplifier les effets d’une livraison non conforme.
+
+Combine les démarches. En Measure, relève file, défauts et ruptures sur la même période. En Analyze, distingue les lots lancés trop tôt des retours pour erreur. En Improve, teste la taille de lot et la prévention du défaut. En Control, surveille simultanément délai, conformité et disponibilité. Un allègement du stock qui augmente les indisponibilités mérite une révision.
+
+**Un atelier consomme 6 pièces par jour. Le délai habituel est de 3 jours mais il atteint parfois 5 jours. Que couvre un stock disponible de 20 pièces juste après commande, sans autre réception ?**
+
+<details><summary>Correction</summary>
+
+À consommation constante, le besoin habituel vaut 6 × 3 = 18 pièces. Il en reste 2. Si la livraison exige 5 jours, il faut 6 × 5 = 30 pièces, soit un déficit de 10. C’est un test de scénario. Pour dimensionner le stock de sécurité, examine la distribution des délais et de la demande, le coût de rupture et l’objectif de service.
+
+</details>
 
 #### Conduire un Kaizen sans déplacer la file
 
@@ -4216,18 +4986,18 @@ Portfolio : charte, SIPOC, données synthétiques ou autorisées, mesure, analys
 
 - CSSC · Ch. 1 · p. 1 · Y+G · Principes et résultats → D01, M13, D08
 - CSSC · Ch. 2 · p. 12 · Y+G · Origines, acteurs et fonctions → D13, D07
-- CSSC · Ch. 3 · p. 23 · Y+G · Autres démarches qualité → D13
-- CSSC · Ch. 4 · p. 32 · Manuel · IA et décision humaine → D14
+- CSSC · Ch. 3 · p. 23 · Y+G · Autres démarches qualité → D13, D01
+- CSSC · Ch. 4 · p. 32 · Y+G (lecture p. 22) · IA et décision humaine → D14
 - CSSC · Ch. 5 · p. 51 · Y+G · Flux et gaspillages → D02, D03, I02
 - CSSC · Ch. 6 · p. 67 · Y+G · Statistiques, Pareto, VOC et rendement → M03, D09, D05, D08
-- CSSC · Ch. 7 · p. 88 · Y+G · Problème et causes → D06, M06
-- CSSC · Ch. 8 · p. 97 · Y+G · Modélisation et responsabilités → D04, D07
+- CSSC · Ch. 7 · p. 88 · Y+G · Problème et causes → D06, M06, D01
+- CSSC · Ch. 8 · p. 97 · Y+G · Modélisation et responsabilités → D04, D07, M01
 - CSSC · Ch. 9 · p. 114 · Y+G · Coûts et exigences → D05, D09
 - CSSC · Ch. 10 · p. 127 · Y+G · Sélection et viabilité → D06
-- CSSC · Ch. 11 · p. 141 · Y+G · Équipe, calendrier et budget → D07, D12
+- CSSC · Ch. 11 · p. 141 · Y+G · Équipe, calendrier et budget → D07, D12, D06
 - CSSC · Ch. 12 · p. 154 · Y+G · DMAIC et conception → D01
 - CSSC · Ch. 13 · p. 166 · G · Charte et limites → D06, D07
-- CSSC · Ch. 14 · p. 178 · G · Mesure, analyse des risques et référence → M01, M05, M07, M09
+- CSSC · Ch. 14 · p. 178 · G · Mesure, analyse des risques et référence → M01, M05, M07, M09, M02, M08, M11
 - CSSC · Ch. 15 · p. 200 · G · Vérification causale → M06, A10, A01
 - CSSC · Ch. 16 · p. 215 · G · Choix et essai → I01, I07, C07
 - CSSC · Ch. 17 · p. 224 · G · Transfert et pilotage → C01, C02, C07

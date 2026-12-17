@@ -1,5 +1,23 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## 3.3 · 18 décembre 2026 · [Ouvrir la formation](https://olliris.github.io/Lean-six-sigma/)
+
+| Programme CSSC | Objectifs revus | Reste |
+|---|---|---|
+| Yellow | 149/149 (100.00 %) | 0 |
+| Green incluant Yellow | 168/253 (66.40 %) | 85 |
+
+[SYLLABUS.csv](SYLLABUS.csv) relie les puces du Body of Knowledge à la leçon, à la preuve pédagogique et au QCM. Une étude peut exercer plusieurs savoir-faire. La validation porte sur l'explication, l’application et la correction, sans étalonnage officiel. Les comptages par puce ne certifient pas chaque détail du manuel. [MANUAL.csv](MANUAL.csv) distingue le repérage typographique de la relecture par chapitre. La colonne des preuves pour les chapitres ajoutés regroupe les études du chapitre, sans prétendre à une correspondance individuelle entre chaque figure et chaque exercice.
+
+**Lot depuis la version 3.2** · 147 nouvelles entrées vérifiées. 43 études ajoutées dans les 62 leçons. Le manuel Green v2.0 d’août 2026 a été relu du chapitre 2 au chapitre 14 après le chapitre 1. La page 22 inclut le chapitre 4 dans les lectures Yellow et Green. Les sujets IA peuvent entrer dans les simulations CSSC sans pondération imposée. Ils restent distincts des référentiels ASQ et PeopleCert. Les études Green associées à des leçons communes permettent d’approfondir le niveau Yellow.
+
+**Corrections et limites** · p. 56–57 valorisation des minutes sans arrondi anticipé, p. 78 cumul de Pareto, p. 86–87 traitement des reprises, p. 92 pourcentage, p. 135–138 conversions et pondération, p. 181–184 distinction entre comptages et variables continues, p. 187 inversion d’une relation de mesure, p. 189 accord par pièce ou par jugement, p. 196 contrôle de la médiane des douze taux. Voir les études et check_math.py. Les chiffres historiques externes, la totalité du NIST et les manipulations dans les logiciels natifs ne sont pas certifiés.
+
+**Questions** · [QUESTIONS.csv](QUESTIONS.csv) · 81/477 contrôlées individuellement dont 65 dans cette passe. 451 → 477 questions. Tous les identifiants et indices de réponse antérieurs sont conservés. Reprendre à B169 · chapitre 15 Premier QCM ouvert · LSS-007.
+
+**Tests** · audit_check.py, check_math.py, node --check app.js et node qa.cjs. Contrôle du JSON embarqué, des identifiants, des liens, des justifications, des niveaux, des sauvegardes et des six simulations en environnement simulé. Aucun essai physique sur iOS. Les résultats des versions précédentes ci-dessous sont historiques.
+
+
 ## 3.2 · Registre de vérification du 17 décembre 2026
 
 Dans [la formation](https://olliris.github.io/Lean-six-sigma/), ouvrir **Étudier par objectif CSSC**, puis B001 et les quatre études numérotées de D01. Le score de l’index porte sur la leçon. Les chiffres des audits plus anciens ci-dessous restent historiques.

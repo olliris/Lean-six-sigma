@@ -20,153 +20,153 @@ B018,Y+G,1,Moyens,D01,D01 §4,Trace-C1-G,reviewed
 B019,Y+G,1,Exécution,D01,D01 §4,Trace-C1-G,reviewed
 B020,Y+G,1,Données accessibles,D01,D01 §1,Trace-C1-G,reviewed
 B021,Y+G,1,Transposition aux services,D01,D01 §4,Trace-C1-H,reviewed
-B022,Y+G,2,Origines des cartes de contrôle,D13,,,pending
-B023,Y+G,2,Système Toyota,D13,,,pending
-B024,Y+G,2,Réduction des défauts chez Motorola,D13,,,pending
-B025,Y+G,2,Déploiements industriels internationaux,D13,,,pending
-B026,Y+G,2,Diffusion des démarches,D13,,,pending
-B027,Y+G,2,Missions sur le terrain,D07,,,pending
-B028,Y+G,2,Responsabilité selon la ceinture,D07,,,pending
-B029,Y+G,2,Sensibilisation initiale,D07,,,pending
-B030,Y+G,2,Contribution Yellow,D07,,,pending
-B031,Y+G,2,Conduite Green,D07,,,pending
-B032,Y+G,2,Encadrement Black,D07,,,pending
-B033,Y+G,2,Mentorat Master Black,D07,,,pending
-B034,Y+G,2,Distinguer les certifications,D07,,,pending
-B035,Y+G,3,Comparer les démarches,D13,,,pending
-B036,Y+G,3,Optimisation Lean,D13,,,pending
-B037,Y+G,3,Qualité totale,D13,,,pending
-B038,Y+G,3,Refonte radicale,D13,,,pending
-B039,Y+G,3,Niveaux Rummler-Brache,D13,,,pending
-B040,Y+G,3,Cycle Scrum,D13,,,pending
-B041,Y+G,3,Expérience client,D13,,,pending
-B042,Y+G,3,Approche JumpStart,D13,,,pending
-B043,Y+G,3,Critères de choix,D01,,,pending
-B044,Y+G,3,Causes incertaines,D01,,,pending
-B045,Y+G,3,Périmètre flou,D01,,,pending
-B046,Y+G,3,Dépendances complexes,D01,,,pending
-B047,Y+G,3,Pertes liées au procédé,D01,,,pending
-B048,Y+G,5,Repérer les sept pertes,D02,,,pending
-B049,Y+G,5,Produire trop tôt,D02,,,pending
-B050,Y+G,5,Corriger et refaire,D02,,,pending
-B051,Y+G,5,Immobiliser du stock,D02,,,pending
-B052,Y+G,5,Déplacements humains,D02,,,pending
-B053,Y+G,5,Transports entre opérations,D02,,,pending
-B054,Y+G,5,Travail superflu,D02,,,pending
-B055,Y+G,5,Files et blocages,D02,,,pending
-B056,Y+G,5,Autres ressources gaspillées,D02,,,pending
-B057,Y+G,5,Compétences inexploitées,D02,,,pending
-B058,Y+G,5,Suggestions perdues,D02,,,pending
-B059,Y+G,5,Trésorerie immobilisée,D02,,,pending
-B060,Y+G,5,Classer les tâches sans valeur,D02,,,pending
-B061,Y+G,5,Contraintes nécessaires,D02,,,pending
-B062,Y+G,5,Activités supprimables,D02,,,pending
-B063,Y+G,5,Organisation du poste,D03,,,pending
-B064,Y+G,5,Écarter le superflu,D03,,,pending
-B065,Y+G,5,Ranger par usage,D03,,,pending
-B066,Y+G,5,Nettoyer et inspecter,D03,,,pending
-B067,Y+G,5,Fixer la pratique,D03,,,pending
-B068,Y+G,5,Ancrer les habitudes,D03,,,pending
-B069,Y+G,5,Réapprovisionner au besoin,I02,,,pending
-B070,Y+G,5,Combiner Lean et qualité,I02,,,pending
-B071,Y+G,6,Lire une dispersion,M03,,,pending
-B072,Y+G,6,Concentration des pertes,D09,,,pending
-B073,Y+G,6,Pareto dans un tableur,D09,,,pending
-B074,Y+G,6,Recueillir les attentes,D05,,,pending
-B075,Y+G,6,Planifier les entretiens,D05,,,pending
-B076,Y+G,6,Choisir le canal,D05,,,pending
-B077,Y+G,6,Interpréter les réponses ordinales,D05,,,pending
-B078,Y+G,6,Choix du dénominateur,D08,,,pending
-B079,Y+G,6,Défauts par million,D08,,,pending
-B080,Y+G,6,Défauts par unité,D08,,,pending
-B081,Y+G,6,Réussite sans reprise,D08,,,pending
-B082,Y+G,6,Rendement sur plusieurs étapes,D08,,,pending
-B083,Y+G,7,Modéliser les facteurs de Y,D01,,,pending
-B084,Y+G,7,Remonter la chaîne causale,M06,,,pending
-B085,Y+G,7,Limites des pourquoi,M06,,,pending
-B086,Y+G,7,Animer un questionnement,M06,,,pending
-B087,Y+G,7,Délimiter le problème,D06,,,pending
-B088,Y+G,7,Reconnaître un constat étayé,D06,,,pending
-B089,Y+G,7,Repérer le biais de solution,D06,,,pending
-B090,Y+G,7,Rédiger un écart,D06,,,pending
-B091,Y+G,7,Transformer un écart en cible,D06,,,pending
-B092,Y+G,8,Borner le flux,D04,,,pending
-B093,Y+G,8,Niveaux de description,D04,,,pending
-B094,Y+G,8,Séquence réelle,D04,,,pending
-B095,Y+G,8,Temps opératoire,D04,,,pending
-B096,Y+G,8,Dépendances,D04,,,pending
-B097,Y+G,8,Affectation des moyens,D04,,,pending
-B098,Y+G,8,Éléments d’une carte,D04,,,pending
-B099,Y+G,8,Ressources entrantes,D04,,,pending
-B100,Y+G,8,Livrables,D04,,,pending
-B101,Y+G,8,Déclencheurs,D04,,,pending
-B102,Y+G,8,Opérations,D04,,,pending
-B103,Y+G,8,Embranchements,D04,,,pending
-B104,Y+G,8,Liens entre éléments,D04,,,pending
-B105,Y+G,8,Responsable transversal,D07,,,pending
-B106,Y+G,8,Pouvoir de décision,D07,,,pending
-B107,Y+G,8,Traces du processus,M01,,,pending
-B108,Y+G,8,Périmètre SIPOC,D04,,,pending
-B109,Y+G,8,Utilité de la vue globale,D04,,,pending
-B110,Y+G,8,Construire la carte,D04,,,pending
-B111,Y+G,8,Atelier collectif,D04,,,pending
-B112,Y+G,8,Comparer des cartes,D04,,,pending
-B113,Y+G,8,Processus d’entreprise,D04,,,pending
-B114,Y+G,8,Flux numérique,D04,,,pending
-B115,Y+G,8,Moyens facilitateurs,D04,,,pending
-B116,Y+G,8,Exercice de cartographie,D04,,,pending
-B117,Y+G,9,Exigences critiques,D05,,,pending
-B118,Y+G,9,Prioriser les attentes,D05,,,pending
-B119,Y+G,9,Arbre de traduction CTQ,D05,,,pending
-B120,Y+G,9,Distinguer qualité et non-qualité,D09,,,pending
-B121,Y+G,9,Types de défaillance,D09,,,pending
-B122,Y+G,9,Chiffrer les reprises,D09,,,pending
-B123,Y+G,9,Prévention et détection,D09,,,pending
-B124,Y+G,9,Additionner les postes,D09,,,pending
-B125,Y+G,9,Effet des projets,D09,,,pending
-B126,Y+G,9,Piloter les arbitrages,D09,,,pending
-B127,Y+G,9,Conséquences commerciales,D09,,,pending
-B128,Y+G,10,Limiter les projets en cours,D06,,,pending
-B129,Y+G,10,Arbitrage du portefeuille,D06,,,pending
-B130,Y+G,10,Faisabilité,D06,,,pending
-B131,Y+G,10,Choisir localement,D06,,,pending
-B132,Y+G,10,Exercice de sélection,D06,,,pending
-B133,Y+G,11,Réunir les métiers,D07,,,pending
-B134,Y+G,11,Délégations de l’équipe,D07,,,pending
-B135,Y+G,11,Ordonnancement,D12,,,pending
-B136,Y+G,11,Découpage par phase,D12,,,pending
-B137,Y+G,11,Calcul du chemin critique,D12,,,pending
-B138,Y+G,11,Revue de jalon,D12,,,pending
-B139,Y+G,11,Budget du projet,D12,,,pending
-B140,Y+G,11,Critères de réussite,D06,,,pending
-B141,Y+G,12,Améliorer ou concevoir,D01,,,pending
-B142,Y+G,12,Accord sur le problème,D01,,,pending
-B143,Y+G,12,État initial,D01,,,pending
-B144,Y+G,12,Mécanisme causal,D01,,,pending
-B145,Y+G,12,Essai du changement,D01,,,pending
-B146,Y+G,12,Maintien du gain,D01,,,pending
-B147,Y+G,12,Conception,D01,,,pending
-B148,Y+G,12,Vérification du besoin,D01,,,pending
-B149,Y+G,12,Fractionnement en projets,D01,,,pending
-B150,G,13,Construire la charte,D06,,,pending
-B151,G,13,Gabarit commun,D06,,,pending
-B152,G,13,Contenu indispensable,D06,,,pending
-B153,G,13,Vérifier la cohérence,D06,,,pending
-B154,G,13,Règles de collaboration,D07,,,pending
-B155,G,13,Outils de cadrage,D07,,,pending
-B156,G,13,Influence des acteurs,D07,,,pending
-B157,G,13,Frontières du projet,D06,,,pending
-B158,G,13,Contraste est / n’est pas,D06,,,pending
-B159,G,13,Passage en mesure,D06,,,pending
-B160,G,14,Risques de défaillance,M07,,,pending
-B161,G,14,Protocole de collecte,M01,,,pending
-B162,G,14,Comptages ou grandeurs,M02,,,pending
-B163,G,14,Échelles de mesure,M02,,,pending
-B164,G,14,Pertinence de l’instrument,M08,,,pending
-B165,G,14,Variation des opérateurs et répétitions,M09,,,pending
-B166,G,14,Exécution du relevé,M01,,,pending
-B167,G,14,Performance de référence,M11,,,pending
-B168,G,14,Passage en analyse,M11,,,pending
+B022,Y+G,2,Origines des cartes de contrôle,D13,"CSSC ch. 2 p. 12–14 · Cartes, z, PDCA et PDSA",C6-2-A,reviewed
+B023,Y+G,2,Système Toyota,D13,CSSC ch. 2 p. 15–16 · Flux et jidoka,C6-2-B,reviewed
+B024,Y+G,2,Réduction des défauts chez Motorola,D13,CSSC ch. 2 p. 16–17 · Définition et dénominateur,C6-2-C,reviewed
+B025,Y+G,2,Déploiements industriels internationaux,D13,"CSSC ch. 2 p. 17–18 · Finances, dirigeants et incitations",C6-2-C,reviewed
+B026,Y+G,2,Diffusion des démarches,D13,CSSC ch. 2 p. 18–19 · Limites du déploiement,C6-2-C,reviewed
+B027,Y+G,2,Missions sur le terrain,D07,CSSC ch. 2 p. 19 · Priorisation et ressources,C6-2-D,reviewed
+B028,Y+G,2,Responsabilité selon la ceinture,D07,CSSC ch. 2 p. 19–21 · Attribution des livrables,C6-2-D,reviewed
+B029,Y+G,2,Sensibilisation initiale,D07,CSSC ch. 2 p. 19 · Sensibilisation et revues,C6-2-E,reviewed
+B030,Y+G,2,Contribution Yellow,D07,CSSC ch. 2 p. 20 · Collecte et lecture des résultats,C6-2-D,reviewed
+B031,Y+G,2,Conduite Green,D07,CSSC ch. 2 p. 20–21 · Pilotage et analyse d’accord,C6-2-D,reviewed
+B032,Y+G,2,Encadrement Black,D07,CSSC ch. 2 p. 21 · Conduite multisite,C6-2-E,reviewed
+B033,Y+G,2,Mentorat Master Black,D07,CSSC ch. 2 p. 21 · Harmonisation et mentorat,C6-2-E,reviewed
+B034,Y+G,2,Distinguer les certifications,D07,CSSC ch. 2 p. 21–22 · Examens et lecture par niveau,C6-2-F,reviewed
+B035,Y+G,3,Comparer les démarches,D13,CSSC ch. 3 p. 23–26 · Cas des factures,Field-D13-1,reviewed
+B036,Y+G,3,Optimisation Lean,D13,CSSC ch. 3 p. 23–24 · Kaizen et doublons,C6-3-A,reviewed
+B037,Y+G,3,Qualité totale,D13,CSSC ch. 3 p. 24–25 · Huit composantes et autonomie,C6-3-A,reviewed
+B038,Y+G,3,Refonte radicale,D13,CSSC ch. 3 p. 25–26 · Reconstruction et déploiement,Field-D13-1,reviewed
+B039,Y+G,3,Niveaux Rummler-Brache,D13,CSSC ch. 3 p. 26–28 · Neuf cases et six temps,C6-3-B,reviewed
+B040,Y+G,3,Cycle Scrum,D13,CSSC ch. 3 p. 28 · Sprint et qualité,C6-3-C,reviewed
+B041,Y+G,3,Expérience client,D13,CSSC ch. 3 p. 29 · Parcours et délais,C6-3-C,reviewed
+B042,Y+G,3,Approche JumpStart,D13,CSSC ch. 3 p. 29–30 · Atelier et limites,C6-3-C,reviewed
+B043,Y+G,3,Critères de choix,D01,CSSC ch. 3 p. 30–31 · Critères de lancement,C6-3-D,reviewed
+B044,Y+G,3,Causes incertaines,D01,CSSC ch. 3 p. 30 · Alerte et mesure,C6-3-D,reviewed
+B045,Y+G,3,Périmètre flou,D01,CSSC ch. 3 p. 30–31 · Périmètre et arbitrage,C6-3-D,reviewed
+B046,Y+G,3,Dépendances complexes,D01,CSSC ch. 3 p. 31 · Interactions et stratification,C6-3-D,reviewed
+B047,Y+G,3,Pertes liées au procédé,D01,CSSC ch. 3 p. 31 · Coût unitaire et projection,C6-3-D,reviewed
+B048,Y+G,5,Repérer les sept pertes,D02,CSSC ch. 5 p. 51–61 · Trajet du kit,C6-5-A,reviewed
+B049,Y+G,5,Produire trop tôt,D02,CSSC ch. 5 p. 52–53 · Lancement excédentaire,LSS-057,reviewed
+B050,Y+G,5,Corriger et refaire,D02,CSSC ch. 5 p. 54–55 · Prévention et reroutage,C6-5-A,reviewed
+B051,Y+G,5,Immobiliser du stock,D02,CSSC ch. 5 p. 55–56 · Calcul des en-cours,LSS-057,reviewed
+B052,Y+G,5,Déplacements humains,D02,CSSC ch. 5 p. 56–57 · Spaghetti et temps par saisie,C6-5-A,reviewed
+B053,Y+G,5,Transports entre opérations,D02,CSSC ch. 5 p. 57–58 · Transfert physique et numérique,C6-5-A,reviewed
+B054,Y+G,5,Travail superflu,D02,CSSC ch. 5 p. 58–60 · Détail superflu,C6-5-A,reviewed
+B055,Y+G,5,Files et blocages,D02,CSSC ch. 5 p. 60–61 · Attente et capacité,LSS-057,reviewed
+B056,Y+G,5,Autres ressources gaspillées,D02,CSSC ch. 5 p. 61–62 · Pertes invisibles,C6-5-B,reviewed
+B057,Y+G,5,Compétences inexploitées,D02,CSSC ch. 5 p. 61 · Expertise immobilisée,C6-5-B,reviewed
+B058,Y+G,5,Suggestions perdues,D02,CSSC ch. 5 p. 62 · Collecte des idées,C6-5-B,reviewed
+B059,Y+G,5,Trésorerie immobilisée,D02,CSSC ch. 5 p. 62 · Coût d’opportunité,C6-5-B,reviewed
+B060,Y+G,5,Classer les tâches sans valeur,D02,CSSC ch. 5 p. 62–63 · Nécessité de la tâche,LSS-002,reviewed
+B061,Y+G,5,Contraintes nécessaires,D02,CSSC ch. 5 p. 63 · Preuve requise,LSS-002,reviewed
+B062,Y+G,5,Activités supprimables,D02,CSSC ch. 5 p. 63 · Copie inutile,LSS-002,reviewed
+B063,Y+G,5,Organisation du poste,D03,CSSC ch. 5 p. 63–65 · Atelier et fichiers,LSS-003,reviewed
+B064,Y+G,5,Écarter le superflu,D03,CSSC ch. 5 p. 63–64 · Tri et archivage,LSS-003,reviewed
+B065,Y+G,5,Ranger par usage,D03,CSSC ch. 5 p. 64 · Emplacement et confusion,LSS-003,reviewed
+B066,Y+G,5,Nettoyer et inspecter,D03,CSSC ch. 5 p. 64–65 · Nettoyage et signalement,LSS-059,reviewed
+B067,Y+G,5,Fixer la pratique,D03,CSSC ch. 5 p. 65 · Consigne et réaction,LSS-003,reviewed
+B068,Y+G,5,Ancrer les habitudes,D03,CSSC ch. 5 p. 65 · Suivi des récidives,LSS-059,reviewed
+B069,Y+G,5,Réapprovisionner au besoin,I02,CSSC ch. 5 p. 65–66 · Simulation de rupture,LSS-109,reviewed
+B070,Y+G,5,Combiner Lean et qualité,I02,CSSC ch. 5 p. 66 · Flux et défauts dans DMAIC,LSS-109,reviewed
+B071,Y+G,6,Lire une dispersion,M03,p. 67–74 · Lire une dispersion sans perdre de vue la cible · Lire une dispersion,LSS-157,reviewed
+B072,Y+G,6,Concentration des pertes,D09,p. 74–80 · Reconstruire un Pareto et contrôler la courbe · Concentration des pertes,LSS-009,reviewed
+B073,Y+G,6,Pareto dans un tableur,D09,p. 74–80 · Reconstruire un Pareto et contrôler la courbe · Pareto dans un tableur,LSS-009,reviewed
+B074,Y+G,6,Recueillir les attentes,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Recueillir les attentes,C6-6-V,reviewed
+B075,Y+G,6,Planifier les entretiens,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Planifier les entretiens,C6-6-V,reviewed
+B076,Y+G,6,Choisir le canal,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Choisir le canal,C6-6-V,reviewed
+B077,Y+G,6,Interpréter les réponses ordinales,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Interpréter les réponses ordinales,C6-6-V,reviewed
+B078,Y+G,6,Choix du dénominateur,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Choix du dénominateur",LSS-128,reviewed
+B079,Y+G,6,Défauts par million,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Défauts par million",LSS-128,reviewed
+B080,Y+G,6,Défauts par unité,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Défauts par unité",LSS-128,reviewed
+B081,Y+G,6,Réussite sans reprise,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Réussite sans reprise",LSS-136,reviewed
+B082,Y+G,6,Rendement sur plusieurs étapes,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Rendement sur plusieurs étapes",LSS-136,reviewed
+B083,Y+G,7,Modéliser les facteurs de Y,D01,p. 88–89 · Construire un modèle de retard que l’on peut contredire · Modéliser les facteurs de Y,C6-7-Y,reviewed
+B084,Y+G,7,Remonter la chaîne causale,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Remonter la chaîne causale,LSS-016,reviewed
+B085,Y+G,7,Limites des pourquoi,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Limites des pourquoi,LSS-016,reviewed
+B086,Y+G,7,Animer un questionnement,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Animer un questionnement,LSS-016,reviewed
+B087,Y+G,7,Délimiter le problème,D06,p. 92–96 · Écrire un constat puis une cible défendable · Délimiter le problème,C6-7-P,reviewed
+B088,Y+G,7,Reconnaître un constat étayé,D06,p. 92–96 · Écrire un constat puis une cible défendable · Reconnaître un constat étayé,C6-7-P,reviewed
+B089,Y+G,7,Repérer le biais de solution,D06,p. 92–96 · Écrire un constat puis une cible défendable · Repérer le biais de solution,C6-7-P,reviewed
+B090,Y+G,7,Rédiger un écart,D06,p. 92–96 · Écrire un constat puis une cible défendable · Rédiger un écart,C6-7-P,reviewed
+B091,Y+G,7,Transformer un écart en cible,D06,p. 92–96 · Écrire un constat puis une cible défendable · Transformer un écart en cible,C6-7-P,reviewed
+B092,Y+G,8,Borner le flux,D04,p. 97–100 · Observer le flux à quatre niveaux · Borner le flux,LSS-061,reviewed
+B093,Y+G,8,Niveaux de description,D04,p. 97–100 · Observer le flux à quatre niveaux · Niveaux de description,LSS-061,reviewed
+B094,Y+G,8,Séquence réelle,D04,p. 97–100 · Observer le flux à quatre niveaux · Séquence réelle,LSS-061,reviewed
+B095,Y+G,8,Temps opératoire,D04,p. 97–100 · Observer le flux à quatre niveaux · Temps opératoire,LSS-061,reviewed
+B096,Y+G,8,Dépendances,D04,p. 97–100 · Observer le flux à quatre niveaux · Dépendances,LSS-061,reviewed
+B097,Y+G,8,Affectation des moyens,D04,p. 97–100 · Observer le flux à quatre niveaux · Affectation des moyens,LSS-061,reviewed
+B098,Y+G,8,Éléments d’une carte,D04,p. 100–104 · Observer le flux à quatre niveaux · Éléments d’une carte,LSS-060,reviewed
+B099,Y+G,8,Ressources entrantes,D04,p. 100–104 · Observer le flux à quatre niveaux · Ressources entrantes,LSS-060,reviewed
+B100,Y+G,8,Livrables,D04,p. 100–104 · Observer le flux à quatre niveaux · Livrables,LSS-060,reviewed
+B101,Y+G,8,Déclencheurs,D04,p. 100–104 · Observer le flux à quatre niveaux · Déclencheurs,LSS-060,reviewed
+B102,Y+G,8,Opérations,D04,p. 100–104 · Observer le flux à quatre niveaux · Opérations,LSS-060,reviewed
+B103,Y+G,8,Embranchements,D04,p. 100–104 · Observer le flux à quatre niveaux · Embranchements,LSS-060,reviewed
+B104,Y+G,8,Liens entre éléments,D04,p. 100–104 · Observer le flux à quatre niveaux · Liens entre éléments,LSS-060,reviewed
+B105,Y+G,8,Responsable transversal,D07,p. 104–105 · Qui maîtrise le flux après le projet ? · Responsable transversal,C6-8-O,reviewed
+B106,Y+G,8,Pouvoir de décision,D07,p. 104–105 · Qui maîtrise le flux après le projet ? · Pouvoir de décision,C6-8-O,reviewed
+B107,Y+G,8,Traces du processus,M01,p. 105 · Transformer les traces d’un processus en mesures · Traces du processus,Field-M01-1,reviewed
+B108,Y+G,8,Périmètre SIPOC,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Périmètre SIPOC,LSS-004,reviewed
+B109,Y+G,8,Utilité de la vue globale,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Utilité de la vue globale,LSS-004,reviewed
+B110,Y+G,8,Construire la carte,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Construire la carte,LSS-004,reviewed
+B111,Y+G,8,Atelier collectif,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Atelier collectif,LSS-004,reviewed
+B112,Y+G,8,Comparer des cartes,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Comparer des cartes,C6-8-S,reviewed
+B113,Y+G,8,Processus d’entreprise,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Processus d’entreprise,C6-8-S,reviewed
+B114,Y+G,8,Flux numérique,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Flux numérique,C6-8-S,reviewed
+B115,Y+G,8,Moyens facilitateurs,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Moyens facilitateurs,C6-8-S,reviewed
+B116,Y+G,8,Exercice de cartographie,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Exercice de cartographie,C6-8-S,reviewed
+B117,Y+G,9,Exigences critiques,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Exigences critiques,LSS-005,reviewed
+B118,Y+G,9,Prioriser les attentes,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Prioriser les attentes,LSS-005,reviewed
+B119,Y+G,9,Arbre de traduction CTQ,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Arbre de traduction CTQ,LSS-005,reviewed
+B120,Y+G,9,Distinguer qualité et non-qualité,D09,p. 120–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Distinguer qualité et non-qualité,LSS-070,reviewed
+B121,Y+G,9,Types de défaillance,D09,p. 120–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Types de défaillance,LSS-070,reviewed
+B122,Y+G,9,Chiffrer les reprises,D09,p. 121–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Chiffrer les reprises,LSS-152,reviewed
+B123,Y+G,9,Prévention et détection,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Prévention et détection,LSS-069,reviewed
+B124,Y+G,9,Additionner les postes,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Additionner les postes,LSS-069,reviewed
+B125,Y+G,9,Effet des projets,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Effet des projets,LSS-069,reviewed
+B126,Y+G,9,Piloter les arbitrages,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Piloter les arbitrages,LSS-069,reviewed
+B127,Y+G,9,Conséquences commerciales,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Conséquences commerciales,LSS-069,reviewed
+B128,Y+G,10,Limiter les projets en cours,D06,"p. 127–128 · Portefeuille, huit heures disponibles et arbitrage de surcharge",C6-10-A,reviewed
+B129,Y+G,10,Arbitrage du portefeuille,D06,"p. 128–132 · Portefeuille, cinq étapes et inversion du classement pondéré",C6-10-A,reviewed
+B130,Y+G,10,Faisabilité,D06,"p. 132–139 · Viabilité DMAIC, quinze critères, score et correction p. 138",C6-10-B,reviewed
+B131,Y+G,10,Choisir localement,D06,"p. 139 · Portefeuille, Pareto local et arbitrage du référentiel partagé",C6-10-A,reviewed
+B132,Y+G,10,Exercice de sélection,D06,"p. 140 · Viabilité DMAIC, exercice sur la borne 3 et incertitudes",C6-10-B,reviewed
+B133,Y+G,11,Réunir les métiers,D07,"p. 141–143 · Équipe, noyau, expertise ponctuelle et personnes ressources",C6-11-A,reviewed
+B134,Y+G,11,Délégations de l’équipe,D07,"p. 143–148 · Équipe, délégations, animation, transfert et observation de nuit",C6-11-A,reviewed
+B135,Y+G,11,Ordonnancement,D12,"p. 148–149 · Calendrier, Gantt et ordonnancement par dépendances",Field-D12-1,reviewed
+B136,Y+G,11,Découpage par phase,D12,"p. 148–149 · Calendrier, chevauchement de Define et Measure",Field-D12-1,reviewed
+B137,Y+G,11,Calcul du chemin critique,D12,"p. 149–151 · Calendrier, marges, parcours avant et arrière, deux branches critiques",Case-D12,reviewed
+B138,Y+G,11,Revue de jalon,D12,"p. 151–152 · Revue de jalon, contrôles intermédiaires et décision du sponsor",C6-11-B,reviewed
+B139,Y+G,11,Budget du projet,D12,"p. 152–153 · Revue de jalon, engagements, trésorerie et coûts complets",C6-11-B,reviewed
+B140,Y+G,11,Critères de réussite,D06,"p. 153 · Convenir du succès, cible conjointe disponibilité et preuves",LSS-065,reviewed
+B141,Y+G,12,Améliorer ou concevoir,D01,"p. 154–158 · DMADV, décision de reconception et révision du mandat",C6-12-A,reviewed
+B142,Y+G,12,Accord sur le problème,D01,"p. 155–156 et 158–159 · DMAIC, trajet, indicateur, SIPOC et mandat",C6-12-A,reviewed
+B143,Y+G,12,État initial,D01,"p. 156 et 159–160 · DMAIC, demandes uniques et comparaison des codages",C6-12-B,reviewed
+B144,Y+G,12,Mécanisme causal,D01,"p. 156 et 160–161 · DMAIC, hypothèse, comparaison et reproduction du défaut",C6-12-B,reviewed
+B145,Y+G,12,Essai du changement,D01,"p. 157 et 161–162 · DMAIC, essai contrôlé et biais de composition",C6-12-B,reviewed
+B146,Y+G,12,Maintien du gain,D01,"p. 157 et 162–163 · DMAIC, réaction simulée, transfert et capitalisation",C6-12-B,reviewed
+B147,Y+G,12,Conception,D01,"p. 157 et 163–164 · DMADV, construction hors ligne et optimisation",C6-12-A,reviewed
+B148,Y+G,12,Vérification du besoin,D01,"p. 164–165 · DMADV, exigences et preuve de conservation du reçu",C6-12-C,reviewed
+B149,Y+G,12,Fractionnement en projets,D01,"p. 165 · DMADV, découpage par phases et preuve inter-lots",C6-12-C,reviewed
+B150,G,13,Construire la charte,D06,"p. 166–167 · Charte, négociation et mandat progressif",Field-D06-1,reviewed
+B151,G,13,Gabarit commun,D06,"p. 167 et 176–177 · Charte, gabarit commun et annexes",Field-D06-1,reviewed
+B152,G,13,Contenu indispensable,D06,"p. 167–170 · Charte, clients, moyens, engagement de temps et gain attendu",LSS-006,reviewed
+B153,G,13,Vérifier la cohérence,D06,"p. 170–171 · Charte, plafond de gain, autorité et appuis",LSS-064,reviewed
+B154,G,13,Règles de collaboration,D07,"p. 171 · Atelier Define, règles confirmées et attributions",C6-13-A,reviewed
+B155,G,13,Outils de cadrage,D07,"p. 171–172 · Atelier Define, choix de l’outil par question",C6-13-A,reviewed
+B156,G,13,Influence des acteurs,D07,"p. 172–174 · Atelier Define, quatre cadrans et révision du pouvoir et de l’intérêt",C6-13-A,reviewed
+B157,G,13,Frontières du projet,D06,"p. 174 · Constat et mandat, classement des autorisations en attente",C6-13-B,reviewed
+B158,G,13,Contraste est / n’est pas,D06,"p. 175 · Constat et mandat, comparateurs et données manquantes",C6-13-B,reviewed
+B159,G,13,Passage en mesure,D06,"p. 175 · Constat et mandat, revue des cinq livrables et obstacle à la mesure",C6-13-B,reviewed
+B160,G,14,Risques de défaillance,M07,p.178–181 recotation S/O/D et priorité,LSS-017,reviewed
+B161,G,14,Protocole de collecte,M01,"p.181–186 définition, contrôles et exclusions",LSS-011,reviewed
+B162,G,14,Comptages ou grandeurs,M02,p.181–183 proportion discrète et temps,LSS-012,reviewed
+B163,G,14,Échelles de mesure,M02,p.183–184 quatre échelles et opérations,LSS-075,reviewed
+B164,G,14,Pertinence de l’instrument,M08,"p.184–187 résolution, stabilité et inversion du biais",LSS-083,reviewed
+B165,G,14,Variation des opérateurs et répétitions,M09,"p.187–191 accord, répétitions et discrimination",LSS-019,reviewed
+B166,G,14,Exécution du relevé,M01,p.191–193 plan stratifié et incidence des dossiers ouverts,LSS-074,reviewed
+B167,G,14,Performance de référence,M11,p.193–198 médiane des taux et exposition,LSS-089,reviewed
+B168,G,14,Passage en analyse,M11,p.199 revue de la mesure et limites avant décision,LSS-021,reviewed
 B169,G,15,Recherche de causes,M06,,,pending
 B170,G,15,Arborescence d’Ishikawa,M06,,,pending
 B171,G,15,Plan de confirmation,M06,,,pending
