@@ -1,5 +1,64 @@
 # Lean Six Sigma · Rapport d’audit du 17 décembre 2026
 
+## 3.1 · Lecture critique du manuel
+
+Dans Accueil ou Cours, ouvre **Exercices du manuel et lecture critique**. Green affiche les 26 études, réparties dans 24 leçons. Chaque entrée ouvre une étude originale avec sa question et sa correction. Les 62 leçons, 441 QCM et identifiants précédents sont conservés.
+
+Le contrôle s’appuie sur le PDF fourni du Council for Six Sigma Certification, Lean Six Sigma Green Belt, v2.0, août 2026. Les pages sont celles imprimées sur les feuilles. Le repérage des titres sur le fichier complet a guidé une comparaison ciblée du contenu des leçons avec les passages du tableau. Les renvois incluent chacun des 25 chapitres, parfois dans une étude transversale. Ce résultat ne certifie pas la maîtrise de toutes les sous-sections. Les matrices précédentes décrivent la situation antérieure. Les commandes et sorties Excel ou Minitab ne sont pas toutes reproduites ni testées dans les logiciels natifs.
+
+### Écarts et précautions
+
+- Pages 249–255. Identifier si la colonne contient des lectures ou des moyennes avant de déterminer les limites. Distinguer estimation interne et dispersion globale.
+- Pages 286–287. Le calcul à partir de χ² = 16,7333 et de 11 degrés de liberté restitue p ≈ 0,116016. Les données brutes n’ont pas été reconstruites. La conclusion est un non-rejet sous les hypothèses du test. Les 50 observations pour 14 classes imposent de vérifier la qualité de l’approximation.
+- Page 350. Le test classique exact du χ² pour une variance suppose la normalité. Le passage sur les données non normales ne peut pas servir de règle générale.
+- Pages 413–414. Séparer la carte à trois composantes, la carte individuelle I-MR et la statistique à mémoire EWMA.
+- Page 428. Un décompte des résultats convergents ne remplace ni le critère principal, ni la vérification des hypothèses et du risque de comparaisons multiples.
+
+Les tests Node sur navigateur simulé vérifient les 26 liens et corrigés, les niveaux, la sauvegarde et les six simulations. Les calculs Python complémentaires portent notamment sur les queues de loi χ², les quartiles, la régression, la puissance, les risques multiples et la VAN. Aucun essai physique iOS.
+
+
+| ID | Étude | Passage vérifié |
+|---|---|---|
+| D08 | Relire le rendement du premier chapitre avec deux dénominateurs | CSSC v2, ch. 1, pp. 5–7 |
+| D07 | Attribuer les rôles sans confondre niveau de Belt et autorité | CSSC v2, ch. 2, pp. 19–21 |
+| D13 | Scrum, CEM et JumpStart face à un même incident | CSSC v2, ch. 3, pp. 26–31 |
+| D14 | Décider où l’IA apporte une aide mesurable dans DMAIC | CSSC v2, ch. 4, pp. 34–49 |
+| D02 | Séparer les deux formes de muda avant de supprimer une étape | CSSC v2, ch. 5, pp. 51–66 |
+| D05 | De l’entretien à l’arbre CTQ et à l’échelle de Likert | CSSC v2, ch. 6, pp. 80–84 et ch. 9, pp. 115–119 |
+| D06 | Fixer les frontières et tenir le jalon Define | CSSC v2, ch. 7, pp. 92–96 et ch. 13, pp. 166–176 |
+| D04 | Décrire un processus automatisé à quatre niveaux | CSSC v2, ch. 8, pp. 98–111 |
+| D09 | Reconstruire le coût de la qualité sans compter deux fois | CSSC v2, ch. 9, pp. 120–126 |
+| D06 | Évaluer la viabilité avant de lancer un DMAIC | CSSC v2, ch. 10, pp. 127–140, notamment 132–135 |
+| D07 | Faire fonctionner les réunions sans diluer les responsabilités | CSSC v2, ch. 11, pp. 142–153 |
+| D01 | Fermer un DMADV et découper un projet trop vaste | CSSC v2, ch. 12, pp. 154–165 |
+| M01 | Constituer une série chronologique avant les cartes de contrôle | CSSC v2, ch. 14, pp. 181–199 |
+| A01 | Lire une boîte à moustaches et enquêter sur un point isolé | CSSC v2, ch. 15, pp. 207–212 · NIST §1.3.3.7 |
+| A10 | Rédiger la matrice de vérification des causes | CSSC v2, ch. 15, pp. 203–205 et 214 |
+| I01 | Séparer retour sur investissement et délai de récupération | CSSC v2, ch. 16, pp. 215–223 |
+| C01 | Réviser l’AMDEC avant de transmettre le contrôle | CSSC v2, ch. 17, pp. 224–231 |
+| C04 | Quelle dispersion doit alimenter une carte X̄ ? | CSSC v2, ch. 18, pp. 249–255 et ch. 24, pp. 382–396 · NIST §6.3.2.1 |
+| M02 | Construire le bon graphique à partir d’une même table | CSSC v2, ch. 18, pp. 233–249 et 255–259 |
+| A13 | Lecture critique du manuel, l’exemple de normalité | CSSC v2, ch. 19, pp. 275–287 · NIST §§1.3.5.15 et 7.1.3 |
+| I04 | Vérifier une régression Excel à la main | CSSC v2, ch. 20, pp. 294–308 · Microsoft Support, COEFFICIENT.CORRELATION |
+| M15 | Calculer une probabilité de troisième succès | CSSC v2, ch. 21, pp. 327–341 |
+| A05 | Trois emplois du χ² et une limite importante du manuel | CSSC v2, ch. 22, pp. 348–351 · NIST §1.3.5.8 · Minitab, 1 Variance |
+| A03 | Préparer une analyse de puissance pour une proportion | CSSC v2, ch. 23, pp. 364–381 |
+| C06 | Lire les trois graphiques I-MR-R/S et distinguer EWMA | CSSC v2, ch. 24, pp. 413–414 · Minitab I-MR-R/S · NIST §6.3.2.4 |
+| C07 | Quand plusieurs analyses racontent des histoires différentes | CSSC v2, ch. 25, pp. 415–428 · NIST §7.4.7.3 |
+
+
+- [NIST/SEMATECH §1.3.3.7](https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm)
+- [NIST/SEMATECH §1.3.5.8](https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm)
+- [NIST/SEMATECH §7.1.3](https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm)
+- [NIST/SEMATECH §6.3.2.1](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc321.htm)
+- [NIST/SEMATECH §6.3.2.4](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc324.htm)
+- [NIST/SEMATECH §7.4.7.3](https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm)
+- [Microsoft · COEFFICIENT.CORRELATION](https://support.microsoft.com/fr-FR/Excel/correl-function)
+- [Microsoft · Régression](https://support.microsoft.com/fr-fr/excel/perform-a-regression-analysis)
+- [Minitab · 1 Variance](https://support.minitab.com/en-us/minitab/help-and-how-to/statistics/basic-statistics/how-to/1-variance/before-you-start/data-considerations/)
+- [Minitab · I-MR-R/S](https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/how-to/variables-charts-for-subgroups/i-mr-r-s-chart/before-you-start/overview/)
+
+
 ## Parcours guidé · 3.0
 
 Choisis Yellow ou Green sur l’accueil. La reprise mémorise la dernière leçon ouverte par niveau. Dans Cours, cherche une notion ou utilise le guide CSSC. Le sommaire de phase, Aa et l’étoile permettent de naviguer, agrandir et enregistrer une leçon. Réviser ouvre les notes et le QCM. Bilan détaillé donne accès au plan de révision et aux erreurs. Les notes sont locales et incluses dans l’export via Historique. Utilise des données fictives.
@@ -81,7 +140,7 @@ Contrôles exécutés avec succès. Les 62 leçons, 441 QCM, formules, ateliers 
 
 ## Guide du manuel CSSC
 
-- CSSC · Ch. 1 · p. 1 · Y+G · Principes et résultats → D01, M13
+- CSSC · Ch. 1 · p. 1 · Y+G · Principes et résultats → D01, M13, D08
 - CSSC · Ch. 2 · p. 12 · Y+G · Origines, acteurs et fonctions → D13, D07
 - CSSC · Ch. 3 · p. 23 · Y+G · Autres démarches qualité → D13
 - CSSC · Ch. 4 · p. 32 · Manuel · IA et décision humaine → D14
@@ -95,7 +154,7 @@ Contrôles exécutés avec succès. Les 62 leçons, 441 QCM, formules, ateliers 
 - CSSC · Ch. 12 · p. 154 · Y+G · DMAIC et conception → D01
 - CSSC · Ch. 13 · p. 166 · G · Charte et limites → D06, D07
 - CSSC · Ch. 14 · p. 178 · G · Mesure, analyse des risques et référence → M01, M05, M07, M09
-- CSSC · Ch. 15 · p. 200 · G · Vérification causale → M06, A10
+- CSSC · Ch. 15 · p. 200 · G · Vérification causale → M06, A10, A01
 - CSSC · Ch. 16 · p. 215 · G · Choix et essai → I01, I07, C07
 - CSSC · Ch. 17 · p. 224 · G · Transfert et pilotage → C01, C02, C07
 - CSSC · Ch. 18 · p. 232 · G · Graphiques et tableur → M02, C04

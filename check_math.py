@@ -108,3 +108,28 @@ assert [round(.2+3*sqrt(.2/n),2) for n in (20,80)]==[.5,.35]
 se=sqrt((.2*.8+.12*.88)/150)
 assert [round(100*(.08+i*1.96*se),2) for i in [-1,1]]==[-.25,16.25]
 print('Guided Lean examples OK')
+
+# Additional numerical cases from the reading guide
+from math import erfc,gamma
+assert (8+5)/20==.65 and 4500-3000*.2+400==4300
+assert round(5*.5+2*.3+.2,1)==3.3 and round(3*.5+4*.3+5*.2,1)==3.7
+v=[2,3,4,5,6,7,8,20]
+assert st.quantiles(v)==[3.25,5.5,7.75] # exclusive interpolation, different convention
+assert [st.median(v[:4]),st.median(v),st.median(v[4:])]==[3.5,5.5,7.5]
+assert st.mean(v)==6.875 and st.mean(v[:-1])==5
+assert [round(sum(b/1.1**t for t in (1,2,3))-12000,2)for b in (5000,4800)]==[434.26,-63.11]
+assert 24/500==.048 and 50/14<5
+def odd_chi_tail(x,df):
+ z=x/2
+ return erfc(sqrt(z))+sum(z**(j+.5)*exp(-z)/gamma(j+1.5) for j in range((df-1)//2))
+assert round(odd_chi_tail(16.7333,11),6)==.116016
+assert abs(odd_chi_tail(24.996,15)-.05)<.00001
+assert 15*6**2/4**2==33.75
+assert st.linear_regression([1,2,3,4],[3,4,6,7])==(1.4,1.5)
+assert round(st.correlation([1,2,3,4],[3,4,6,7])**2,2)==.98
+assert round(((1.645*.3+.842*sqrt(.05*.95))/.05)**2,2)==183.34
+assert (100-3*6/sqrt(9),100+3*6/sqrt(9))==(94,106)
+assert round(.2*10+.8*(.2*13+.8*10),2)==10.48
+assert round(6*.8**3*.2**2,5)==.12288
+assert (9*6+30)/10==8.4 and round(100*(1-.95**5),2)==22.62
+print('Book exercises, numerical cases and chi-square tails OK')

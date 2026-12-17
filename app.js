@@ -46,7 +46,7 @@ function home(){
  <div class="metricline"><span>${tr('Questions attempted','Questions traitées')} <b>${q.seen}/${q.total} · ${q.coverage}%</b></span><span>${tr('Accuracy','Réussite')} <b>${q.attempts?q.accuracy+'%':'—'}</b></span>${act('stats',tr('Full dashboard','Bilan détaillé')+' →')}</div>
  <div class="topline"><h2>${tr('Learning path','Parcours')}</h2>${act('catalog',tr('Search all lessons','Rechercher un cours'))}</div>
  ${ls.some(l=>S.bookmarks?.[l.id]||S.notes?.[l.id])?`<details class="saved"><summary>★ ${tr('Saved lessons & notes','Favoris et notes')}</summary>${ls.filter(l=>S.bookmarks?.[l.id]||S.notes?.[l.id]).map(l=>act('lesson',safe(l.title),l.id)).join('')}</details>`:''}
- ${referenceGuide()}<div class="studygrid">${ms.map((m,i)=>{
+ ${referenceGuide()}${bookIndex(currentList())}<div class="studygrid">${ms.map((m,i)=>{
  const r=countRead(m.lessons),a=m.lessons.find(l=>!S.read[l.id])||m.lessons[0],items=pool(m.id),b=stats(items);
  return `<section class="unit"><div class="unitmeta"><span>${String(i+1).padStart(2,'0')}</span><small>${french?safe(m.id):m.certificate?'Certificate · Diploma':'Diploma'}</small><small>${r}/${m.lessons.length}</small></div>
  <h3>${safe(m.title)}</h3>${bar(pct(r,m.lessons.length))}<small>${tr('Questions','QCM')} · ${b.seen}/${b.total} &nbsp; ${tr('Accuracy','Réussite')} · ${b.attempts?b.accuracy+'%':'—'}</small>
@@ -64,7 +64,7 @@ function findStudy(term){
 }
 function catalog(){
  page=bookPage;if(french)nav();else if($('nav').querySelectorAll)for(const button of $('nav').querySelectorAll('button'))button.classList.toggle('active',button.textContent===page);
- root.innerHTML=`<div class="academy"><div class="topline"><h2>${tr('Course directory','Sommaire des cours')}</h2>${levelButtons()}</div><label>${tr('Search by concept, reference or note','Chercher une notion, une référence ou une note')}<input type="search" id="study-search" placeholder="${tr('e.g. 6.01, downtime','Ex. ANOVA, D03')}"></label>${referenceGuide()}<div class="outline" id="study-results"></div></div>`;
+ root.innerHTML=`<div class="academy"><div class="topline"><h2>${tr('Course directory','Sommaire des cours')}</h2>${levelButtons()}</div><label>${tr('Search by concept, reference or note','Chercher une notion, une référence ou une note')}<input type="search" id="study-search" placeholder="${tr('e.g. 6.01, downtime','Ex. ANOVA, D03')}"></label>${referenceGuide()}${bookIndex(currentList())}<div class="outline" id="study-results"></div></div>`;
  findStudy('');window.scrollTo(0,0)
 }
 function reader(id){
@@ -80,7 +80,7 @@ function reader(id){
  const paired=french?[]:m.lessons.filter(t=>t.topic===l.topic&&t.id!==l.id);
  const related=paired.length?'<h3>Same topic</h3>'+outline(paired):'';
  const sections=[
- [tr('Understand','Comprendre'),goal+(french?l.theory:[l.theory]).map(para).join('')+deep+interactive(l)],
+ [tr('Understand','Comprendre'),goal+(french?l.theory:[l.theory]).map(para).join('')+deep+interactive(l)+bookNotes(l)],
  [tr('Worked example','Exemple commenté'),`<div class="worked">${para(l.example)}</div>`+(french?'':`<h3>Exam trap</h3>${para(l.trap)}`+seminar(l))],
  [tr('Practise','À toi de jouer'),(french?check(l.exercise,l.solution)+'<h3>Cas de synthèse</h3>':'')+(l.workshop?'<h4>'+tr('Decision exercise','Mise en situation')+'</h4>'+check(l.workshop.prompt,l.workshop.solution):'')+(french?diagram(l):'')+drills+related+(french?'':`<details><summary>Module case · ${safe(m.case.title)}</summary>${check(m.case.scenario,m.case.solution)}</details>`)],
  [tr('Review','Réviser'),`<label>${tr('Explain the decision in your own words','Explique la méthode avec tes mots')}<textarea id="study-note" rows="4" placeholder="${tr('My notes…','Mes notes…')}">${safe(S.notes?.[l.id]||'')}</textarea></label><small>${tr('Notes are local and included in progress exports.','Notes locales incluses dans l’export de progression.')}</small><p>${score.seen}/${items.length} ${tr('questions attempted','QCM traités')} · ${score.attempts?score.accuracy+'%': '—'} ${tr('accuracy','de réussite')}</p>${act('test',tr('Test this lesson','QCM du chapitre'),l.id,'solid')}${act('done',S.read[l.id]?tr('✓ Studied · undo','✓ Étudié · annuler'):tr('Mark as studied','Marquer comme étudié'),l.id)}<p class="muted">${french?safe(l.refs):'IAM Syllabi v2.0 · '+safe(l.topic)+' · pp. '+safe(g?.pages||'see syllabus')} · ${act('refs',tr('Further reading','Sources'))}</p>`]
@@ -106,6 +106,12 @@ root.addEventListener('click',e=>{
  const b=e.target.closest('[data-learn]');if(!b)return;
  const v=b.dataset.value;
  switch(b.dataset.learn){
+ case 'book':{
+   const [id,n]=v.split(':');reader(id);
+   const target=$('reading-'+id+'-'+n);
+   if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
+   break;
+ }
  case 'lesson':reader(v);break;
  case 'catalog':catalog();break;
  case 'module':catalog();for(const box of $('study-results').querySelectorAll('details'))if(shelf().find(m=>m.id===v)?.title&&box.querySelector('summary').textContent.startsWith(shelf().find(m=>m.id===v).title)){box.open=true;box.scrollIntoView({block:'start'})}break;
@@ -120,6 +126,15 @@ root.addEventListener('click',e=>{
  case 'done':S.read[v]=!S.read[v];save();reader(v);$('step-3').scrollIntoView({block:'start'});break;
  }
 });
+function bookNotes(l){
+ if(!l.book)return '';
+ return l.book.map((b,j)=>`<section class="book-block" id="reading-${l.id}-${j}" tabindex="-1"><small>${safe(b.ref)}</small><h3>${safe(b.title)}</h3>${b.body.map(t=>'<p>'+safe(t)+'</p>').join('')}<div class="challenge"><strong>${safe(b.ask)}</strong><details><summary>${tr('Check your reasoning','Comparer mon raisonnement')}</summary><p>${safe(b.answer)}</p></details></div></section>`).join('')
+}
+function bookIndex(items){
+ const entries=items.flatMap(l=>(l.book||[]).map((b,j)=>({b,l,j}))).sort((x,y)=>x.b.order-y.b.order);
+ return `<details class="saved"><summary>${tr('Book exercises','Exercices du manuel et lecture critique')} · ${entries.length}</summary><p>${tr('Original exercises by reading. Select Diploma for all 11.','Exercices originaux classés par chapitre. Choisis Green pour les 26 études.')}</p><div class="outline">${entries.map(({l,b,j})=>act('book','<span>'+safe(l.id)+'</span><strong>'+safe(b.title)+'<br><small>'+safe(b.ref)+'</small></strong>',l.id+':'+j)).join('')}</div></details>`
+}
+
 function referenceGuide(){
  const ls=currentList();
  return `<details class="saved"><summary>${tr('Read by book · Anatomy v4 / GFMAM v3','Étudier par chapitre du manuel CSSC')}</summary><p>${tr('Suggested links to the course. Select Diploma for all topics.','Correspondances pédagogiques. Choisis Green Belt pour afficher tous les cours.')}</p>${D.reading.map(r=>{

@@ -16,7 +16,7 @@ for(const q of qs){
  assert(q.options[q.answer]&&q.explanation);
  if(q.reasons)assert.equal(q.reasons.length,q.options.length)
 }
-const mem={},els={},get=id=>els[id]??={value:'',textContent:id==='dataset'?dataset:'',events:{},addEventListener(t,fn){(this.events[t]??=[]).push(fn)},style:{},classList:{toggle(){}}};
+const mem={},els={},get=id=>els[id]??={value:'',textContent:id==='dataset'?dataset:'',focus(){},scrollIntoView(){},events:{},addEventListener(t,fn){(this.events[t]??=[]).push(fn)},style:{},classList:{toggle(){}}};
 let backup;
 function boot(){
  const ctx=vm.createContext({document:{getElementById:get,addEventListener(){},createElement(){return {click(){}}}},
@@ -34,6 +34,15 @@ function boot(){
  assert(d.reading.every(r=>r.ids.every(id=>ls.some(l=>l.id===id))));
  assert.equal(new Set(ls.filter(l=>l.master).map(l=>lean?l.id:l.topic)).size,lean?62:58);
  ev('for(const [id,m] of Object.entries(models)) if(currentList().some(l=>l.id===id)){reader(id);assert(root.innerHTML.includes("projection"));for(let x=m[2];x<=m[3];x+=m[5])assert(!/NaN|Infinity|undefined/.test(readModel(id,x)))}');
+ const books=ls.flatMap(l=>(l.book||[]).map((b,j)=>({id:l.id,j,b})));
+ assert.equal(books.length,lean?26:11);
+ for(const {id,j,b} of books){
+  ev('home()');
+  assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.title)+'))'));
+  ev('root.events.click[0]({target:{closest(){return {dataset:{learn:"book",value:"'+id+':'+j+'"}}}}})');
+  assert(ev('root.innerHTML.includes("reading-'+id+'-'+j+'")'));
+  assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.answer)+'))'));
+ }
  const focus=lean?'M10':'M2-L04';
  ev('reader("'+focus+'")');
  ev('root.events.input[0]({target:{id:"study-note",value:"<test>"}})');
