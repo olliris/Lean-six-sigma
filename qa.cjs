@@ -16,7 +16,7 @@ for(const q of qs){
  assert(q.options[q.answer]&&q.explanation);
  if(q.reasons)assert.equal(q.reasons.length,q.options.length)
 }
-const mem={},els={},get=id=>els[id]??={value:'',textContent:id==='dataset'?dataset:'',addEventListener(){},style:{},classList:{toggle(){}}};
+const mem={},els={},get=id=>els[id]??={value:'',textContent:id==='dataset'?dataset:'',events:{},addEventListener(t,fn){(this.events[t]??=[]).push(fn)},style:{},classList:{toggle(){}}};
 let backup;
 function boot(){
  const ctx=vm.createContext({document:{getElementById:get,addEventListener(){},createElement(){return {click(){}}}},
@@ -26,6 +26,23 @@ function boot(){
 }
 (async()=>{
  let ev=boot();
+ for(const level of lean?["Y","G"]:["certificate","diploma"]){
+  ev('setLevel("'+level+'");catalog();findStudy("a");dashboard();home();assert(root.innerHTML.includes("launch"))');
+  ev('currentList().forEach(l=>{reader(l.id);assert(root.innerHTML.includes("step-3"));assert.equal(resumeId(currentList()),l.id);for(let t of l.master||[])assert(root.innerHTML.includes(safe(t.title)))})');
+ }
+ assert.equal(d.reading.length,lean?25:40);
+ assert(d.reading.every(r=>r.ids.every(id=>ls.some(l=>l.id===id))));
+ assert.equal(new Set(ls.filter(l=>l.master).map(l=>lean?l.id:l.topic)).size,lean?62:58);
+ ev('for(const [id,m] of Object.entries(models)) if(currentList().some(l=>l.id===id)){reader(id);assert(root.innerHTML.includes("projection"));for(let x=m[2];x<=m[3];x+=m[5])assert(!/NaN|Infinity|undefined/.test(readModel(id,x)))}');
+ const focus=lean?'M10':'M2-L04';
+ ev('reader("'+focus+'")');
+ ev('root.events.input[0]({target:{id:"study-note",value:"<test>"}})');
+ ev('root.events.input[0]({target:{id:"whatif",dataset:{model:"'+focus+'"},value:"16"}})');
+ assert(ev('$("projection").innerHTML.includes("'+(lean?'1.33':'Shortfall')+'")'));
+ ev('root.events.click[0]({target:{closest(){return {dataset:{learn:"star",value:"'+focus+'"}}}}})');
+ ev=boot();
+ ev('assert.equal(resumeId(currentList()),"'+focus+'");assert(S.bookmarks["'+focus+'"]);reader("'+focus+'");assert(root.innerHTML.includes("&lt;test&gt;"))');
+ ev('S.notes={sample:"test"};S.bookmarks={sample:true};S.large=true;save()');
  const drills=ls.flatMap(l=>l.drills||[]);
  assert.equal(drills.length,10);
  for(const l of ls.filter(l=>l.drills)){
@@ -40,7 +57,7 @@ function boot(){
  ev('flag();answer(0);answer(1);assert.equal(S.answers[S.session.ids[0]].n,1);assert(S.marks[S.session.ids[0]]);finish(false);exportProgress()');
  let json=await backup.text();ev('S.answers={};save()');
  await ev('importProgress({text:async()=>'+JSON.stringify(json)+'})');
- assert.equal(ev('Object.keys(S.answers).length'),1);assert.equal(ev('S.session'),null);
+ assert.equal(ev('Object.keys(S.answers).length'),1);assert.equal(ev('S.session'),null);assert(ev('S.large&&S.notes.sample==="test"&&S.bookmarks.sample'));
  for(const [k,e] of Object.entries(d.exams)){
  const start=lean?'startExam("'+k+'")':'setLevel("'+k+'");startExam()';
  ev(start);

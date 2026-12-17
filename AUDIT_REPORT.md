@@ -1,5 +1,113 @@
 # Lean Six Sigma · Rapport d’audit du 17 décembre 2026
 
+## Parcours guidé · 3.0
+
+Choisis Yellow ou Green sur l’accueil. La reprise mémorise la dernière leçon ouverte par niveau. Dans Cours, cherche une notion ou utilise le guide CSSC. Le sommaire de phase, Aa et l’étoile permettent de naviguer, agrandir et enregistrer une leçon. Réviser ouvre les notes et le QCM. Bilan détaillé donne accès au plan de révision et aux erreurs. Les notes sont locales et incluses dans l’export via Historique. Utilise des données fictives.
+
+Les 62 chapitres et 441 QCM antérieurs sont conservés. Chaque chapitre reçoit un approfondissement et un exercice corrigé. Cinq simulations portent sur l’attente, la capabilité, l’échantillon, le choix multicritère et la carte u. Le guide relie les 25 chapitres du manuel CSSC Lean Green Belt v2.0, août 2026, aux leçons. Les pages indiquent le début du chapitre. Les renvois servent à retrouver les thèmes. Les cas et hypothèses pédagogiques sont originaux.
+
+Les anciennes matrices ci-dessous restent des évaluations historiques. Chaque ligne précédemment partielle renvoie désormais à au moins un chapitre enrichi. Il reste à vérifier les sous-sections du manuel une à une, la reproduction des manipulations Excel et Minitab selon version, les variantes logicielles des tests et l’équivalence de difficulté des épreuves. Les limites des corrections QCM de la v2.2 restent applicables.
+
+Les commandes `node qa.cjs` et `python3 check_math.py` vérifient le rendu simulé, les niveaux, les sauvegardes, les examens et une sélection de calculs. Aucun test physique iOS ni validation exhaustive des affirmations ne se déduit de ces contrôles.
+
+
+Contrôles exécutés avec succès. Les 62 leçons, 441 QCM, formules, ateliers et cartes antérieurs restent intacts. Le test simulé parcourt les deux niveaux, la recherche, la reprise, la saisie et la restauration des notes, les favoris, les curseurs, les six formats d’examen et l’expiration. Les scripts Python incluent désormais des contrôles complémentaires sur la taille des échantillons, les fréquences, les distributions et les cartes. La matrice historique conserve ses appréciations antérieures.
+
+| ID | Approfondissement | Référence |
+|---|---|---|
+| D01 | Suivre un projet du problème au transfert | CSSC 2026, ch. 1 et 12 · ASQ Green I.C.1 |
+| D13 | Situer les écoles de pensée et choisir le bon niveau d’action | CSSC 2026, ch. 2–3 · PeopleCert Green 1.1.2 et 1.4.2 |
+| D04 | Du SIPOC à la carte des attentes | CSSC ch. 8 · ASQ Green I.B.2 et III.A |
+| D05 | Traduire une plainte en critère mesurable | CSSC ch. 6 et 9 · ASQ Green II.B.2 |
+| D06 | Sélectionner un projet et borner sa charte | CSSC ch. 10 et 13 · ASQ Green II.A.3 |
+| D07 | Constituer une équipe et traiter un désaccord | CSSC ch. 2, 8, 11 et 13 · ASQ Yellow I.D et II.B · Green II.F |
+| D09 | Utiliser les outils qualité dans un ordre utile | CSSC ch. 6 et 9 · ASQ Yellow I.E.1 |
+| D11 | Choisir parmi les sept outils de management | ASQ Green II.D |
+| D12 | Piloter calendrier, dépenses et modifications | CSSC ch. 11 · ASQ Green II.C.6–8 |
+| D14 | Évaluer un assistant de classement des ordres | CSSC 2026 ch. 4, p. 32 et suivantes · exemple construit |
+| D15 | Construire un tableau de bord qui déclenche une décision | ASQ Green I.A.3 |
+| M01 | Comparer ce qui est écrit, observé et enregistré | CSSC ch. 14 · ASQ Green III.A |
+| M02 | Construire un graphique reproductible dans un tableur | CSSC ch. 18, p. 232 s. · ASQ Green III.D.4 |
+| M04 | Vérifier si une loi normale est un modèle défendable | CSSC ch. 19 · NIST §1.3.3.21 |
+| M05 | Dimensionner une collecte représentative | CSSC ch. 14 et 23 · NIST §3.3.3.3 |
+| M06 | Passer d’une cause plausible à une hypothèse réfutable | CSSC ch. 7 et 15 · ASQ Yellow IV.B |
+| M07 | Choisir entre AMDEC de conception et de processus | CSSC ch. 14 · ASQ Green I.C.3 et II.C.7 |
+| M09 | Pourquoi séparer la variation des pièces de celle des mesures ? | CSSC ch. 14 · NIST §2.4 · PeopleCert 2.3.3–4 |
+| M11 | Maintenir une référence exploitable après le projet | PeopleCert 2.4.4 · CSSC ch. 17 et 24 |
+| M13 | Décoder une conversion en niveau sigma | ASQ Green III.F.4 · CSSC ch. 1 |
+| M14 | Identifier le mécanisme avant de choisir une loi continue | CSSC ch. 21, p. 312 s. · NIST §8.1.6.2 |
+| M15 | Savoir ce qui reste fixe dans une expérience discrète | CSSC ch. 21 |
+| A01 | Décomposer la variation avec une étude Multi-Vari | PeopleCert 3.1.1 · ASQ Green IV.A.1 |
+| A03 | Prévoir la puissance avant de collecter | CSSC ch. 22–23 · NIST §7.2.2.2 |
+| A05 | Lire un résultat de test sans surinterpréter la valeur p | CSSC ch. 22 · ASQ Green IV.B.2 |
+| A06 | Après le test global, choisir une comparaison défendable | NIST §7.4.3.3 · CSSC ch. 22–23 |
+| A07 | Mood, Kruskal-Wallis, Friedman ou Wilcoxon ? | PeopleCert Green 3.5.2–6 · NIST Dataplot, Median Test, Friedman, Signed Rank |
+| A08 | Lire une table de contingence à partir du mode de collecte | CSSC ch. 22 · NIST §7.4.5 |
+| A10 | Décider si une cause est assez étayée pour lancer un pilote | CSSC ch. 15 |
+| A12 | Distinguer correction, confinement et prévention de récidive | CSSC ch. 15–17 · ASQ Yellow IV.B, IV.D et V.B.4 |
+| A13 | Ajuster un modèle sans confondre deux usages du khi-deux | CSSC ch. 19 · NIST §1.3.5.15 |
+| I02 | Conduire un Kaizen sans déplacer la file | CSSC ch. 5 et 16 · ASQ Green V.C.3 |
+| I03 | Relier la TPM aux pertes de disponibilité, vitesse et qualité | ASQ Green VI.C.1 · CSSC ch. 5 |
+| I04 | Diagnostiquer une droite avant d’utiliser ses prévisions | CSSC ch. 20 · NIST §4.1.3.2 |
+| I05 | Distinguer courbure, interaction et colinéarité | PeopleCert Green 4.2.1–5 · NIST §4.4.5.2 |
+| I06 | Calculer une interaction dans un plan factoriel | ASQ Green V.A.2 |
+| I07 | Décider avant l’essai de ce qui autorise la généralisation | CSSC ch. 16 · ASQ Green V.B |
+| I08 | Dérouler une simulation de file à la main | ASQ Green V.B |
+| C03 | Construire une carte individuelle sans perdre la chronologie | CSSC ch. 24 · ASQ Green VI.A.3 |
+| C04 | Choisir ce que la variation interne doit représenter | CSSC ch. 18 et 24 · ASQ Green VI.A.3 |
+| C05 | Choisir la carte à partir du dénominateur | CSSC ch. 24 · ASQ Green VI.A.3 |
+| C06 | Calibrer la mémoire d’une carte de contrôle | NIST §§6.3.2.3–4 · CSSC ch. 24 |
+| C07 | Présenter la preuve et remettre les clés au propriétaire | CSSC ch. 17 et 25 · ASQ Green II.C.8 |
+| C10 | Former au standard et auditer son application | ASQ Green VI.A.3 et VI.B.3–4 |
+| D02 | Observer le flux depuis la demande initiale | CSSC ch. 5 |
+| D03 | Faire durer le 5S après la première semaine | CSSC ch. 5 |
+| D08 | Passer du défaut à la probabilité de traverser sans reprise | CSSC ch. 6 |
+| D10 | Calculer le rythme demandé et localiser la contrainte | CSSC ch. 5 et 8 |
+| M03 | Calculer la dispersion avec des données brutes | CSSC ch. 6 et 19 |
+| M08 | Séparer biais, linéarité et stabilité | NIST §2.4 · ASQ Green III.E |
+| M10 | Pourquoi une grande capabilité potentielle peut cacher un problème | NIST §6.1.6 · PeopleCert Green 2.4 |
+| M12 | Pourquoi rencontre-t-on les lois t, χ² et F ? | CSSC ch. 22 · NIST §7.4.3.3 |
+| A02 | Comprendre ce qui varie entre deux échantillons | CSSC ch. 22–23 |
+| A04 | Construire le raisonnement avant de sélectionner le test | CSSC ch. 22 · ASQ Green IV.B.2 |
+| A09 | Distinguer association globale et effet à charge égale | CSSC ch. 20 |
+| A11 | Relier un écart cible à des chemins de défaillance | ASQ Green IV · exercice complémentaire |
+| I01 | Sélectionner une solution sans laisser le score décider seul | CSSC ch. 16 |
+| I09 | Présenter une prévision qui résiste au temps | CSSC ch. 20 et 25 |
+| C01 | Écrire un plan de réaction exploitable pendant un shift | CSSC ch. 17 |
+| C02 | Décider si une intervention locale est justifiée | CSSC ch. 17 et 24 |
+| C08 | Défendre un projet DMAIC complet en revue | CSSC ch. 13–17 et 25 · projet fictif |
+| C09 | Relier le signal visuel à une action mesurable | CSSC ch. 5 et 17 |
+
+
+## Guide du manuel CSSC
+
+- CSSC · Ch. 1 · p. 1 · Y+G · Principes et résultats → D01, M13
+- CSSC · Ch. 2 · p. 12 · Y+G · Origines, acteurs et fonctions → D13, D07
+- CSSC · Ch. 3 · p. 23 · Y+G · Autres démarches qualité → D13
+- CSSC · Ch. 4 · p. 32 · Manuel · IA et décision humaine → D14
+- CSSC · Ch. 5 · p. 51 · Y+G · Flux et gaspillages → D02, D03, I02
+- CSSC · Ch. 6 · p. 67 · Y+G · Statistiques, Pareto, VOC et rendement → M03, D09, D05, D08
+- CSSC · Ch. 7 · p. 88 · Y+G · Problème et causes → D06, M06
+- CSSC · Ch. 8 · p. 97 · Y+G · Modélisation et responsabilités → D04, D07
+- CSSC · Ch. 9 · p. 114 · Y+G · Coûts et exigences → D05, D09
+- CSSC · Ch. 10 · p. 127 · Y+G · Sélection et viabilité → D06
+- CSSC · Ch. 11 · p. 141 · Y+G · Équipe, calendrier et budget → D07, D12
+- CSSC · Ch. 12 · p. 154 · Y+G · DMAIC et conception → D01
+- CSSC · Ch. 13 · p. 166 · G · Charte et limites → D06, D07
+- CSSC · Ch. 14 · p. 178 · G · Mesure, analyse des risques et référence → M01, M05, M07, M09
+- CSSC · Ch. 15 · p. 200 · G · Vérification causale → M06, A10
+- CSSC · Ch. 16 · p. 215 · G · Choix et essai → I01, I07, C07
+- CSSC · Ch. 17 · p. 224 · G · Transfert et pilotage → C01, C02, C07
+- CSSC · Ch. 18 · p. 232 · G · Graphiques et tableur → M02, C04
+- CSSC · Ch. 19 · p. 260 · G · Normale et ajustement → M04, A13
+- CSSC · Ch. 20 · p. 289 · G · Corrélation et prédiction → A09, I04
+- CSSC · Ch. 21 · p. 312 · G · Autres lois → M04, M14, M15
+- CSSC · Ch. 22 · p. 343 · G · Inférence → A03, A04, A05, A06, A07, A08
+- CSSC · Ch. 23 · p. 364 · G · Dimensionnement → M05, A03, A06
+- CSSC · Ch. 24 · p. 382 · G · Cartes et signaux → C03, C04, C05, C06
+- CSSC · Ch. 25 · p. 415 · G · Communication des résultats → C07, I09
+
+
 **Validation partielle.** La correspondance avec les programmes situe les notions et les exercices. Elle ne démontre ni l’équivalence de difficulté ni la réussite à l’examen. Révision initiale 2f2ee300c452cb242b2e670e1172742155180bf8.
 
 ## Deuxième passe · v2.2

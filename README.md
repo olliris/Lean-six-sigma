@@ -1,5 +1,16 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## Parcours guidé · 3.0
+
+Choisis Yellow ou Green sur l’accueil. La reprise mémorise la dernière leçon ouverte par niveau. Dans Cours, cherche une notion ou utilise le guide CSSC. Le sommaire de phase, Aa et l’étoile permettent de naviguer, agrandir et enregistrer une leçon. Réviser ouvre les notes et le QCM. Bilan détaillé donne accès au plan de révision et aux erreurs. Les notes sont locales et incluses dans l’export via Historique. Utilise des données fictives.
+
+Les 62 chapitres et 441 QCM antérieurs sont conservés. Chaque chapitre reçoit un approfondissement et un exercice corrigé. Cinq simulations portent sur l’attente, la capabilité, l’échantillon, le choix multicritère et la carte u. Le guide relie les 25 chapitres du manuel CSSC Lean Green Belt v2.0, août 2026, aux leçons. Les pages indiquent le début du chapitre. Les renvois servent à retrouver les thèmes. Les cas et hypothèses pédagogiques sont originaux.
+
+Les anciennes matrices ci-dessous restent des évaluations historiques. Chaque ligne précédemment partielle renvoie désormais à au moins un chapitre enrichi. Il reste à vérifier les sous-sections du manuel une à une, la reproduction des manipulations Excel et Minitab selon version, les variantes logicielles des tests et l’équivalence de difficulté des épreuves. Les limites des corrections QCM de la v2.2 restent applicables.
+
+Les commandes `node qa.cjs` et `python3 check_math.py` vérifient le rendu simulé, les niveaux, les sauvegardes, les examens et une sélection de calculs. Aucun test physique iOS ni validation exhaustive des affirmations ne se déduit de ces contrôles.
+
+
 Site d'apprentissage autonome en français. Aucune dépendance externe ni compte utilisateur. Les exemples sont fictifs, les QCM originaux ; il ne s'agit pas d'une formation accréditée ni d'une banque d'examen officielle.
 
 [Audit, matrices et tests](AUDIT_REPORT.md) · [Notes](study_notes.md)
@@ -16,7 +27,7 @@ Site d'apprentissage autonome en français. Aucune dépendance externe ni compte
 
 ## Révision
 
-Le plan de révision sur l’accueil et dans Cours indique les chapitres lus et les questions réussies à la dernière tentative. Les références sont des rapprochements pédagogiques PeopleCert Green 2021 / ASQ CSSGB 2022. Certains chapitres communs dépassent le niveau Yellow.
+Le plan de révision dans Bilan détaillé indique les chapitres lus et les questions réussies à la dernière tentative. Les références sont des rapprochements pédagogiques PeopleCert Green 2021 / ASQ CSSGB 2022. Certains chapitres communs dépassent le niveau Yellow.
 
 Résous les cas sur papier avant de déplier la correction. Reprends les calculs avec un tableur, indique les hypothèses, puis explique la décision que tu prendrais. Les simulations diversifient les chapitres avant de reprendre une deuxième question du même chapitre. Le mode ASQ sépare les 11 questions générales des 20 de Define. Les classements des questions entre domaines restent approximatifs.
 

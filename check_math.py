@@ -86,3 +86,25 @@ for q,val in zip([q for q in qs if q['id'].startswith('Transfer-')],transfer,str
  hits=[j for j,o in enumerate(q['options']) if abs(val-nums(o)[0]*(-1 if o.startswith('−') else 1))<.00001]
  assert hits==[q['answer']],(q['id'],val,hits)
 print('10 transfer questions + case checkpoints OK')
+
+assert round(2500/300,2)==8.33 and round(500/300,2)==1.67
+assert (15/20,15/50,15/100)==(.75,.3,.15)
+assert (2+max(5,3)+2,2+5+3+2)==(9,12)
+assert 12/800*1e6==15000 and 171/200==.855
+assert (420/70,420/7,420/6)==(6,60,70)
+assert st.variance([2,4,4,6,9])==7
+assert round(1-st.NormalDist().cdf(2),5)==.02275
+n=1.96**2*.25/.05**2
+assert (ceil(n),ceil(ceil(n)/.8),round(n/(1+(n-1)/600),2))==(385,482,234.44)
+assert round(exp(-.75),4)==.4724 and round(2*.8*.2*.8,3)==.256
+assert [ceil(2*(1.96+.84)**2*36/d**2) for d in (3,1.5)]==[63,251]
+assert round(4*6**2/10,1)==14.4 and round(5*sqrt(1.04),2)==5.10
+assert 180*2/480==.75 and (11-9)-(8-12)==6
+assert round(sqrt(29/3),2)==3.11
+mr=st.mean([2,1,2])
+assert [round(11.5+i*3*mr/1.128,2) for i in [-1,1]]==[7.07,15.93]
+assert round(mr*3.267,2)==5.45
+assert [round(.2+3*sqrt(.2/n),2) for n in (20,80)]==[.5,.35]
+se=sqrt((.2*.8+.12*.88)/150)
+assert [round(100*(.08+i*1.96*se),2) for i in [-1,1]]==[-.25,16.25]
+print('Guided Lean examples OK')
