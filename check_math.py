@@ -33,7 +33,7 @@ def expected(j,v):
  if j<284:return a+c*(b-a)
  return a/b
 qs=json.loads(Path(__file__).with_name('course.json').read_text())['questions']
-def nums(s):return [float(x.replace(',','.')) for x in re.findall(r'\d+(?:,\d+)?',s.replace('\u202f',''))]
+def nums(s):return [float(x.replace(',','.')) for x in re.findall(r'\d+(?:,\d+)?',re.sub(r'(?<=\d) (?=\d{3}\b)', '', s.replace(' ','')))]
 for j in range(128,289):
  q=next(q for q in qs if q['id']==f'LSS-{j:03}')
  v=nums(q['stem'])
@@ -234,4 +234,212 @@ for col,expected in [(1,(9,8,17)),(3,(8,7,16))]:
 rates=[100*x/y for x,y in zip([105,95,125,140,215,200,190,245,225,270,285,250],[3500,2200,2500,2800,3000,2900,2700,3300,3100,3700,4000,4200])]
 assert round(median(rates),5)==6.96679 and round(1400/300,2)==4.67 and round(100*.95**20,2)==35.85
 print('Ch14 FMEA, bias, R&R and baseline OK')
+
+
+
+def _cssc15_17():
+    from statistics import median,quantiles,correlation,linear_regression,NormalDist
+    from math import prod
+    den=[3512,2779,1575,1142,945,847,702,502,1241]
+    assert sum(den)==13245 and round(sum(den[:2])*100/sum(den),2)==47.50
+    c=[9.9,10.2,11.6,12.7,13.8,13.4,13.4,13.9,15.2,15.8,15.7,16.2,16.7,18.9,19.4,20.1,29]
+    a=[4.1,4.1,4.5,4.6,4.7,7.5,8.3,8.9,9.7,9.8,10.1,11.6,13.5,13.7,14.8,14.9,15]
+    q1,m,q3=quantiles(c,method='exclusive')
+    assert [round(x,3)for x in (q1,m,q3,q3+1.5*(q3-q1))]==[13.05,15.2,17.8,24.925]
+    assert median(a)==9.7 and quantiles(a)[2]-quantiles(a)[0]>q3-q1
+    x=[9,8,4,7,2,6,1,8,5,4,3,7,9,5,1,5,6,7,4,2,9,5,4,8,2]
+    y=[10,4,9,7,8,7,9,9,14,10,12,7,9,4,9,7,8,14,13,10,12,12,8,6,10]
+    assert (sum(x),sum(y),median(x),median(y))==(131,228,5,9) and (sum(y)-sum(x))/25==3.88
+    z=list(range(200,476,25))
+    ratings=[1,1.2,2.2,2.4,4,5,5.2,6.2,8,8.9,9.5,10]
+    slope,b=linear_regression(z,ratings)
+    assert round(correlation(z,ratings),3)==.992 and round(slope,5)==.03572 and round(b,3)==-6.756 and round(slope*25,3)==.893
+    assert [prod(v) for v in [(5,7,7),(3,1,5),(7,3,3),(10,7,7),(8,6,7),(6,9,6),(8,5,7)]]==[245,15,63,490,336,324,280]
+    assert round(50000/13000,2)==3.85
+    disc=[v/1.05**t for t,v in enumerate([-40000,13000,28000,43000])]
+    assert round(sum(disc),2)==34922.79 and round(sum(disc[:3]),2)==-2222.22
+    assert round(2*NormalDist().cdf(-3),5)==.00270
+    assert round(min(5-4.2,4.2-3)/(.25*3),2)==1.07 and round((5-3)/(.25*6),2)==1.33
+_cssc15_17()
+assert 8*6*5==240 and 8*3*2==48
+assert round(3*1.33,2)==3.99
+assert 500*15*45/60==5625
+assert 9*4*5==180<216==6*6*6
+
+
+
+def _cssc18_19():
+    from statistics import NormalDist,mean,stdev,median
+    from bisect import bisect_left
+    from math import isclose,comb
+    from collections import Counter
+    # Totals and ordering of the charts, pp. 233–249.
+    assert 34 / 10 == 3.4 and round(100*34/sum([10,5,2,9,34,7,3]),2)==48.57
+    assert [a+b for a,b in zip([35,40,57,90,42,77,57,45,72,64,98,89,77,54],[43,49,50,28,107,70,48,45,25,21,80,109,68,3])]==[78,89,107,118,149,147,105,90,97,85,178,198,145,57]
+    assert [sum(t) for t in [(7,3,0),(1,1,1),(5,8,2)]]==[10,3,15]
+    assert (round(400/24,1),round(400/12,1))==(16.7,33.3)
+    assert round(800/17)==47 and (41+64)/sum([14,18,41,64,12,4,3,7,23,18])==105/204
+    assert 30*360/60==180 and 3/100>10/500
+    x=[24.1,25.2,24.7,28.3,27.1,26.4,25.4,21.4,24.5,23.5,27.5,29.5,24.5,26.8]
+    assert isclose(sum(x),358.9) and round(stdev(x),4)==2.115
+    assert [round(mean(x)+k*stdev(x),4)for k in [-3,-2,0,3]]==[19.2907,21.4057,25.6357,31.9807]
+    assert isclose(comb(6,2)/comb(20,2),30/380)
+    def bins(data,edges):
+        c=Counter(bisect_left(edges,z)for z in data)
+        return [c[j]for j in range(len(edges)+1)]
+    assert bins([-8,-5,-2,0,1,2,5,9],[-5,0,5,10])==[2,2,3,1,0]
+    assert bins([-5,-10,17,8,1,-2,3,10,-3,-13,5,12,41,48,-25,-5,43,36,4,-27,1,34,4,-7,-14],range(-30,51,10))==[0,2,3,5,8,2,0,2,3,0]
+    # Published observations, CSSC Green v2.0 pp. 269–270, for numerical replication only.
+    mass=[56.1,38.2,47.1,48.1,60.1,45.8,33.4,49.2,53.1,41.8,19.2,49.3,49.0,61.8,42.4,53.2,61.6,20.8,55.2,57.5,48.8,28.9,33.8,53.2,58,47.3,51.4,61.5,58.9,60.4,30.7,52.5,40.7,44.8,54.6,61.6,31,52.7,47.5,26.3,71.3,61.8,51.9,43.9,50,47.4,61.9,51.8,50.4,61]
+    assert len(mass)==50 and round(sum(mass),1)==2438.9 and median(mass)==50.2
+    assert mean(mass)==48.778 and round(stdev(mass),6)==11.444013
+    edges=range(10,76,5)
+    obs=bins(mass,edges)
+    assert obs==[0,0,1,1,2,4,1,5,11,10,5,9,0,1,0]
+    model=NormalDist(mean(mass),stdev(mass))
+    cdf=[0]+[model.cdf(z)for z in edges]+[1]
+    expected=[50*(b-a)for a,b in zip(cdf,cdf[1:])]
+    contributions=[(a-b)**2/b for a,b in zip(obs,expected)]
+    assert round(sum(contributions[:-1]),4)==16.7333
+    assert round(sum(expected[:-1]),4)==49.4514 and sum(t<5 for t in expected[:-1])==9
+    assert round(expected[7],4)==7.4561 and round(contributions[7],4)==.8091
+    assert round(expected[-1],4)==.5486
+    m=NormalDist(48.778,11.444)
+    assert round(m.pdf(50),5)==.03466 and round(m.cdf(50.5)-m.cdf(49.5),5)==.03465
+    assert round(m.cdf(50),5)==.54252 and round(m.inv_cdf(.2),4)==39.1465 and round(m.inv_cdf(.8),4)==58.4095
+    assert [round(100*(2*NormalDist().cdf(z)-1),2)for z in range(1,4)]==[68.27,95.45,99.73]
+_cssc18_19()
+print('CSSC ch. 18–19 · charts, proportions, Xbar, histograms, 50 raw observations, tails and quantiles OK')
+from statistics import NormalDist as _cssc19norm
+assert round(_cssc19norm(40,5).inv_cdf(.8),2)==44.21
+assert sum(0 < n <= 5 for n in (0,1,5,6,8,12))==2
+assert round((8+2+0+5)/25,2)==.60 and 48-(-27)==75
+
+
+
+def check_cssc_ch20_21():
+    from math import exp, comb, log, sqrt, factorial
+    from statistics import NormalDist, correlation, linear_regression, mean
+    ys=[[30,35,37,40,41,48,57,55,59,62,63,65],[70,68,63,62,55,47,42,41,38,36,31,25],[35,48,75,25,50,34,48,31,24,41,71,55],[30,31,38,24,35,49,45,59,42,65,64,59]]
+    t=list(range(1,13))
+    assert [round(correlation(t,y),4)for y in ys]==[.9812,-.9898,.1078,.8606]
+    slope,b=linear_regression(t,ys[0])
+    ss=sum((y-b-slope*x)**2 for x,y in zip(t,ys[0]))
+    assert [round(slope,5),round(b,5),round(ss,3),round(sqrt(ss/10),3)]==[3.34965,27.56061,62.184,2.494]
+    assert [round(b+slope*x,2) for x in [5,25]]==[44.31,111.30]
+    assert [round((y-b)/slope,2) for y in [40,50]]==[3.71,6.70]
+    assert round(1-(1-correlation(t,ys[0])**2)*11/10,5)==.95896
+    assert round(correlation(t,ys[2])**2,4)==.0116
+    x=[1,2,3,4];y=[8,6,7,3]
+    assert sum(a*b for a,b in zip(x,y))==53 and sum((a-mean(x))**2 for a in x)==5
+    assert sum((a-mean(y))**2 for a in y)==14
+    assert round(correlation(x,y),3)==-.837 and linear_regression(x,y)==(-1.4,9.5)
+    assert round(7-(9.5-1.4*3),1)==1.7 and correlation([-1,0,1],[1,0,1])==0
+    assert 12-(8+2*3)==-2
+    assert round(NormalDist(2,2).cdf(0)*100,2)==15.87
+    assert round(log(2)*2,3)==1.386 and round(exp(-.5)-exp(-1.5),5)==.38340
+    assert round(4*exp(.125),2)==4.53 and round(4*exp(NormalDist().inv_cdf(.95)*.5),2)==9.10
+    assert round(1000*sqrt(-log(.9)),2)==324.59 and round(100*4/(8*7),2)==7.14
+    assert (10-8)/(10-2)==.25 and 2/(2+8)==.2 and 3*2==6
+    binom=lambda k,p:comb(20,k)*p**k*(1-p)**(20-k)
+    assert [round(binom(k,.05),5)for k in (0,1,4)]==[.35849,.37735,.01333]
+    p0,p1=[binom(k,.00621)for k in (0,1)]
+    assert [round(v,5)for v in [p0,p1,1-p0,1-p0-p1]]==[.88286,.11034,.11714,.00680]
+    assert mean([5,8,5,5,4,7,4,12,3,6,9,9,7,3,6,5,7,6,4,5,5,2,4,7,6])==5.76
+    ps=[exp(-10)*10**k/factorial(k)for k in range(16)]
+    assert round(ps[15],5)==.03472 and round(1-sum(ps[:15]),5)==.08346 and round(100*(1-sum(ps)),2)==4.87
+    assert round(.9**3*.1,4)==.0729 and round(comb(3,2)*.1**3*.9,4)==.0027 and 3/.1==30
+    assert 1000*.001*5000/2-1500==1000 and 1000*.1*30==3000
+    print('CSSC ch. 20–21 · Pearson, regression, distributions and costs OK')
+check_cssc_ch20_21()
+
+
+
+def cssc_ch22_23_checks():
+    from math import comb, sqrt, isclose, ceil
+    from statistics import NormalDist
+    def tail(n,k,p):
+        return sum(comb(n,j)*p**j*(1-p)**(n-j) for j in range(k,n+1))
+    assert round(tail(142,38,.2),5)==.03130 and round(38/142*100,2)==26.76
+    assert round((175-168)*sqrt(500)/2.2,2)==71.15
+    assert round(1-.95**12,4)==.4596
+    assert (15-13)/(4/sqrt(16))==2
+    assert 4*7+3*22==94 and 40*41//2-94==726 and round(tail(52,33,.5),4)==.0352
+    assert round(100*33/52,2)==63.46
+    assert ceil((1.96*4)**2)==62 and 43*26==1118 and 2*106==212
+    z=NormalDist().inv_cdf
+    assert [ceil(((z(.975)+z(P))/diff)**2)for diff in [.5,1,2]for P in [.8,.9]]==[32,43,8,11,2,3]
+    assert [round(((z(.95)*sqrt(.08*.92)+z(P)*sqrt(.03*.97))/.05)**2,2)for P in [.8,.9]]==[139.15,176.81]
+    assert [round(1-tail(140,k+1,p),4)for k,p in [(5,.08),(6,.08),(5,.03)]]==[.0284,.0629,.7552]
+    assert round(2*((z(.95)+z(.8))*5.83/2)**2,2)==105.07
+    try:
+        from scipy.stats import t,nct
+    except ImportError:
+        print('CSSC ch.22–23 · SciPy absent, tests t non centraux ignorés')
+        return
+    a,b=[(ss-s*s/34)/33/34 for ss,s in [(7860,468),(6440,436)]]
+    se=sqrt(a+b)
+    df=(a+b)**2/((a*a+b*b)/33)
+    test=(468-436)/34/se
+    assert round(df,2)==62.09 and round(test,4)==.6621 and round(t.sf(test,df),4)==.2552
+    assert round((468-436)/34-t.ppf(.95,df)*se,2)==-1.43
+    def power(n,d,g):
+        df=g*(n-1)
+        return nct.sf(t.ppf(.95,df),df,d*sqrt(n/g)/(2.2 if g==1 else 5.83))
+    for g,targets in [(1,[122,168,32,43,9,12]),(2,[1682,2330,421,583,106,147])]:
+        for n,(delta,p) in zip(targets,[(d,p)for d in [.5,1,2]for p in [.8,.9]]):
+            assert power(n-1,delta,g)<p<=power(n,delta,g)
+    assert power(35,1.1,1)<.9<=power(36,1.1,1)
+    assert [round(power(18,d,1),4)for d in [.5,1.1,2]]==[.2361,.6521,.9799]
+    assert [round(power(34,d,2),4)for d in [1,2]]==[.1724,.4033]
+    print('CSSC ch. 22–23 · Welch, proportions, rank sums, power and sample sizes OK')
+cssc_ch22_23_checks()
+
+
+
+def cssc_ch24_25():
+    from statistics import mean, stdev
+    from math import sqrt, gamma, pi
+    from itertools import accumulate
+    # Student survival probability, numerically integrated without external libraries
+    def sf(t,df):
+        h=abs(t)/2000
+        norm=gamma((df+1)/2)/(sqrt(df*pi)*gamma(df/2))
+        return .5-norm*h*sum((1+(h*(k+.5))**2/df)**(-(df+1)/2) for k in range(2000))
+    assert (14+12+15+11+10)/5==12.4 and (25+10+13+15+9)/5==14.4
+    # Derived sufficient statistics of 10 groups, CSSC pp. 390–391
+    means=[62,72,59,65,57,64,53,53,64,60]
+    ranges=[5,16,5,5,8,4,2,7,4,7]
+    assert sum(means)==609 and sum(ranges)==63 and max(ranges)==16
+    x=sum(means)/50
+    r=mean(ranges)
+    assert round(x-.577*r,3)==8.545 and round(x+.577*r,3)==15.815 and round(2.114*r,2)==13.32
+    assert (abs(24-16),abs(16-15))==(8,1) and round(3.267*43/21,2)==6.69
+    assert 25-1==24
+    p=43/2000
+    assert round(p+3*sqrt(p*(1-p)/100),4)==.065
+    diff=[2,2,3,-2,-3,-1,1,-1,-1,2,1,-1,1,1,1,-1,5,-2,-1]
+    backlog=list(accumulate(diff))
+    assert backlog[-1]==179-173==6 and backlog[16]==9
+    se=stdev(diff)/sqrt(len(diff))
+    assert round(mean(diff)/se,3)==.688 and round(2*sf(mean(diff)/se,18),3)==.500
+    assert (round(mean(diff)-se*2.100922,2),round(mean(diff)+se*2.100922,2))==(-.65,1.28)
+    a,b=4.0,6.35
+    v,w=2.76**2/23,3.11**2/23
+    t=(a-b)/sqrt(v+w)
+    df=(v+w)**2/((v*v+w*w)/22)
+    assert round(t,2)==-2.71 and round(sf(t,df),3)==.005
+    c=296/21
+    assert (round(c-3*sqrt(c),2),round(c+3*sqrt(c),2))==(2.83,25.36)
+    assert round(26/115,3)==.226 and round(900/115,2)==7.83
+    assert 15/250==.5*12/100 and (80+50+35)/200==.825
+    print('CSSC ch. 24–25 · charts, hourly backlog and Welch OK')
+cssc_ch24_25()
+
+
+# The first block in this file recalculates the entire original LSS-128 to LSS-288 series.
+for item in qs:
+ if re.fullmatch('LSS-[0-9]{3}',item['id']) and 128<=int(item['id'][4:])<=288:
+  assert len(set(item['reasons']))==4,item['id']
+  assert item['reasons'][item['answer']]==item['explanation'],item['id']
 

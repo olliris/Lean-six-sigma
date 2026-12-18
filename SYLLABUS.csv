@@ -167,88 +167,88 @@ B165,G,14,Variation des opérateurs et répétitions,M09,"p.187–191 accord, r�
 B166,G,14,Exécution du relevé,M01,p.191–193 plan stratifié et incidence des dossiers ouverts,LSS-074,reviewed
 B167,G,14,Performance de référence,M11,p.193–198 médiane des taux et exposition,LSS-089,reviewed
 B168,G,14,Passage en analyse,M11,p.199 revue de la mesure et limites avant décision,LSS-021,reviewed
-B169,G,15,Recherche de causes,M06,,,pending
-B170,G,15,Arborescence d’Ishikawa,M06,,,pending
-B171,G,15,Plan de confirmation,M06,,,pending
-B172,G,15,Lecture graphique,A01,,,pending
-B173,G,15,Preuve statistique,A10,,,pending
-B174,G,15,Passage en amélioration,A10,,,pending
-B175,G,16,Classement multicritère,I01,,,pending
-B176,G,16,Comparer coûts et gains,D09,,,pending
-B177,G,16,Prototype opérationnel,I07,,,pending
-B178,G,16,Déploiement,I07,,,pending
-B179,G,16,Procédures,I07,,,pending
-B180,G,16,Apprentissage des gestes,I07,,,pending
-B181,G,16,Passage au propriétaire,I07,,,pending
-B182,G,16,Passage au contrôle,I07,,,pending
-B183,G,17,Actualisation du risque résiduel,M07,,,pending
-B184,G,17,Consignes de surveillance,C07,,,pending
-B185,G,17,Signaux visuels,C09,,,pending
-B186,G,17,Lecture des cartes,C02,,,pending
-B187,G,17,Stabilité et aptitude,M10,,,pending
-B188,G,17,Retour d’expérience,C07,,,pending
-B189,G,17,Clôture du projet,C07,,,pending
-B190,G,18,Choix de représentation,M02,,,pending
-B191,G,18,Comparer des catégories,M02,,,pending
-B192,G,18,Parts d’un total,M02,,,pending
-B193,G,18,Nuage de points,M02,,,pending
-B194,G,18,Limites des moyennes à la main,C04,,,pending
-B195,G,18,Modules complémentaires du tableur,M02,,,pending
-B196,G,19,Choix d’une loi,M04,,,pending
-B197,G,19,Probabilités appliquées,M04,,,pending
-B198,G,19,Distribution par classes,M02,,,pending
-B199,G,19,Histogramme sur tableur,M02,,,pending
-B200,G,19,Modèle gaussien,M04,,,pending
-B201,G,19,Ajustement par classes,A13,,,pending
-B202,G,19,Lecture des aires normales,M04,,,pending
-B203,G,20,Association,A09,,,pending
-B204,G,20,Intensité et sens,A09,,,pending
-B205,G,20,Deux calculs sur tableur,A09,,,pending
-B206,G,20,Droite de prédiction,I04,,,pending
-B207,G,20,Sortie de régression,I04,,,pending
-B208,G,20,Interprétation métier,I04,,,pending
-B209,G,21,Référence normale,M04,,,pending
-B210,G,21,Variables continues asymétriques,M04,,,pending
-B211,G,21,Durée lognormale,M14,,,pending
-B212,G,21,Durée Weibull,M14,,,pending
-B213,G,21,Autres lois continues,M14,,,pending
-B214,G,21,Comptage discret,M04,,,pending
-B215,G,21,Succès sur essais,M04,,,pending
-B216,G,21,Occurrences dans le temps,M04,,,pending
-B217,G,21,Autres modèles discrets,M15,,,pending
-B218,G,21,Choisir selon le mécanisme,M15,,,pending
-B219,G,22,Logique de décision,A03,,,pending
-B220,G,22,Arbre de choix,A04,,,pending
-B221,G,22,Comparer des fréquences,A08,,,pending
-B222,G,22,Mesures normales,A05,,,pending
-B223,G,22,Approches par rangs,A07,,,pending
-B224,G,22,Utilité du test,A03,,,pending
-B225,G,22,Séquence de calcul,A03,,,pending
-B226,G,22,Étude guidée,A03,,,pending
-B227,G,22,Usage selon la phase,A03,,,pending
-B228,G,22,Vocabulaire de décision,A03,,,pending
-B229,G,23,Deux risques d’erreur,A03,,,pending
-B230,G,23,Paramètres de dimensionnement,M05,,,pending
-B231,G,23,Choix des hypothèses,M05,,,pending
-B232,G,23,Adapter le calcul au plan,M05,,,pending
-B233,G,23,Interpréter une sortie de puissance,M05,,,pending
-B234,G,23,Moyenne unique,M05,,,pending
-B235,G,23,Proportion unique,M05,,,pending
-B236,G,23,Deux moyennes,M05,,,pending
-B237,G,23,Échantillon aléatoire,M05,,,pending
-B238,G,24,Sélection de carte,C06,,,pending
-B239,G,24,Configuration logicielle,C06,,,pending
-B240,G,24,Moyenne et dispersion,C04,,,pending
-B241,G,24,Mesures isolées,C03,,,pending
-B242,G,24,Proportion défaillante,C05,,,pending
-B243,G,24,Diagnostiquer un signal,C02,,,pending
-B244,G,24,Origine de la variation,C02,,,pending
-B245,G,24,Cartes complémentaires,C06,,,pending
-B246,G,25,Risques de communication,C07,,,pending
-B247,G,25,Justifier les chiffres,C07,,,pending
-B248,G,25,Synthèse pour décideur,C07,,,pending
-B249,G,25,Public concerné,C07,,,pending
-B250,G,25,Récit et graphique,C07,,,pending
-B251,G,25,Hiérarchie des messages,C07,,,pending
-B252,G,25,Limites des outils,C07,,,pending
-B253,G,25,Préserver le problème initial,C07,,,pending
+B169,G,15,Recherche de causes,M06,"p. 200–203 · Doublons, mécanismes et hypothèses concurrentes",LSS-081,reviewed
+B170,G,15,Arborescence d’Ishikawa,M06,p. 201–203 · Construction des branches et pourquoi successifs,Field-M06-1,reviewed
+B171,G,15,Plan de confirmation,M06,"p. 203–204 · Matrice de vérification, journaux et essai isolé",LSS-081,reviewed
+B172,G,15,Lecture graphique,A01,"p. 205–212 · Dénominateurs du Pareto, quartiles et comparaison de distributions",LSS-092,reviewed
+B173,G,15,Preuve statistique,A10,"p. 212–214 · Valeur p, corrélation recalculée et interaction",C6-15-A10,reviewed
+B174,G,15,Passage en amélioration,A10,"p. 214 · Revue des causes, effet utile et arbitrage",LSS-031,reviewed
+B175,G,16,Classement multicritère,I01,p. 215–218 · Matrice multiplicative et sensibilité au score,C6-15-I01,reviewed
+B176,G,16,Comparer coûts et gains,D09,"p. 218–220 · Coûts, capacité, récupération et VAN recalculée",LSS-153,reviewed
+B177,G,16,Prototype opérationnel,I07,"p. 220–222 · Pilote limité, comparaison et effets de contexte",LSS-115,reviewed
+B178,G,16,Déploiement,I07,p. 222 · Dépendances et décision de déploiement,LSS-038,reviewed
+B179,G,16,Procédures,I07,p. 222–223 · SOP à jour et maîtrise des versions,C6-15-I07,reviewed
+B180,G,16,Apprentissage des gestes,I07,p. 223 · Formation des relais et observation des exceptions,C6-15-I07,reviewed
+B181,G,16,Passage au propriétaire,I07,"p. 223 · Accès, relève et capacité de reprise",C6-15-I07,reviewed
+B182,G,16,Passage au contrôle,I07,p. 223 · Critères du jalon Improve et preuve avant extension,LSS-038,reviewed
+B183,G,17,Actualisation du risque résiduel,M07,p. 224–225 · Recotation documentée et voie de secours,LSS-082,reviewed
+B184,G,17,Consignes de surveillance,C07,p. 225–227 · Plan de contrôle du magasin et essai de réaction,LSS-045,reviewed
+B185,G,17,Signaux visuels,C09,"p. 227 · États visibles, escalade et résolution",LSS-126,reviewed
+B186,G,17,Lecture des cartes,C02,"p. 228–230 · Zones, huit règles et vérification avant recalcul",LSS-040,reviewed
+B187,G,17,Stabilité et aptitude,M10,p. 230–231 · Marge standardisée et comparaison Cp et Cpk,LSS-020,reviewed
+B188,G,17,Retour d’expérience,C07,p. 231 · Rétrospective et priorités futures,C6-15-C07,reviewed
+B189,G,17,Clôture du projet,C07,p. 231 · Clôture probante et bilan des gains,LSS-124,reviewed
+B190,G,18,Choix de représentation,M02,p. 232–235 · Choix entre comparaison des volumes et taux selon la décision,C6-18-A,reviewed
+B191,G,18,Comparer des catégories,M02,"p. 235–242 · Catégories ordonnées, juxtaposition, empilement et dénominateurs",C6-18-A,reviewed
+B192,G,18,Parts d’un total,M02,"p. 242–246 · Secteurs, catégories exclusives et sous-ensemble agrandi",C6-18-B,reviewed
+B193,G,18,Nuage de points,M02,"p. 246–249 · Couples numériques, axe XY et effet de l’exposition",C6-18-C,reviewed
+B194,G,18,Limites des moyennes à la main,C04,"p. 249–255 · Feuille à 14 moyennes, références fixes, repères ±1 à ±3, variation interne",LSS-042,reviewed
+B195,G,18,Modules complémentaires du tableur,M02,p. 255–259 · Activer l’Utilitaire d’analyse et repérer le module VBA,C6-18-D,reviewed
+B196,G,19,Choix d’une loi,M04,"p. 260–262 · Description du lot, inférence et choix du modèle",LSS-014,reviewed
+B197,G,19,Probabilités appliquées,M04,"p. 261–262 · Issues équiprobables, union et tirages successifs sans remise",C6-19-A,reviewed
+B198,G,19,Distribution par classes,M02,"p. 262–268 · Sens du retard, profils, largeur des classes et risques de mélange",C6-19-B,reviewed
+B199,G,19,Histogramme sur tableur,M02,"p. 269–273 · Plages Excel, inclusion des bornes et dépassement",C6-19-B,reviewed
+B200,G,19,Modèle gaussien,M04,"p. 274–275 · Hypothèse gaussienne, aires centrales et limites des conclusions",LSS-078,reviewed
+B201,G,19,Ajustement par classes,A13,"p. 275–287 · Effectifs reconstruits, queue manquante, conditions et décision",C6-19-C,reviewed
+B202,G,19,Lecture des aires normales,M04,p. 287–288 · De la densité à la probabilité et au quantile inverse,C6-19-D,reviewed
+B203,G,20,Association,A09,"p. 289–293 · nuage XY, dépendance quadratique, confusion par charge",LSS-105,reviewed
+B204,G,20,Intensité et sens,A09,"p. 293–295 · sommes centrées, signe et coefficient sans unité",Field-A09-1,reviewed
+B205,G,20,Deux calculs sur tableur,A09,"p. 294–299 · CORREL et matrice ToolPak, recalcul des quatre séries",C6-20-X,reviewed
+B206,G,20,Droite de prédiction,I04,p. 299–303 · estimation de la droite et résidu à trois dossiers,Field-I04-2,reviewed
+B207,G,20,Sortie de régression,I04,"p. 300–308 · lecture ANOVA, erreur résiduelle, Multiple R, R² et ajustement",C6-20-R,reviewed
+B208,G,20,Interprétation métier,I04,p. 308–311 · plage de fonctionnement et incertitude sur une nouvelle mesure,LSS-111,reviewed
+B209,G,21,Référence normale,M04,"p. 312–313 et 319 · aire normale sur un domaine exclu, limites du TCL",C6-21-N,reviewed
+B210,G,21,Variables continues asymétriques,M04,"p. 314–315 · densité et survie exponentielle, délai entre deux seuils",C6-21-N,reviewed
+B211,G,21,Durée lognormale,M14,"p. 316–317 · médiane, moyenne et quantile sur logarithmes des durées",C6-21-L,reviewed
+B212,G,21,Durée Weibull,M14,p. 318–319 · comparaison des formes et calcul de durée B10,Field-M14-1,reviewed
+B213,G,21,Autres lois continues,M14,"p. 319–326 · sept familles, comparaison des queues triangulaire et uniforme",C6-21-U,reviewed
+B214,G,21,Comptage discret,M04,"p. 327–331 · unité binaire, barre de probabilité et tirage sans remise",C6-21-B,reviewed
+B215,G,21,Succès sur essais,M04,p. 327–333 · calcul combinatoire et risque de lot touché,C6-21-B,reviewed
+B216,G,21,Occurrences dans le temps,M04,"p. 334–340 · taux et exposition, récurrence, seuil et file instantanée",C6-21-P,reviewed
+B217,G,21,Autres modèles discrets,M15,"p. 340–341 · rang du premier et du troisième rejet, conventions de comptage",Field-M15-1,reviewed
+B218,G,21,Choisir selon le mécanisme,M15,"p. 341–342 · coût attendu, prévention et coût net",C6-21-C,reviewed
+B219,G,22,Logique de décision,A03,"p. 343–345 · Population, hypothèses et probabilité conditionnelle",LSS-024,reviewed
+B220,G,22,Arbre de choix,A04,"p. 345–352 · Critère, dépendance et nombre de groupes",LSS-025,reviewed
+B221,G,22,Comparer des fréquences,A08,p. 346–347 et 354–355 · Test binomial exact et paires discordantes,LSS-104,reviewed
+B222,G,22,Mesures normales,A05,"p. 347–350 et 356–359 · Erreur standard, test t et lecture de Welch",LSS-224,reviewed
+B223,G,22,Approches par rangs,A07,"p. 351–352 et 359–362 · Rangs signés, égalités et groupes distincts",LSS-102,reviewed
+B224,G,22,Utilité du test,A03,p. 352–353 · Effet utile et incertitude sur le gain,Case-A03,reviewed
+B225,G,22,Séquence de calcul,A03,p. 353–354 · Protocole et décision avec α fixé,LSS-024,reviewed
+B226,G,22,Étude guidée,A03,p. 354–362 · Lire une sortie arrondie et distinguer l’effet,C6-22-A,reviewed
+B227,G,22,Usage selon la phase,A03,"p. 362–363 · Enquête, pilote et contrôles répétés",C6-22-B,reviewed
+B228,G,22,Vocabulaire de décision,A03,p. 363 · Interpréter la statistique sous H₀,LSS-024,reviewed
+B229,G,23,Deux risques d’erreur,A03,p. 364–366 · Coûts des erreurs et puissance pour un effet donné,LSS-095,reviewed
+B230,G,23,Paramètres de dimensionnement,M05,"p. 366–367 · Données, effet et risques de décision",C6-23-A,reviewed
+B231,G,23,Choix des hypothèses,M05,"p. 367–369 · Conversion confiance et seuil, hypothèses de dispersion",C6-23-B,reviewed
+B232,G,23,Adapter le calcul au plan,M05,p. 369–370 · Procédure de dimensionnement et cible fixe,LSS-180,reviewed
+B233,G,23,Interpréter une sortie de puissance,M05,p. 370–372 · Lecture des champs et de la puissance réelle,C6-23-A,reviewed
+B234,G,23,Moyenne unique,M05,p. 373–376 · Δ en unités physiques et différence standardisée,C6-23-C,reviewed
+B235,G,23,Proportion unique,M05,"p. 376–377 · Diminution de cinq points, loi exacte et approximation",C6-23-D,reviewed
+B236,G,23,Deux moyennes,M05,p. 378–381 · Effectif par groupe et sensibilité à Δ,C6-23-E,reviewed
+B237,G,23,Échantillon aléatoire,M05,p. 381 · Représentativité des équipes et dépendance,LSS-015,reviewed
+B238,G,24,Sélection de carte,C06,"p. 382–389 · type de donnée, exposition et choix de carte",C6-24-A,reviewed
+B239,G,24,Configuration logicielle,C06,p. 389–395 · saisie et cohérence des sous-groupes Minitab,C6-24-A,reviewed
+B240,G,24,Moyenne et dispersion,C04,p. 389–396 · dispersion de la deuxième heure et moyenne,C6-24-B,reviewed
+B241,G,24,Mesures isolées,C03,p. 396–399 · reconstruire les paires et localiser le saut,Case-C03,reviewed
+B242,G,24,Proportion défaillante,C05,"p. 386–389 et 399–413 · unités défaillantes, exposition et défauts",C6-24-C,reviewed
+B243,G,24,Diagnostiquer un signal,C02,"p. 403–408 · tickets en attente, non-rejet et dépendance",C6-24-D,reviewed
+B244,G,24,Origine de la variation,C02,p. 406–408 et 413 · événement assignable ou système à modifier,C6-24-E,reviewed
+B245,G,24,Cartes complémentaires,C06,p. 413–414 · composantes entre lots et faibles déplacements persistants,LSS-044,reviewed
+B246,G,25,Risques de communication,C07,p. 415–417 · limiter la surcharge sans cacher le biais de sélection,C6-25-A,reviewed
+B247,G,25,Justifier les chiffres,C07,"p. 417–419 · deux taux, exposition et portée de la preuve",C6-25-A,reviewed
+B248,G,25,Synthèse pour décideur,C07,"p. 417–421 · option, décision, limites et annexe",C6-25-B,reviewed
+B249,G,25,Public concerné,C07,"p. 418–421 · adapter direction, terrain, conformité et finance",C6-25-B,reviewed
+B250,G,25,Récit et graphique,C07,"p. 421–423 · question, comparaison et conclusion contextualisée",C6-25-C,reviewed
+B251,G,25,Hiérarchie des messages,C07,"p. 423–425 · moyenne, médiane, légende et lisibilité",C6-25-C,reviewed
+B252,G,25,Limites des outils,C07,"p. 426–428 · typologie, fréquence et limites du Pareto",C6-25-D,reviewed
+B253,G,25,Préserver le problème initial,C07,"p. 427–428 · critère principal, désaccord des analyses et exclusion",C6-25-E,reviewed

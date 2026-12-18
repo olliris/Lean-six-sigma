@@ -1026,6 +1026,24 @@ FTY de A = 90 %. Le rendement conditionnel de B sur ce flux est 81/90 = 90 %. Le
 
 ## D09 · COPQ, Pareto et bénéfices financiers
 
+#### Green · Calcul économique complet d’une solution
+
+*CSSC · Green · CSSC v2, ch. 16, p. 218–220*
+
+Compare à la situation sans changement. Recense acquisition, configuration, formation, interruption et support. Pour une vente supplémentaire, déduis aussi les dépenses associées. Distingue encaissements, dépenses évitées, capacité libérée et effets difficiles à monétiser. Demande à la finance de confirmer dates, taux et scénario de référence.
+
+Avec une mise initiale de 50 000 et des bénéfices annuels constants de 15 000 pour 2 000 de charges, le flux net vaut 13 000. Le délai simple de récupération est 50 000 / 13 000 = 3,84615 ans, soit 3,85 au centième et 3,84 par troncature comme page 219. Cette fraction d’année suppose des flux répartis régulièrement. Avec seulement des versements en fin d’année, le cumul devient positif à la fin de la quatrième. Si le net annuel est nul ou négatif, cette formule ne fournit pas de délai positif.
+
+La valeur actuelle nette (VAN, NPV) additionne les flux nets futurs ramenés à aujourd’hui et retranche la mise initiale une seule fois. Pour l’année t, multiplie le flux par 1 / (1 + i)ᵗ, où i est le taux par période. Page 220, à 5 %, calcule 13 000 / 1,05 ≈ 12 380,95, puis 28 000 / 1,05² ≈ 25 396,83 et 43 000 / 1,05³ ≈ 37 145,02. En conservant les décimales jusqu’à la fin, retranche 40 000 pour obtenir 34 922,79. La somme des montants déjà arrondis donne un centime de plus.
+
+**Si le dernier encaissement net de 43 000 disparaît, le projet reste-t-il créateur de valeur au même taux ?**
+
+<details><summary>Correction</summary>
+
+La VAN vaut −40 000 + 13 000 / 1,05 + 28 000 / 1,05² ≈ −2 222,22. La dernière année détermine ici le signe de la décision. Vérifie la durée réelle du bénéfice et sépare les engagements incontournables des gains incertains.
+
+</details>
+
 #### Piloter les coûts de qualité sans affaiblir les contrôles
 
 *CSSC · Yellow + Green · CSSC ch. 9, p. 120–126 · ASQ, Cost of Quality, Internal failure costs*
@@ -1718,6 +1736,78 @@ Les dossiers encore ouverts, souvent les plus longs, disparaissent de l’analys
 
 ## M02 · Types de données, échelles et graphiques
 
+#### Green · Auditer un histogramme avant de proposer une cause
+
+*CSSC · Green · CSSC ch. 19, pp. 262–273 · B198 et B199*
+
+Dans le tableau des livraisons p. 265, note la différence en minutes entre arrivée réelle et arrivée prévue. Les 25 écarts vont de −27 à +48. L’étendue vaut 48 − (−27) = 75 minutes. La première classe dont la limite supérieure vaut −30 est vide. Elle reste utile pour montrer le point de départ choisi.
+
+Saisis les écarts en A2:A26 et les limites de −30 à 50 par pas de 10 en B2:B10. Dans Données puis Analyse de données, choisis Histogramme. Fournis la plage d’entrée et celle des classes sans en-têtes, puis sélectionne une nouvelle feuille et la sortie graphique. Les observations dans ]−30,−20] sont −27 et −25. Vérifie que le cumul atteint 25 en comptant aussi le dépassement. Réduis l’intervalle entre colonnes pour les classes contiguës. Si tu compares deux dépôts, conserve les mêmes limites et compare les parts quand les tailles diffèrent.
+
+Deux pics peuvent résulter du mélange de tournées longues et courtes. Vérifie par stratification. Une allure presque plate peut aussi correspondre à un mécanisme uniforme, et un histogramme en cloche peut masquer une dérive chronologique. Retrouve donc les dates et examine les séquences avant de choisir une loi.
+
+**Selon les classes du manuel, huit retards sont dans ]0,10] et cinq dans ]30,50]. Ces deux seuls groupes indiquent-ils le pourcentage d’arrivées tardives ?**
+
+<details><summary>Correction</summary>
+
+Non. Ajoute les deux observations dans ]10,20] et les zéro dans ]20,30]. Le nombre de retards strictement positifs vaut 8 + 2 + 0 + 5 = 15. Sur ces 25 livraisons, 15/25 = 60 %. Cette proportion décrit l’échantillon. Sa généralisation dépend du tirage et de la période couverte.
+
+</details>
+
+#### Green · Préparer l’Utilitaire d’analyse et contrôler les classes
+
+*CSSC · Green · CSSC ch. 18, pp. 255–259 et ch. 19, pp. 262–273 · Microsoft Support, Load the Analysis ToolPak in Excel*
+
+Dans Excel de bureau sous Windows, vérifie d’abord si Analyse de données apparaît dans Données. Sinon, ouvre Fichier, Options, Compléments, puis sélectionne Compléments Excel dans Gérer et valide par Atteindre. Coche Utilitaire d’analyse (Analysis ToolPak), puis confirme. Le module VBA seul ne remplace pas l’outil. Sur Mac, passe par Outils puis Compléments Excel. Les libellés varient avec la langue et la version. Les commandes décrites concernent Excel de bureau.
+
+Pour un retard, calcule heure réelle moins heure prévue. Une arrivée à 7 h 55 prévue à 8 h donne −5 minutes. C’est le sens du tableau p. 265 malgré une phrase inversant la soustraction. Pour les passages à minuit, soustrais des dates complètes. Dans A2:A9, saisis −8, −5, −2, 0, 1, 2, 5, 9. Dans B2:B5, saisis −5, 0, 5, 10. Lance Histogramme dans l’utilitaire avec A2:A9 en entrée et B2:B5 comme limites supérieures, sur une nouvelle feuille avec graphique.
+
+L’utilitaire range ici les valeurs ≤ −5 puis celles dans ]−5,0], ]0,5] et ]5,10]. La classe de dépassement recueille les valeurs > 10. Cette convention diffère des intervalles fermés à gauche de l’exemple manuel dans la théorie. Vérifie les bornes, les valeurs manquantes et l’effectif total. Rapproche les barres pour les intervalles contigus. Avec des largeurs inégales, utilise la fréquence divisée par la largeur pour que l’aire représente la fréquence. Traite séparément les classes ouvertes de largeur indéfinie.
+
+**Quels effectifs obtiens-tu et quelle forme faut-il surveiller sur un échantillon plus vaste ?**
+
+<details><summary>Correction</summary>
+
+On trouve 2, 2, 3, 1 et 0, soit huit relevés. Recommence avec des classes différentes. Trop larges, elles cachent deux groupes. Trop fines, elles amplifient les fluctuations. Deux pics invitent à séparer les flux, une longue queue à droite à examiner les gros retards. Une forme irrégulière peut venir d’un petit échantillon. Un histogramme ne révèle ni l’ordre temporel ni à lui seul la cause.
+
+</details>
+
+#### Green · Parts d’un total et relation entre deux mesures
+
+*CSSC · Green · CSSC ch. 18, pp. 242–249*
+
+Un diagramme circulaire (pie chart) représente un total réparti en catégories exclusives. Pour 20 minutes de préparation, 30 de traitement et 10 de clôture sans chevauchement, le total est 60 minutes. La part du traitement vaut 30/60 = 50 %, soit 0,5 × 360° = 180°. Sélectionne les intitulés et les durées, insère un graphique en secteurs et affiche les parts avec la durée totale. Dans un second disque détaillant une tranche, les angles indiquent la composition de cette tranche. On ne peut pas comparer les tailles apparentes entre disques.
+
+Pour étudier deux mesures, conserve une ligne par observation. Dans Excel, mets le débit numérique en X puis le nombre de défauts en Y et insère un nuage de points XY sans relier les points. Une courbe à catégories pourrait espacer également des débits très différents. Vérifie le sens, les groupes, les valeurs isolées et la courbure. Un nuage sans pente linéaire peut cacher une relation en U.
+
+Dans l’exemple du manuel, les extrémités de la série passent de 3 défauts pour 100 pièces à 10 pour 500. Le nombre augmente, mais les défauts par pièce passent de 3/100 = 0,03 à 10/500 = 0,02. Étudie toutes les observations et les différences de produit, de charge et d’équipe avant de proposer un mécanisme causal.
+
+**Un ordre peut cumuler absence de date et référence erronée. Comment représenter ces motifs et tester leur lien avec la charge ?**
+
+<details><summary>Correction</summary>
+
+Utilise des barres par motif en indiquant que les ordres peuvent être comptés plusieurs fois. Pour un disque par ordre, définis d’abord des catégories exclusives, par exemple date seule, référence seule, les deux ou aucun. Pour la charge, trace par période le volume et le taux d’ordres touchés au moins une fois. Vérifie si l’association persiste à type de travail comparable.
+
+</details>
+
+#### Green · Construire une comparaison lisible par catégorie
+
+*CSSC · Green · CSSC ch. 18, pp. 232–242*
+
+Avant de créer un graphique, écris la décision attendue. Pour affecter une équipe de reprise, compare les volumes par cause. Pour contrôler le risque d’erreur, compare des taux calculés sur des populations comparables. Pour savoir si l’erreur vient d’apparaître, conserve une série dans le temps. Un classement par volume efface cet ordre. Sur le graphique p. 234, la catégorie principale regroupe 34 des 70 erreurs, soit environ 48,57 %. La droite descendante ne mesure pas un cumul. Pour obtenir un Pareto, additionne à chaque étape la part de la catégorie suivante jusqu’à 100 %.
+
+Dans un export EAM fictif, classe chaque ordre de travail selon sa priorité finale. Inscris les niveaux faible, moyen et élevé dans la première colonne, les nombres du jour dans la deuxième (12, 8, 4) et ceux de nuit dans la troisième (3, 5, 4). Garde cet ordre ordinal. Avec des catégories sans ordre naturel, classe éventuellement les effectifs par ordre décroissant. Si la question porte sur la concentration des pertes, le cumul d’un Pareto apporte une information supplémentaire.
+
+Sélectionne le tableau avec ses en-têtes. Insère des barres horizontales pour les libellés longs, des colonnes verticales pour une suite de périodes. Des séries juxtaposées comparent jour et nuit. Empilées, elles additionnent les postes par priorité. Empilées à 100 %, elles montrent la composition à chaque priorité et masquent le volume. Ne sélectionne pas une colonne de totaux en plus des composantes. Vérifie le zéro, les unités et les couleurs. Inscris zéro pour une catégorie effectivement vide. Laisse une donnée non relevée comme manquante et indique cette limite. Une perspective 3D rend les longueurs difficiles à comparer.
+
+**Les deux équipes ont chacune quatre ordres de priorité élevée. Ces ordres ont-ils la même place dans leur activité ?**
+
+<details><summary>Correction</summary>
+
+Le jour totalise 12 + 8 + 4 = 24 ordres et la nuit 3 + 5 + 4 = 12. Les proportions sont 4/24 ≈ 16,7 % et 4/12 ≈ 33,3 %. Pour les visualiser, place les postes en lignes et les priorités en colonnes, puis empile à 100 %. Évite de déduire une différence de performance sans comparer le type de demandes reçues.
+
+</details>
+
 #### Le pourcentage conserve les contraintes du comptage
 
 *CSSC · Green · CSSC Green v2.0, ch. 14, p. 181–184 · B162 et B163*
@@ -1874,6 +1964,98 @@ La somme vaut 25. Autour de la moyenne 5, les écarts sont −3, −1, −1, 1, 
 
 ## M04 · Probabilités, distributions et normalité
 
+#### Dimensionner une permanence avec la bonne queue de Poisson
+
+*CSSC · Green · CSSC ch. 21, p. 334–340 · B216 Green · NIST/SEMATECH §1.3.6.6.19*
+
+Un service reçoit en moyenne cinq demandes par heure. Dans un processus de Poisson homogène, le taux λ est stable et les comptes sur intervalles disjoints sont indépendants. Pendant t = 2 heures, le nombre attendu μ vaut λt = 10. Le compte X est quantitatif discret. Il a pour moyenne et variance μ sous le modèle. Une fréquence par heure ne suffit pas à démontrer ces hypothèses. Les 25 nombres d’erreurs p. 335–336 totalisent 144 événements sur 25 heures, soit 5,76 par heure. Des comptages agrégés ne restituent pas les dates réelles des événements. Les repères de taille d’échantillon ou de probabilité de la page 337 ne définissent pas la loi.
+
+Pour exactement k demandes, P(X = k) = exp(−μ) × μ^k/k!. Ainsi P(15) = exp(−10) × 10¹⁵/15! ≈ 0,03472. Pour au moins 15, cumule les probabilités de 0 à 14 et soustrais cette somme de 1. À la main, commence par P(0) = exp(−10) ≈ 0,0000454. Chaque barre suivante s’obtient en multipliant la précédente par 10/(k+1), où k est le rang actuel. Garde la précision jusqu’à la fin.
+
+La somme jusqu’à 14 vaut environ 0,91654. Attention à la notation page 338. Le complément de « 14 au plus » est « 15 ou plus », comme l’indique le texte p. 339. Si la question dit strictement plus de 15, enlève encore la probabilité de 15, ce qui donne environ 4,87 %. Le risque d’au moins 15 arrivées vaut, lui, 0,08346, soit 8,35 %. À moyenne élevée, les barres prennent une silhouette presque normale mais restent discrètes. Recherche les pics par créneau, les arrivées en grappes et les expositions différentes avant d’utiliser un taux unique.
+
+**La probabilité calculée décrit-elle aussi le risque de trouver 15 personnes simultanément en attente ?**
+
+<details><summary>Correction</summary>
+
+Les arrivées sur deux heures et la file à un instant donné sont différentes. La file dépend aussi de l’état initial, de la durée du service et des ressources disponibles. L’exemple de la page 338 suppose un modèle de Poisson pour le nombre en attente. Il faut le justifier séparément ou utiliser un modèle de file adapté.
+
+</details>
+
+#### Du risque unitaire à la probabilité d’un lot touché
+
+*CSSC · Green · CSSC ch. 21, p. 327–333 · B214–215 Green · NIST/SEMATECH §1.3.6.6.18*
+
+Un poste prépare 20 dossiers. Chaque dossier peut être accepté ou rejeté. On appelle succès statistique le rejet puisque c’est l’événement compté. Si la probabilité p de rejet vaut 0,05 à chaque essai et si les essais sont indépendants, le nombre X de rejets suit une binomiale. Sa moyenne np vaut 1. Sa variance np(1−p) vaut 0,95. La moyenne ne garantit pas un rejet dans chaque lot.
+
+Pour obtenir exactement k rejets, une séquence donnée a la probabilité p^k × (1−p)^(n−k). Les k positions peuvent être choisies de C(n,k) = n! ÷ [k!(n−k)!] façons. La factorielle multiplie les entiers positifs jusqu’au nombre indiqué et 0! = 1. Pour k = 4, C(20,4) = (20 × 19 × 18 × 17)/(4 × 3 × 2 × 1) = 4 845. Multiplie par 0,05⁴ et 0,95¹⁶ pour obtenir environ 0,01333, soit 1,33 %.
+
+Pour le lot de 20 de la page 329, la première barre vaut 0,95²⁰ ≈ 35,85 %. La suivante vaut 20 × 0,05 × 0,95¹⁹ ≈ 37,74 %. Avec plusieurs lots sans rejet, examine l’échantillonnage, la détection et les changements réels du processus. Si les dossiers proviennent tous d’un même fichier erroné, l’indépendance est douteuse. En tirage sans remise dans une petite population connue, examine l’hypergéométrique.
+
+**La page 333 considère 20 unités indépendantes de risque unitaire 0,00621. Distingue exactement une unité défaillante et au moins une.**
+
+<details><summary>Correction</summary>
+
+P(0) = 0,99379²⁰ ≈ 0,88286. P(1) = 20 × 0,00621 × 0,99379¹⁹ ≈ 0,11034. P(X ≥ 1) = 1 − P(0) ≈ 0,11714. La différence P(X ≥ 2) vaut environ 0,00680, soit 0,68 %. Le client qui refuse tout lot touché s’intéresse aux 11,71 %, pas aux seuls 11,03 %.
+
+</details>
+
+#### Distinguer une aire sous la courbe d’une barre de comptage
+
+*CSSC · Green · CSSC ch. 21, p. 312–315 et 319 · B209–210 Green · NIST/SEMATECH §1.3.6.6.7*
+
+Choisis la variable avant de choisir la loi. Une durée continue peut prendre des valeurs intermédiaires même lorsque l’horloge arrondit à la minute. Pour une densité, la probabilité entre deux valeurs est une aire. La hauteur seule n’est pas une probabilité. Pour un nombre d’arrivées, les valeurs possibles sont des entiers. Chaque barre d’une loi discrète donne la probabilité d’un compte précis.
+
+La normale est symétrique autour de μ et son écart-type σ fixe l’étalement. Si μ = 2 heures et σ = 2 heures, le zéro se trouve à (0 − 2)/2 = −1 écart-type. Environ 15,87 % de la masse serait négative. Cette hypothèse mérite d’être écartée pour un temps d’attente strictement positif. Un effectif élevé ne rend pas les durées normales. Sous les conditions classiques d’indépendance, de loi commune et de variance finie, le théorème central limite concerne les moyennes standardisées.
+
+Une distribution d’apparence symétrique peut avoir des queues trop lourdes. Compare les quantiles observés aux quantiles théoriques. Un test du χ² d’adéquation compare les effectifs observés et attendus dans des classes couvrant tout le domaine. Pour la classe de bornes a et b, l’effectif attendu vaut n × [F(b) − F(a)], où F est la probabilité cumulée et n l’effectif total. Regroupe au besoin des classes trop peu remplies, tiens compte des paramètres estimés et distingue le test de la loi du χ² qui sert de référence. Voir A13, chapitre 19.
+
+Pour des arrivées de Poisson homogènes à un taux de 0,5 par heure, l’attente T jusqu’à la prochaine arrivée est exponentielle. Sa survie vaut P(T > t) = exp(−0,5t). La moyenne vaut 1/0,5 = 2 heures et la médiane ln(2)/0,5 ≈ 1,386 heure. La densité décroît dès zéro. Compare les queues empiriques au modèle, vérifie le taux selon le créneau et considère l’incertitude d’estimation avant de prédire une attente extrême.
+
+**Quelle est la probabilité d’attendre entre une et trois heures ?**
+
+<details><summary>Correction</summary>
+
+Soustrais les deux probabilités de survie. exp(−0,5) − exp(−1,5) ≈ 0,60653 − 0,22313 = 0,38340, soit 38,34 %. Pour une loi continue, inclure ou exclure les deux points limites donne la même aire.
+
+</details>
+
+#### Green · Densité, intervalle et quantile dans Excel
+
+*CSSC · Green · CSSC ch. 19, pp. 287–288 · Microsoft Support, NORM.DIST et NORM.INV · NIST §1.3.6.6.1*
+
+Supposons pour cet exercice une masse X normale de moyenne 48,778 livres et d’écart-type 11,444 livres. Il s’agit d’une hypothèse de calcul. À x = 50, la valeur standardisée est z = (50 − 48,778)/11,444 ≈ 0,1068. La fonction cumulative F(50) vaut environ 0,54252. La probabilité de dépasser 50 vaut 1 − 0,54252 = 0,45748, soit environ 45,75 %.
+
+Attention au passage p. 287. Avec FALSE, NORM.DIST renvoie une densité d’environ 0,03466 par livre. Pour une variable continue, la probabilité d’une masse réelle exactement égale à 50 est nulle. Si une balance arrondit à la livre la plus proche, l’affichage 50 correspond à un intervalle. Sa probabilité vaut F(50,5) − F(49,5) ≈ 0,03465. Sa proximité avec la valeur numérique de la densité vient ici de la largeur d’une livre.
+
+Pour obtenir le seuil dépassé par 80 % des colis, cherche les 20 % situés à gauche. Dans Excel anglais, =NORM.INV(0.2,48.778,11.444) donne environ 39,15 livres. La mention de NORMDIST avec trois arguments p. 288 est une coquille. Le quantile inverse prend une probabilité en entrée et renvoie une masse. La fonction cumulative fait le trajet opposé.
+
+**Quel seuil serait dépassé par seulement 20 % des colis ?**
+
+<details><summary>Correction</summary>
+
+Cherche le 80e percentile. Par symétrie autour de 48,778, il vaut environ 2 × 48,778 − 39,1465 = 58,4095 livres. La valeur est au-dessus de la moyenne, ce qui confirme le sens du calcul. Les résultats restent conditionnels au modèle et aux estimations de l’échantillon.
+
+</details>
+
+#### Green · Choisir la population avant de choisir la loi
+
+*CSSC · Green · CSSC ch. 19, pp. 260–262 et 274–275*
+
+La statistique descriptive résume les données présentes. L’inférence vise une population plus large. Si deux pièces sur les cent pièces d’une heure sont défectueuses, la proportion observée est 2 %. Une pièce tirée uniformément dans ce lot a cette probabilité de défaut. Pour prédire la semaine prochaine, vérifie que les équipes, produits et conditions futurs sont représentés et que le procédé reste comparable.
+
+Une issue est un résultat élémentaire. Un événement regroupe des issues. La division du nombre d’issues favorables par le nombre total suppose des issues équiprobables. Sur vingt dossiers, trois ont un retard seul, deux une erreur seule et un les deux. La probabilité d’au moins une anomalie lors d’un tirage uniforme vaut (3 + 2 + 1)/20 = 0,30. En additionnant directement les quatre retards et les trois erreurs, le dossier commun serait compté deux fois.
+
+Pour un nombre d’unités défaillantes sur un effectif fixé, vérifie les hypothèses binomiales. Pour une mesure continue issue d’effets additifs, une loi normale peut être plausible. Examine la stabilité et les groupes avant de rassembler les valeurs. Sous une normale, les intervalles centrés à un, deux et trois écarts-types couvrent environ 68,27 %, 95,45 % et 99,73 %. Ces proportions décrivent le modèle et ne s’imposent pas exactement à chaque échantillon.
+
+**Deux dossiers sont tirés sans remise. Quelle est la probabilité qu’ils présentent tous deux au moins une anomalie ?**
+
+<details><summary>Correction</summary>
+
+Le premier a six chances sur vingt. Après son tirage favorable, cinq des dix-neuf dossiers restants ont une anomalie. La probabilité conjointe vaut (6/20) × (5/19) = 30/380 ≈ 7,89 %. Prendre 0,30² supposerait une probabilité conditionnelle inchangée.
+
+</details>
+
 #### Vérifier si une loi normale est un modèle défendable
 
 La loi normale est symétrique et déterminée par une moyenne μ et un écart-type σ positif. Le score z = (x − μ)/σ mesure la distance à la moyenne en écarts-types. Si μ = 50 et σ = 5, une limite à 60 correspond à z = 2. La table cumulative donne environ 0,97725 à gauche. La probabilité à droite est 1 − 0,97725 = 0,02275.
@@ -1924,6 +2106,76 @@ La binomiale donne (1−0,1)¹⁰ ≈ 0,349. La loi de Poisson donne exp(−1) �
 
 ## M05 · Échantillonnage, biais et taille d'échantillon
 
+#### Prévoir les effectifs de deux équipes indépendantes
+
+*CSSC · Green · CSSC Green v2.0, ch. 23, p. 378–381 · NIST §1.3.5.3*
+
+Reprends les durées du chapitre 22. Le manuel planifie la comparaison avec un écart type commun de 5,83 minutes. C’est une hypothèse de calcul, à confronter à la variabilité réelle. L’objectif est de détecter une différence positive de 2 minutes avec une puissance de 80 % et un seuil de 5 % unilatéral.
+
+Avec n mesures par groupe et deux groupes indépendants de même dispersion, la variance de l’écart des moyennes vaut σ²/n + σ²/n = 2σ²/n. Le facteur deux vient des deux moyennes estimées. L’approximation normale donne n ≈ 2 × [(1,645 + 0,842) × 5,83 ÷ 2]². Avec les quantiles non arrondis, le résultat est 105,07. Le calcul t avec variance commune et 2n − 2 degrés de liberté confirme 106 par groupe, soit 212 au total. Pour 90 %, il faut 147 par groupe.
+
+Les 34 mesures par équipe du cas initial donnent une puissance d’environ 40,33 % pour 2 minutes et 17,24 % pour 1 minute. Ce calcul de sensibilité porte sur des alternatives précises. Il ne chiffre pas la probabilité que la décision prise dans le chapitre 22 soit fausse.
+
+**Comment agir si les mesures proviennent toutes de deux seuls techniciens réalisant chacun 106 tâches ?**
+
+<details><summary>Correction</summary>
+
+Le nombre de tâches correspond à la cible numérique mais les tâches d’un même technicien peuvent être corrélées. L’effet technicien se confond avec l’effet équipe. Échantillonne plusieurs techniciens, jours et tâches comparables, puis recalcule les effectifs avec la structure de dépendance retenue. Un effectif élevé ne répare pas une absence de représentativité.
+
+</details>
+
+#### Dimensionner la baisse d’un taux de saisie erronée
+
+*CSSC · Green · CSSC Green v2.0, ch. 23, p. 376–377 · NIST §7.2.4.2*
+
+Dans un magasin fictif, le taux d’erreur de référence est fixé à 8 %. On veut détecter une baisse à 3 %. L’effet vaut 5 points, soit une réduction relative de (8 − 3) ÷ 8 = 62,5 %. Le test porte sur un taux inférieur à 0,08. On peut aussi compter les réussites et poser une hausse de 0,92 vers 0,97. Choisis une seule convention et conserve-la pour le sens du test.
+
+Avec α = 0,05 unilatéral et une puissance cible de 80 %, l’approximation normale utilise les quantiles 1,645 et 0,842. Multiplie le premier par √(0,08 × 0,92), soit environ 0,4463 après multiplication. Multiplie le second par √(0,03 × 0,97), soit environ 0,1436. Additionne, divise par 0,05 et élève au carré. Avec les quantiles non arrondis, n ≈ 139,15, soit 140. Pour 90 %, remplace 0,842 par 1,282. On trouve 176,81, soit 177.
+
+Si la décision finale utilise une loi binomiale exacte, vérifie la puissance avec la règle exacte. Sur 140 essais, au plus cinq erreurs donnent sous 8 % une probabilité cumulée de 2,84 %. En autorisant six erreurs, elle passe à 6,29 %, au-dessus de 5 %. La règle exacte non randomisée retient donc cinq. Sous 3 %, elle rejette avec une probabilité de 75,52 %. La discrétisation explique pourquoi la puissance diffère de l’approximation.
+
+**Une baisse statistiquement démontrée par rapport à 8 % garantit-elle un taux inférieur ou égal à 3 % ?**
+
+<details><summary>Correction</summary>
+
+Non. Le taux de 3 % est ici l’alternative utilisée pour dimensionner l’étude. Pour conclure sur l’objectif absolu, construis une borne supérieure unilatérale adaptée et compare-la à 3 %. Si les deux méthodes sont évaluées en parallèle, dimensionne une comparaison à deux groupes et tiens compte du regroupement par opérateur.
+
+</details>
+
+#### Le piège des unités dans le test t à un échantillon
+
+*CSSC · Green · CSSC Green v2.0, ch. 23, p. 373–376 · NIST §7.2.2.2*
+
+Le champ Differences du cas illustré contient 0,5, 1 et 2, avec σ anticipé de 2,2. Les nombres saisis sont des écarts absolus dans l’unité de mesure. Le texte les décrit par endroits comme des multiples de σ. Vérifie les unités avant de reprendre un effectif. Un écart absolu de 0,5 représente 0,5 ÷ 2,2 ≈ 0,227 σ. Un demi-écart type représente 0,5 × 2,2 = 1,1 unité.
+
+Pour une hausse unilatérale à 5 %, teste des effectifs n croissants. Pour chaque n, détermine le quantile à 95 % de la loi t à n − 1 degrés de liberté. Sous le changement prévu, la statistique suit une loi t non centrale de paramètre Δ√n/σ pour des observations normales indépendantes. La puissance est la probabilité de dépasser le quantile. Avec une cible de 90 %, le premier effectif est 168 pour Δ = 0,5 unité et 36 pour Δ = 1,1 unité. Ces résultats diffèrent parce que l’effet étudié change.
+
+**Si seules 18 mesures sont possibles, quelle erreur commettrait un analyste qui annoncerait 23,6 % de puissance pour détecter 0,5 σ ?**
+
+<details><summary>Correction</summary>
+
+Avec 18 mesures et σ = 2,2, la puissance de 23,61 % concerne 0,5 unité. Le calcul à 1,1 unité, donc 0,5 σ, donne 65,21 %. Pour un gain de 2 unités, la puissance atteint 97,99 %. La valeur recherchée doit correspondre au plus petit gain qui changerait la décision.
+
+</details>
+
+#### Préparer le calcul de puissance dans Minitab
+
+*CSSC · Green · CSSC Green v2.0, ch. 23, p. 366–372 et 381 · NIST §7.2.2.2*
+
+Commence par le plan réel. Moyenne contre une cible fixe avec σ connu, choisis 1-Sample Z. Si l’analyse estime σ, dimensionne un test t avec une valeur de planification issue d’un pilote ou de l’historique. Une valeur de 1 sert à explorer des effets standardisés. L’absence de connaissance de σ ne justifie pas à elle seule un test Z, contrairement au raccourci des pages 369–371. Pour un avant/après apparié, prévois la dispersion des différences. Pour des groupes distincts, prévois la taille de chaque groupe.
+
+Adapte le menu au paramètre. Pour comparer une ou deux proportions, documente les probabilités prévues. Pour la dispersion, définis la variance de référence et le rapport à détecter. Pour plusieurs moyennes, indique le nombre de groupes, leur dispersion interne et les écarts attendus. Pour un plan factoriel, identifie les effets et interactions à estimer, les blocs et les répétitions réellement indépendantes.
+
+Dans les captures du manuel, Stat > Power and Sample Size ouvre les calculs. Sélectionne la procédure, précise le sens et α dans les options, puis fournis deux des trois quantités pertinentes, effectif, écart ou puissance. Lis Target Power et Actual Power séparément, car un effectif entier entraîne un arrondi. Vérifie que le logiciel donne un total ou un nombre par groupe. Les libellés peuvent changer avec la version.
+
+**En test Z bilatéral à 5 %, avec σ = 1, combien d’unités indépendantes pour détecter 0,5 unité avec 90 % de puissance ?**
+
+<details><summary>Correction</summary>
+
+Les quantiles normaux sont 1,960 pour 97,5 % et 1,282 pour 90 %. L’approximation donne [(1,960 + 1,282) × 1 ÷ 0,5]² ≈ 42,04. Arrondis à 43, soit environ 90,64 % de puissance selon la loi normale. Si une mesure coûte 26 dollars, cela fait 43 × 26 = 1 118 dollars. Tirer ces mesures uniquement le lundi ne justifie aucune extrapolation à toutes les équipes. Échantillonne les plages concernées.
+
+</details>
+
 #### Dimensionner une collecte représentative
 
 Choisis entre tirage aléatoire simple, stratification, grappes et tirage systématique. La stratification protège les sous-groupes rares. Les grappes réduisent les déplacements mais des observations proches peuvent être dépendantes. Un pas fixe risque de coïncider avec un cycle d’activité. Définis la base de sondage et les refus avant de calculer n.
@@ -1973,6 +2225,24 @@ Le plan surreprésente la nuit pour gagner en précision locale. Pondère les ta
 </details>
 
 ## M06 · Fishbone, 5 Whys et matrice X-Y
+
+#### Green · Construire puis contester un diagramme de causes
+
+*CSSC · Green · CSSC v2, ch. 15, p. 200–204*
+
+Au bout de l’arête centrale, écris un effet mesurable. « Les ordres de travail mobiles sont dupliqués après synchronisation » est plus précis que « la maintenance fonctionne mal ». Si les données le permettent, indique la population, la période et le taux de doublons. Réunis techniciens, administrateur et propriétaire du flux. Demande à chacun de proposer des mécanismes avant de discuter les priorités.
+
+Dans le schéma CSSC, explore les personnes, le processus ou la machine, les intrants et les procédures. Ajoute si utile l’équipement et l’environnement. Une branche peut suivre le raisonnement suivant. La seconde saisie survient car la première n’est pas visible. L’accusé manque car le terminal a perdu la connexion. La procédure demande de réessayer mais ne dit pas comment vérifier si l’enregistrement a déjà été accepté. L’arbre doit encore inclure une autre branche possible, par exemple un import en double du serveur.
+
+Le manuel invite à prolonger les « pourquoi » au moins cinq fois. Utilise cette consigne pour approfondir sans fabriquer une réponse. Dans une matrice de vérification, consigne le problème, chaque hypothèse, sa prédiction, le test, son intérêt, le résultat et la décision. Pour le double envoi, rapproche les journaux horodatés du terminal et du serveur. Un essai en environnement isolé permet de supprimer la connexion à un instant choisi et de comparer à une synchronisation normale. Contrôle les identifiants, les horloges et les autres traitements.
+
+**Les doublons apparaissent après une coupure, mais certains surviennent alors que le terminal est éteint depuis plusieurs heures. Quel statut inscrire ?**
+
+<details><summary>Correction</summary>
+
+La coupure reste une explication partielle à vérifier. Distingue heure de création et heure d’affichage, examine les files d’attente et teste l’import. Ne raye aucune branche sur la seule présence d’une alarme ou d’une procédure. Priorise ensuite selon l’exposition, l’impact et la solidité de la preuve.
+
+</details>
 
 #### Animer les cinq pourquoi sans inventer la cause
 
@@ -2039,6 +2309,22 @@ L’arête de poisson organise les hypothèses par famille. La matrice les hiér
 </details>
 
 ## M07 · FMEA : analyse des défaillances et priorités
+
+#### Green · Réouvrir l’AMDEC quand le pilote semble réussi
+
+*CSSC · Green · CSSC v2, ch. 17, p. 224–225*
+
+L’équipe vient de supprimer les réaffectations manuelles d’ordres de travail. À la fin du pilote, réunis la personne qui a conçu le changement et les utilisateurs qui le vivent. Pour chaque mode, reprends la cause visée, la recommandation et la preuve de ce qui a réellement été mis en service. Distingue les trois mécanismes. Une prévention qui agit avant l’erreur peut réduire l’occurrence O. Un rapprochement indépendant qui découvre l’erreur avant livraison agit sur D. La gravité S reste celle de l’effet si la défaillance échappe aux contrôles.
+
+Conserve le barème initial et refais le calcul avec des données comparables. Avant, S = 8, O = 6, D = 5 donnent 240. Après, la réaffectation erronée devient plus rare et l’alerte plus fiable. Si les nouvelles notes 3 et 2 sont justifiées, le RPN résiduel vaut 8 × 3 × 2 = 48. Documente la justification. Une division par cinq de cet indice ordinal ne prouve pas une division par cinq du risque réel.
+
+**Le projet devrait-il être clos si l’interface de secours est restée en dehors du pilote ?**
+
+<details><summary>Correction</summary>
+
+Teste le flux de secours. Une panne peut encore réintroduire l’erreur ou créer un nouveau mode de défaillance. Ajoute cette ligne avec propriétaire et échéance, vérifie les exigences critiques puis renvoie les pistes secondaires au portefeuille. Le seul indice de la voie nominale ne permet pas de solder la réserve.
+
+</details>
 
 #### Réévaluer une AMDEC après action
 
@@ -2268,6 +2554,24 @@ Sur 100 dossiers tous acceptés par les deux agents, Po = Pe = 1. Le quotient de
 
 ## M10 · Stabilité, capabilité : Cp, Cpk, Pp, Ppk
 
+#### Green · Retrouver la capabilité à partir de la marge la plus courte
+
+*CSSC · Green · CSSC v2, ch. 17, p. 230–231 · NIST/SEMATECH §6.1.6*
+
+Une installation stable peut produire régulièrement hors tolérance. Distingue l’exigence fixée à l’avance et la dispersion observée. La formule du chapitre suppose deux spécifications, une mesure fiable, une référence stable et une estimation pertinente de l’écart type interne σ. Pour relier l’indice à une probabilité de défaut par la loi normale, vérifie aussi la forme de la distribution.
+
+Avec une limite basse LSL de 3, une limite haute USL de 5, une moyenne de 4,2 et σ = 0,25 dans la même unité, calcule la marge haute (5 − 4,2)/0,25 = 3,2 et la marge basse (4,2 − 3)/0,25 = 4,8. La plus petite distance standardisée vaut 3,2. Cpk = 3,2/3 ≈ 1,07. Le potentiel Cp = (5 − 3)/(6 × 0,25) ≈ 1,33. Le décentrage explique l’écart. Aucune majoration de 1,5 ne figure dans cette définition géométrique de la marge.
+
+Les repères de la page 231 ne garantissent pas la satisfaction d’un client. Vérifie le contrat et l’incertitude de l’estimation. Un objectif Cpk de 1,33 correspond à 3 × 1,33 = 3,99 écarts types, souvent arrondis à quatre.
+
+**Si la moyenne revient exactement à 4 sans changer la dispersion, quelle marge et quel indice obtient-on ?**
+
+<details><summary>Correction</summary>
+
+Les deux marges valent 1/0,25 = 4. Cpk devient 4/3 ≈ 1,33, égal à Cp. Pour aller au-delà, il faut réduire la dispersion dans ce cas à spécifications inchangées.
+
+</details>
+
 #### Pourquoi une grande capabilité potentielle peut cacher un problème
 
 Pour une caractéristique stable approximativement normale, LSL et USL sont les spécifications basse et haute. Cp = (USL−LSL)/(6σ interne). Cpk est le minimum des deux distances de la moyenne aux limites, chacune divisée par 3σ interne. Pp et Ppk emploient l’écart-type global sur la période. Documente la constitution des sous-groupes et le choix de l’estimateur.
@@ -2478,6 +2782,44 @@ La moyenne quadratique autour de la cible combine variance et biais au carré. L
 
 ## M14 · Durées de vie, loi exponentielle et Weibull
 
+#### Choisir une loi continue par son domaine et ses queues
+
+*CSSC · Green · CSSC ch. 21, p. 319–326 · B213 Green · NIST/SEMATECH §1.3.6.6 (galerie des lois)*
+
+Pour une durée bornée de deux à dix heures, une uniforme donne à tout intervalle de même largeur à l’intérieur des bornes la même probabilité. Une durée constante à six heures, comme dans l’idée d’une dimension identique de la page 323, concentre toute la masse en une valeur. C’est une loi dégénérée. Si les mesures semblent toutes identiques, examine aussi la résolution de l’appareil.
+
+Une triangulaire ajoute un mode, par exemple trois heures. Sa moyenne vaut (minimum + mode + maximum)/3 = (2 + 3 + 10)/3 = 5 heures. Les bornes sont supposées infranchissables. Si le dépannage peut se prolonger, simule un scénario de dépassement distinct. Pour une fraction continue entre zéro et un, la bêta admet deux paramètres positifs a et b. Sa moyenne vaut a/(a+b). Avec a = 2 et b = 8, elle vaut 0,2. Pour compter les échecs parmi dix essais à probabilité fixée, la binomiale convient mieux.
+
+La gamma de forme k et d’échelle θ a pour moyenne kθ et pour variance kθ². Avec k entier, elle décrit notamment une somme de k attentes exponentielles indépendantes de même moyenne θ. Pour trois étapes de deux heures en moyenne, la durée moyenne est de six heures. Attention aux logiciels demandant le taux 1/θ.
+
+Pour des écarts signés symétriques, observe le centre et les extrêmes. La logistique possède des queues plus lourdes que la normale. Laplace a un sommet pointu et deux côtés exponentiels. La Cauchy peut sembler centrée mais sa moyenne théorique et sa variance n’existent pas. Utilise plutôt sa médiane et des quantiles pour la décrire. Ces modèles autorisent les deux signes.
+
+**Entre deux et dix heures, quelle probabilité une uniforme donne-t-elle à un délai de plus de huit heures ? Et la triangulaire de mode trois ?**
+
+<details><summary>Correction</summary>
+
+L’uniforme donne (10 − 8)/(10 − 2) = 1/4. Pour la triangulaire, la hauteur du sommet vaut 2/8, puis la hauteur à huit heures vaut (2/8) × (2/7). L’aire restante vaut base × hauteur ÷ 2 = 2 × (2/8) × (2/7) ÷ 2 = 1/14, soit environ 7,14 %. Le choix de forme change fortement la réserve à prévoir.
+
+</details>
+
+#### Séparer délais multiplicatifs et vieillissement
+
+*CSSC · Green · CSSC ch. 21, p. 316–319 · B211–212 Green · NIST/SEMATECH §§1.3.6.6.8–9*
+
+Imagine que plusieurs facteurs multiplient le délai de réparation. Prendre le logarithme transforme les produits en sommes. Si ln(T), avec T exprimé en heures, suit une normale de moyenne ln(4) et d’écart-type 0,5, la durée suit une lognormale. Sa médiane est 4 h et sa moyenne vaut 4 × exp(0,5²/2) ≈ 4,53 h. Pour fixer un délai couvrant 95 % du modèle, utilise le quantile normal 1,645. On obtient exp[ln(4) + 1,645 × 0,5] ≈ 9,10 h. Le délai associé à la moyenne manquerait donc la cible.
+
+Pour des temps jusqu’à panne, examine aussi la Weibull de survie exp[−(t/η)^β]. La forme β régit le taux instantané. Le graphique de la page 318 avec β = 0,2 donne un taux décroissant. Malgré sa silhouette, il ne correspond pas à l’exponentielle, qui impose β = 1. Avec β = 1,5 ou 4, le taux croît, même si la densité finit par redescendre. Le taux conditionne par les survivants, dont le nombre diminue.
+
+Recense les unités encore en observation et les changements de service. Compare des modèles tenant compte de la censure à droite, inspecte un graphique de probabilités et vérifie l’erreur près du quantile de décision. Un histogramme asymétrique ne suffit pas pour décider entre ces familles.
+
+**Pour β = 2 et η = 1 000 h, à quel âge 10 % des unités sont-elles théoriquement tombées en panne ?**
+
+<details><summary>Correction</summary>
+
+Il reste 90 % de survivants. Résous exp[−(t/1 000)²] = 0,90. Le logarithme donne (t/1 000)² = −ln(0,90). La racine positive donne t ≈ 324,59 h. Cette estimation sous modèle ne constitue aucune périodicité prescrite.
+
+</details>
+
 #### Identifier le mécanisme avant de choisir une loi continue
 
 Une durée strictement positive issue d’effets multiplicatifs peut être lognormale. Le logarithme suit alors une normale. Une exponentielle suppose un taux de défaillance constant. Pour une Weibull à deux paramètres, la survie à t vaut exp[−(t/η)^β]. η est une échelle dans l’unité de temps et β une forme sans unité. β inférieur à 1 donne un taux décroissant, β = 1 un taux constant, β supérieur à 1 un taux croissant. Ce constat statistique ne démontre pas à lui seul un mécanisme d’usure.
@@ -2527,6 +2869,24 @@ Loi de Weibull. Ajuster un paramètre de forme pour représenter des régimes de
 </details>
 
 ## M15 · Essais jusqu’au succès et échantillonnage séquentiel
+
+#### Choisir la règle d’arrêt puis comparer les coûts
+
+*CSSC · Green · CSSC ch. 21, p. 340–342 · B217–218 Green*
+
+Une équipe contrôle des dossiers indépendants de risque de rejet constant p = 0,1. Si elle fixe 20 dossiers puis compte les rejets, la loi est binomiale. Si elle attend le premier rejet, le rang T de ce rejet suit une géométrique. Si elle attend le troisième rejet, le nombre total de contrôles suit une binomiale négative. Les figures du manuel comptent les essais. Certains logiciels décomptent les seuls échecs avant le succès recherché.
+
+Si le premier rejet survient au quatrième contrôle, les trois premiers sont conformes. La probabilité est 0,9³ × 0,1 = 0,0729. Si le troisième rejet survient au quatrième contrôle, il faut exactement deux rejets parmi les trois premiers et un rejet final. On obtient C(3,2) × 0,1³ × 0,9 = 0,0027. Pour atteindre trois rejets, le nombre moyen de contrôles vaut 3/0,1 = 30. Cette moyenne ne borne pas le travail à fournir.
+
+Relie ensuite les probabilités à la décision. Sur 1 000 opportunités, un défaut de probabilité 0,001 coûtant 5 000 € représente 1 000 × 0,001 × 5 000 = 5 000 € de perte moyenne. Un autre défaut de probabilité 0,1 coûtant 30 € représente 3 000 €. Vérifie les coûts communs et les conséquences extrêmes avant de sommer ou de hiérarchiser. Les contraintes impératives restent prioritaires.
+
+**Une intervention de 1 500 € divise par deux le premier risque sur ces 1 000 opportunités. Quel gain moyen en attendre et que ne dit-il pas ?**
+
+<details><summary>Correction</summary>
+
+La perte attendue descend à 2 500 €. L’économie brute de 2 500 € moins 1 500 € de coût donne 1 000 € de gain attendu. Cela ne garantit aucun gain sur une série particulière. Vérifie la crédibilité de la réduction de risque et la capacité à absorber une conséquence grave.
+
+</details>
 
 #### Calculer une probabilité de troisième succès
 
@@ -2591,6 +2951,24 @@ Loi binomiale négative. Fixer le rang du succès recherché et laisser varier l
 </details>
 
 ## A01 · Stratification, Pareto et Multi-Vari
+
+#### Green · Vérifier les graphiques du manuel plutôt que suivre la ligne
+
+*CSSC · Green · CSSC v2, ch. 15, p. 205–212 · NIST §1.3.5.17*
+
+Sur un Pareto, additionne les effectifs et divise le cumul par le total. La ligne descendante visible pages 205 et 206 ne peut pas représenter un cumul de quantités positives. Page 206, les neuf postes totalisent 13 245 refus. Les deux premiers totalisent 3 512 + 2 779 = 6 291. Leur part vaut 6 291 / 13 245 = 47,50 % environ. C’est une priorité possible en volume. Pour comparer le risque de refus, demande combien de dossiers ont été déposés auprès de chaque organisme. Vérifie aussi si le groupe « autres » masque un défaut grave.
+
+Dans un tableur, dispose les deux groupes en colonnes, ajoute une ligne de titres et insère une boîte à moustaches (Box and Whisker). Indique unité et convention de quartile. En excluant la médiane des deux moitiés, la première série des pages 207–208 donne Q1 = 13,05 et Q3 = 17,80 min. L’écart interquartile vaut 4,75. La borne supérieure de Tukey vaut 17,80 + 1,5 × 4,75 = 24,925 min. La moustache s’arrête à la dernière valeur observée sous cette borne, soit 20,1 min. Les 29 min justifient une enquête. Une explication crédible ne suffit pas à exclure un cas réel appartenant à la population visée.
+
+Pages 209–211, chaque colonne comporte 25 observations de production horaire. Les médianes sont 5 et 9. Les moyennes valent 131 / 25 = 5,24 et 228 / 25 = 9,12. Une boîte compare les distributions. Elle ne montre ni l’identité des opérateurs ni le sens des écarts individuels.
+
+**Peut-on attribuer les 3,88 unités supplémentaires par heure au second écran ?**
+
+<details><summary>Correction</summary>
+
+La différence descriptive est 9,12 − 5,24 = 3,88. Il manque le plan d’attribution et la comparabilité des tâches. Fais travailler les mêmes agents dans les deux conditions en équilibrant l’ordre de passage. Analyse les différences par agent en tenant compte des observations répétées et surveille le taux d’erreur.
+
+</details>
 
 #### Lire une boîte à moustaches et enquêter sur un point isolé
 
@@ -2704,6 +3082,42 @@ L’erreur-type de la moyenne vaut 12/√36 = 2. Le score standardisé est (34�
 
 ## A03 · Tests d'hypothèses, alpha, beta, puissance
 
+#### Fixer les conséquences d’une fausse alerte et d’un signal manqué
+
+*CSSC · Green · CSSC Green v2.0, ch. 23, p. 364–369 · NIST §7.2.2.2*
+
+Le magasin déclenche une réorganisation si le délai moyen dépasse une cible. H₀ représente ici un délai au plus égal à la cible. Une erreur de type I engage le coût du changement alors que H₀ est vraie. L’erreur de type II laisse passer une détérioration réelle. Le risque β dépend de la détérioration choisie. Demande par exemple la probabilité de manquer deux minutes, puis celle de manquer dix minutes. Inverser le sens de la décision change qui en supporte le coût. Les expressions producer risk et consumer risk se comprennent dans le contexte d’acceptation d’un lot.
+
+La page 367 confond des niveaux de confiance élevés avec des valeurs d’alpha élevées. Pour le couple test et intervalle correspondant, confiance = 1 − α. À 99 %, α = 0,01. À 99,9 %, α = 0,001. Rendre le seuil plus exigeant à effectif inchangé peut rendre plus difficile la détection d’un effet réel. Augmenter l’effectif améliore généralement la puissance pour un effet donné, sans modifier le seuil nominal fixé.
+
+La marge d’erreur est la demi-largeur d’un intervalle symétrique. Avec une estimation de 93 % à plus ou moins 2 points, les limites sont 91 % et 95 %. Le gain Δ à détecter est un autre choix. Pour un sondage d’estimation, pars de la précision voulue. Une valeur de β choisie par défaut ne suffit pas à définir cette précision.
+
+**Quelle puissance correspond à un risque de 10 % de manquer une hausse de deux minutes ? Cette puissance s’applique-t-elle à une hausse de dix secondes ?**
+
+<details><summary>Correction</summary>
+
+1 − 0,10 = 0,90 pour deux minutes. Dix secondes représentent un effet douze fois plus petit. Recalcule la puissance pour cet effet avant de lui attribuer le même degré de détection.
+
+</details>
+
+#### Du signal statistique à une décision sur les ordres de travail
+
+*CSSC · Green · CSSC Green v2.0, ch. 22, p. 343–345, 352–354 et 362–363 · NIST §7.2.2*
+
+En Analyze, un atelier constate davantage de réouvertures la nuit. L’écart pourrait venir du mélange d’interventions. Définis la population, le délai de réouverture et l’unité, puis vérifie la qualité du codage. Compare les équipes à charge et criticité comparables. Une association sert à orienter l’enquête. Attribuer une faute individuelle demanderait des éléments supplémentaires.
+
+En Improve, on pilote une fiche de clôture. Choisis à l’avance la proportion à comparer, l’écart minimal utile et le sens du test. H₀ porte sur le processus, par exemple un taux égal au taux de référence. H₁ traduit la différence recherchée. Une amélioration et une dégradation méritent souvent un test bilatéral. Fixe α, dimensionne la collecte, contrôle les hypothèses, calcule la statistique et sa probabilité de queue sous H₀. Confronte p à α, puis chiffre l’effet et son intervalle. Si une même équipe traite tout un lot, vérifie la dépendance avant de compter chaque fiche comme une observation indépendante.
+
+En Control, conserve une surveillance chronologique avec une règle de réaction. Répéter un test au seuil de 5 % sur 12 mois indépendants alors que H₀ est toujours vraie donne, si le risque par mois est exactement 5 %, une probabilité d’au moins une fausse alerte de 1 − 0,95¹² ≈ 46 %. Distingue une recherche exploratoire de la confirmation prévue au protocole.
+
+**Au seuil de 5 %, que dire si p vaut 0,13 puis si un autre essai prévu affiche 0,000 ?**
+
+<details><summary>Correction</summary>
+
+Pour le premier, les données ne suffisent pas à rejeter H₀. La formulation de la p. 354 qui rejette aussi l’alternative est trompeuse. Pour le second, avec un arrondi à trois décimales, écris p < 0,001. Même une valeur minuscule ne mesure ni la probabilité d’avoir fait une erreur de type I dans ce dossier, ni l’importance économique de l’effet. Cherche aussi la taille du gain et les coûts induits.
+
+</details>
+
 #### Préparer une analyse de puissance pour une proportion
 
 *CSSC v2, ch. 23, pp. 364–381*
@@ -2774,6 +3188,24 @@ Avec le test bilatéral associé, zéro est exclu mais toute la plage reste sous
 
 ## A04 · Choisir le test statistique : arbre de décision
 
+#### Faire varier le plan avant de choisir le test
+
+*CSSC · Green · CSSC Green v2.0, ch. 22, p. 345–352 · NIST §§7.3.1.1 et 1.3.5.3*
+
+Imagine une campagne de diagnostic. Si le résultat est une durée, demande si le centre, la dispersion ou la forme de sa distribution intéresse le responsable. Une moyenne comparée à une cible fixe appelle un test t lorsque l’écart type est estimé et les hypothèses le permettent. Pour deux équipes indépendantes, compare les moyennes par Welch. Si chaque appareil est testé par les deux méthodes, calcule sa différence et fais le test t sur cette série. L’ordre de passage peut lui-même modifier le résultat. Équilibre-le dès la conception.
+
+Pour un résultat conforme ou non, une cible connue conduit au test d’une proportion. Deux lots indépendants appellent deux proportions, avec un test exact de Fisher possible pour de petits tableaux. Si les mêmes appareils reviennent après modification, utilise les discordances de McNemar. La p. 347 réutilise les mêmes personnes dans un exemple à deux proportions. Ce lien change le calcul de l’incertitude.
+
+Pour une variance comparée à une cible σ₀² sous normalité, utilise (n − 1)s²/σ₀². Pour deux variances indépendantes sous normalité, le rapport des variances suit une loi F sous égalité. Ne remplace pas un échantillon de référence incertain par une constante sans le justifier. Un test de normalité ou d’ajustement répond encore à une autre question.
+
+**Le second passage contient lui aussi 30 mesures, mais les numéros de série ont disparu. Peut-on apparier ligne par ligne ?**
+
+<details><summary>Correction</summary>
+
+Non. Le nombre identique de lignes ne garantit pas la correspondance. Récupère les identifiants ou une clé vérifiable. Si une partie du parc est commune, supposer deux groupes indépendants serait aussi fragile. Documente la limite avant toute comparaison.
+
+</details>
+
 #### Construire le raisonnement avant de sélectionner le test
 
 Identifie l’unité indépendante, la nature de la réponse, le nombre de groupes, la présence de paires et la quantité recherchée. Une durée moyenne, une médiane et une probabilité de dépasser une heure conduisent à des analyses différentes sur les mêmes données.
@@ -2821,6 +3253,24 @@ Pour le temps, travaille sur les 18 différences et vérifie leur distribution p
 </details>
 
 ## A05 · Tests t et variance : calcul et interprétation
+
+#### Refaire les deux calculs t du manuel
+
+*CSSC · Green · CSSC Green v2.0, ch. 22, p. 347–350 et 356–359 · NIST §§7.2.2 et 1.3.5.3*
+
+Dans le premier cas, suppose la cible 168 fixée et 500 observations indépendantes. La moyenne est 175 et l’écart type estimé 2,2. L’erreur standard vaut 2,2 ÷ √500 ≈ 0,09839. L’écart à la cible est de 7 unités. La statistique vaut donc 7 ÷ 0,09839 ≈ 71,15 avec 499 degrés de liberté. Le calcul repose sur les valeurs non arrondies. Une surface de 500 acres n’établit pas à elle seule l’existence de 500 mesures indépendantes. Une météo commune et une référence historique estimée méritent un examen.
+
+Pour les durées des pages 357–358, les sommes sont de 468 et 436 minutes pour 34 observations par groupe. Les moyennes valent 13,7647 et 12,8235 minutes. Les écarts types corrigés sont 6,5554 et 5,0720. Sous indépendance, l’erreur standard de Welch vaut √(6,5554²/34 + 5,0720²/34) ≈ 1,4215 minute. Divise la différence de 0,9412 minute par 1,4215. On trouve t ≈ 0,6621. La formule de Welch donne environ 62,09 degrés de liberté et la probabilité unilatérale A > B vaut 0,2552.
+
+La borne inférieure unilatérale à 95 % est environ 0,9412 − 1,670 × 1,4215 = −1,43 minute. Une borne négative ne confirme pas que A est plus lent. Le résultat ne démontre pas l’équivalence. Pour l’établir, conviens d’une marge métier et d’une procédure d’équivalence avant la collecte.
+
+**Les deux moyennes sont sous 15 minutes. Peut-on en déduire qu’aucune tâche ne dépasse le forfait ?**
+
+<details><summary>Correction</summary>
+
+Non. Le tableau contient notamment des durées de 30 et 32 minutes. Si le risque concerne les dépassements, calcule leur proportion et leur coût, puis examine le type de tâche. La comparaison de deux moyennes répond à une autre question.
+
+</details>
 
 #### Trois emplois du χ² et une limite importante du manuel
 
@@ -2958,6 +3408,22 @@ Si les mêmes trois machines passent dans chaque atelier, les mesures sont liée
 
 ## A07 · Tests non paramétriques et données ordinales
 
+#### Quand les rangs répondent à une autre question que le client
+
+*CSSC · Green · CSSC Green v2.0, ch. 22, p. 351–352 et 359–362*
+
+L’exemple de la page 362 fournit 52 comptages. Douze valent exactement 3. Le calcul des rangs signés avec exclusion des écarts nuls en conserve 40, dont 33 au-dessus et 7 en dessous. Classe les amplitudes des écarts à 3 en donnant aux ex æquo le rang moyen. Les 13 écarts absolus de 1 reçoivent le rang 7. Les 17 écarts de 2 reçoivent le rang 22, les 8 écarts de 3 le rang 34,5 et les 2 écarts de 4 le rang 39,5. Les 7 écarts négatifs ont une somme de rangs de 4 × 7 + 3 × 22 = 94. Sur 40 × 41 ÷ 2 = 820, il reste 726 de rangs positifs, comme dans la sortie du manuel.
+
+Pour interpréter Wilcoxon comme un test de position, vérifie notamment la symétrie des écarts sous le modèle. Des données discrètes comportant de nombreuses égalités demandent de préciser le traitement des zéros et la méthode de calcul. Pour deux groupes indépendants, Mann-Whitney utilise les rangs communs. Lire son résultat comme un simple écart de médianes suppose des distributions de forme comparable.
+
+**Le responsable veut savoir si plus de la moitié de tous les dossiers contiennent au moins quatre lignes. Faut-il enlever les douze dossiers à trois lignes ?**
+
+<details><summary>Correction</summary>
+
+Non. Transforme chaque observation en indicateur « au moins quatre ». On obtient 33/52 ≈ 63,46 %. Pour une proportion frontière de 0,5 et des observations indépendantes, la probabilité binomiale d’au moins 33 succès vaut environ 0,0352. C’est une autre hypothèse que la symétrie autour de 3. Supprimer les égalités aurait donné 33/40 et changé la population.
+
+</details>
+
 #### Mood, Kruskal-Wallis, Friedman ou Wilcoxon ?
 
 Commence par le plan. Pour plusieurs groupes indépendants, Kruskal-Wallis classe les observations ensemble. Mood compare les fréquences de part et d’autre de la médiane commune. Il perd l’information sur les distances et peut manquer de puissance. Pour des blocs complets utilise Friedman. Pour deux relevés appariés, les rangs signés de Wilcoxon exploitent l’amplitude ordonnée et le signe, sous symétrie des différences pour une interprétation de position.
@@ -3058,6 +3524,24 @@ Avec deux observations par groupe, préférer une permutation exacte sous échan
 
 ## A08 · Proportions, tableaux de contingence et khi-deux
 
+#### Reconstruire la probabilité d’un excès de défauts
+
+*CSSC · Green · CSSC Green v2.0, ch. 22, p. 345–347 et 354–355*
+
+L’exemple du manuel donne 38 événements sur 142 essais. Pour le transposer, imagine 142 demandes indépendantes dont 38 réouvertes. Le taux observé vaut 38 ÷ 142 = 0,2676. La référence fixée avant l’étude vaut 0,20. L’écart observé est donc de 6,76 points. Si la référence est elle-même issue d’un petit échantillon, reprends la comparaison en tenant compte des deux sources d’incertitude.
+
+Pour un excès fixé à l’avance, H₀ est p ≤ 0,20 contre p > 0,20. Le cas frontière donne la probabilité maximale d’observer autant d’événements sous H₀. Le modèle binomial suppose un nombre fixé d’essais indépendants à probabilité constante. Pour exactement k échecs, multiplie le nombre de combinaisons de k essais parmi 142 par 0,20ᵏ puis par 0,80 à la puissance 142 − k. Additionne ces probabilités de 38 à 142. Avec une fonction de répartition F, saisis 1 − F(37). On obtient 0,03130, ce qui confirme la sortie p. 355.
+
+À α = 0,05, ce signal justifie une enquête. À α = 0,01 fixé à l’avance, le même échantillon ne franchit pas le seuil. Le calcul seul ne dit pas si un outil, la sélection des demandes ou l’organisation a produit l’écart.
+
+**Pourquoi le raccourci 1 − F(38) serait-il incorrect ?**
+
+<details><summary>Correction</summary>
+
+Il exclut les 38 cas effectivement observés. « Au moins 38 » inclut 38. Le complément porte donc sur « 37 ou moins ». Avec une variable discrète, un décalage d’une unité peut changer la décision.
+
+</details>
+
 #### Lire une table de contingence à partir du mode de collecte
 
 Un test d’indépendance étudie deux classifications dans un échantillon. Un test d’homogénéité compare la répartition des réponses de plusieurs échantillons indépendants. Le calcul de Pearson peut être identique tandis que le plan et la conclusion changent. Chaque unité doit contribuer à une seule cellule.
@@ -3120,6 +3604,26 @@ Si A et B contrôlent les mêmes 60 articles, conserver les paires et examiner l
 
 ## A09 · Corrélation, causalité et validation des causes
 
+#### Pearson à la main et dans Excel, du nuage à la matrice
+
+*CSSC · Green · CSSC ch. 20, p. 289–299 · B203–205 Green*
+
+Associe chaque valeur de X à sa propre mesure de Y, sur une même unité d’observation. Ne trie jamais une colonne seule. Trace un nuage de points XY, puis cherche une tendance, une courbure, des groupes et les observations qui déterminent à elles seules la pente. Un nuage resserré autour d’une droite montante, avec assez de variation en X, suggère un r positif élevé. Une droite descendante peut donner un r proche de −1. Une pente visuellement faible dépend aussi des unités choisies.
+
+Exemple fictif, X représente la longueur d’une file en dossiers et Y le délai en minutes. Saisis les couples (1, 8), (2, 6), (3, 7), (4, 3) sous deux en-têtes en A1 et B1. Les moyennes valent 2,5 et 6. Les écarts de X sont −1,5, −0,5, 0,5 et 1,5. Ceux de Y valent 2, 0, 1 et −3. La somme Sxy des produits centrés vaut −3 + 0 + 0,5 − 4,5 = −7. Les sommes de carrés Sxx et Syy valent 5 et 14. Donc r = Sxy ÷ √(Sxx × Syy) = −7 ÷ √70 ≈ −0,837. Une colonne constante rend le dénominateur nul. Avec des sommes brutes, calcule Sxy = Σxy − (Σx × Σy)/n, où n est le nombre de paires. Ici 53 − 10 × 24/4 = −7. Remplace y par x pour Sxx et x par y pour Syy.
+
+Première méthode, utilise =CORREL(A2:A5,B2:B5) en syntaxe anglaise ou =COEFFICIENT.CORRELATION(A2:A5;B2:B5) selon la langue et le séparateur. Deuxième méthode, dans l’utilitaire d’analyse (Analysis ToolPak), choisis Correlation, les deux colonnes A1:B5, le regroupement par colonnes et la présence de libellés, puis une nouvelle feuille. Lis la cellule hors diagonale. Les 1 de la diagonale comparent chaque colonne à elle-même. La sortie de l’utilitaire doit être recalculée après modification des données.
+
+Dans le manuel, les séries A, B, C et D de la page 295 donnent respectivement 0,9812, −0,9898, 0,1078 et 0,8606 avec le temps. Le repère 0,4 de la page 297 ne constitue pas un seuil universel. Vérifie la taille de l’échantillon, la précision utile et les causes concurrentes. Un délai plus court avec une file plus longue peut signaler un renfort aux heures de pointe.
+
+**Teste la phrase de la page 293 sur un coefficient nul. Avec X = −1, 0, 1 et Y = 1, 0, 1, quelle relation observes-tu ?**
+
+<details><summary>Correction</summary>
+
+La moyenne de X vaut 0. La somme des produits centrés est −1/3 + 0 + 1/3 = 0, donc r = 0. Pourtant Y = X² exactement. L’absence de liaison linéaire ne permet pas de conclure à l’indépendance.
+
+</details>
+
 #### Distinguer association globale et effet à charge égale
 
 Le coefficient de Pearson standardise une covariance et décrit une liaison linéaire. Spearman applique une corrélation aux rangs et renseigne sur une relation monotone. Trace les couples et distingue groupes, anomalies et courbure. Une corrélation nulle peut cacher une relation en U.
@@ -3167,6 +3671,24 @@ A obtient 90 % contre 85 % dans la première strate et 80 % contre 70 % dans la 
 </details>
 
 ## A10 · Synthèse Analyze : preuves, décision et jalon
+
+#### Green · Du signal statistique à la décision Analyze
+
+*CSSC · Green · CSSC v2, ch. 15, p. 212–214 · NIST §7.1.3.1*
+
+La formulation page 212 appelle une correction. Sous l’hypothèse nulle et le modèle choisi, la valeur p donne la probabilité d’un résultat au moins aussi extrême que celui observé selon la règle du test. Elle ne donne pas la probabilité que ta conclusion soit fausse. Le risque α concerne un rejet à tort sous l’hypothèse nulle. Le risque β concerne l’absence de rejet pour une alternative précise. Une marge de sondage de deux points de pourcentage est une largeur de précision autour d’une estimation, distincte de ces probabilités.
+
+Sur les douze couples de la page 213, la corrélation de Pearson est proche de 0,992. La droite descriptive des moindres carrés est ŷ ≈ −6,756 + 0,03572 × température, dans les unités du tableau. Une hausse de 25 unités correspond à 25 × 0,03572 ≈ 0,893 point de score prédit. Le score de cuisson est borné et son optimum vaut 5. Augmenter indéfiniment la température pour maximiser le score détériorerait le produit. L’écart entre deux notes n’a pas forcément la même signification partout. N’extrapole pas la droite. Des facteurs qualitatifs peuvent aussi entrer dans une régression avec un codage adapté.
+
+Pour examiner une interaction avec la durée, prépare un plan d’expériences croisant plusieurs températures et durées autorisées, avec répétitions et ordre aléatoire. Compare l’effet de la durée à chaque température. À la revue Analyze, présente les mécanismes prioritaires, les relations étayées, les alternatives encore plausibles et l’accord du sponsor sur les causes à traiter.
+
+**Un test donne p = 0,03 avec α = 0,05, mais l’écart estimé est trop petit pour changer le service. Que conclure ?**
+
+<details><summary>Correction</summary>
+
+Si le test était prévu et ses conditions satisfaites, 0,03 < 0,05 conduit au rejet de l’hypothèse nulle. Compare ensuite l’intervalle d’incertitude à l’effet utile minimal. Une décision de déploiement demande aussi une cause crédible, une conséquence pratique et une solution réalisable.
+
+</details>
 
 #### Rédiger la matrice de vérification des causes
 
@@ -3328,6 +3850,24 @@ Démarche 8D. Structurer le confinement, la vérification des causes et la valid
 
 ## A13 · Tester une distribution par les effectifs
 
+#### Reconstruire les classes du test CSSC et détecter la queue oubliée
+
+*CSSC · Green · CSSC ch. 19, pp. 269–287 · NIST/SEMATECH §1.3.5.15*
+
+Reprends les 50 observations imprimées aux pages 269–270. Dans l’Utilitaire d’analyse, sélectionne Statistiques descriptives, une série en colonne et le résumé statistique. Le total de 2 438,9 donne une moyenne de 48,778. L’écart-type d’échantillon vaut environ 11,444013. La médiane de 50,2 n’est pas le centre utilisé dans le calcul du manuel. La figure p. 282 centrée sur 45 est schématique.
+
+Pour tester l’adéquation à une normale, note F(x) la probabilité cumulée jusqu’à x. Avec les fonctions Excel anglaises, calcule =NORM.DIST(x,mean,sd,TRUE) en remplaçant les arguments par les références appropriées. Dans ]40,45], l’effectif attendu vaut 50 × [F(45) − F(40)] ≈ 7,4561. Cinq observations y figurent. Sa contribution à la statistique est (5 − 7,4561)²/7,4561 ≈ 0,8091. Répète le calcul pour toutes les classes sans arrondir les cellules avant la somme.
+
+Le calcul imprimé s’arrête à 75. Il reproduit bien 16,7333, mais les effectifs théoriques totalisent seulement 49,4514. Même avec zéro observation au-dessus de 75, la normale y attribue 50 × [1 − F(75)] ≈ 0,5486 observation attendue. De plus, neuf des quatorze effectifs attendus sont inférieurs à cinq. Avec 14 classes et deux paramètres estimés, le manuel retient 14 − 1 − 2 = 11 degrés de liberté. En Excel anglais, =CHISQ.DIST.RT(16.7333,11) calcule la probabilité de queue droite. Le résultat p ≈ 0,116 ne suffit donc pas pour valider cette procédure.
+
+**Quelle démarche défendrais-tu devant un examinateur ?**
+
+<details><summary>Correction</summary>
+
+Explique d’abord la convention utilisée pour retrouver le résultat du livre. Pour une analyse réelle, couvre les deux queues et choisis des classes suffisamment alimentées selon une règle définie avant le test. La présentation du NIST estime les paramètres par maximum de vraisemblance sur les effectifs groupés. Réajuste alors le modèle, la statistique et les degrés de liberté, ou choisis un test adapté aux données brutes. Vérifie aussi le graphique des quantiles. Un non-rejet reste compatible avec un manque de puissance.
+
+</details>
+
 #### Lecture critique du manuel, l’exemple de normalité
 
 *CSSC v2, ch. 19, pp. 275–287 · NIST §§1.3.5.15 et 7.1.3*
@@ -3393,6 +3933,24 @@ Khi-deux d’adéquation. Confronter les comptes d’une variable aux probabilit
 </details>
 
 ## I01 · Générer des solutions et choisir un futur processus
+
+#### Green · Reproduire la matrice multiplicative de sélection
+
+*CSSC · Green · CSSC v2, ch. 16, p. 215–218*
+
+Utilise une feuille par cause validée. Inscris le problème actualisé, la cause, chaque solution et le moyen de la mettre en œuvre. Invite les spécialistes du flux à proposer plusieurs options avant de les juger. Écarte celles qui violent une contrainte obligatoire. Pour les autres, définis ce que signifient les extrêmes des trois échelles avant de recueillir les notes.
+
+Dans la convention de ce chapitre, les notes vont de 1 à 10. Une note élevée signifie forte efficacité sur la cause, grande faisabilité ou rapport bénéfices/coûts favorable. Multiplie ces trois notes. Le résultat est une préférence structurée, sans unité. Ne le confonds ni avec un RPN où un score élevé appelle une attention accrue, ni avec une somme pondérée. La note économique initiale devra être remplacée par une étude chiffrée.
+
+Une validation à la saisie reçoit 8, 6 et 7. Une revue de fin de journée reçoit 6, 9 et 6. La première obtient 8 × 6 × 7 = 336 et la seconde 6 × 9 × 6 = 324. Une faible incertitude sur une note suffit ici à modifier le choix.
+
+**La faisabilité de la validation passe à 5. Que recommander au sponsor ?**
+
+<details><summary>Correction</summary>
+
+La note devient 8 × 5 × 7 = 280, sous 324. Le classement dépend de la capacité technique. Vérifie cette contrainte par un essai court et chiffre les effets avant d’engager les dépenses. Si les deux mesures se complètent, évalue leur gain combiné sans compter deux fois la même erreur évitée.
+
+</details>
 
 #### Séparer retour sur investissement et délai de récupération
 
@@ -3571,6 +4129,26 @@ Disponibilité 420/480, performance 350/420, qualité 336/350. Le produit se sim
 </details>
 
 ## I04 · Régression linéaire simple et interprétation
+
+#### Du rapport de régression à une fenêtre de fonctionnement
+
+*CSSC · Green · CSSC ch. 20, p. 299–311 · B206–208 Green*
+
+Dans l’utilitaire d’analyse, sélectionne Regression. Indique en Y la réponse à prévoir et en X le prédicteur observé. Déclare les en-têtes si tu les inclus. Garde ici la constante, demande les valeurs ajustées et les résidus, puis compare le tracé (Line Fit Plot) au nuage XY. Pour annoter le graphique, ajoute une tendance linéaire sur la série observée et affiche l’équation. Pour calculer, reprends les coefficients avec leur précision complète. Tracer une droite sur les valeurs déjà prédites donnerait mécaniquement un ajustement parfait à ces prédictions.
+
+La pente vaut Sxy/Sxx et la constante vaut la moyenne de Y moins la pente multipliée par la moyenne de X. Pour les quatre couples de la leçon A09, la pente est −7/5 = −1,4 minute par dossier et la constante vaut 6 − (−1,4 × 2,5) = 9,5 minutes. À trois dossiers on prévoit 5,3 minutes, pour 7 observées. Le résidu vaut +1,7. Le tableau indique Multiple R ≈ 0,837, valeur absolue de r en régression simple avec constante. Lis donc le signe dans la pente. R Square = 49/70 = 0,70. La part expliquée dans cet échantillon ne mesure aucune certitude causale.
+
+Repère ensuite la dispersion résiduelle en unités de Y. Pour les données A du manuel, l’ANOVA donne environ 62,184 de somme des carrés résiduels pour 12 − 2 = 10 degrés de liberté. L’erreur standard résiduelle vaut √(62,184/10) ≈ 2,494. La valeur p de la pente teste une pente nulle sous les hypothèses du modèle. En présence de mesures successives, inspecte la dépendance temporelle. Pour juger l’ajout de prédicteurs, R² ajusté = 1 − (1 − R²) × (n − 1)/(n − p − 1) avec n observations, p prédicteurs et une constante. Avec n = 12, p = 1 et R² ≈ 0,96269, on trouve 1 − 0,03731 × 11/10 ≈ 0,95896. Vérifie aussi la précision sur de nouvelles données. Pour la série C, R² ≈ 0,0116 et une droite quasi horizontale fournissent peu d’information de prédiction linéaire.
+
+À la page 308, le conseil sur les variables quantitatives concerne l’usage direct de Pearson. Numéroter les ateliers 1, 2 et 3 puis corréler ce code au délai impose un ordre arbitraire. On peut en revanche introduire dans une régression avec constante deux indicatrices 0/1 pour trois ateliers. Celui qui reçoit deux zéros sert de référence. La phase Analyze peut ainsi hiérarchiser des pistes. Improve doit encore vérifier le changement par un essai approprié, puis Control surveille la réponse. Pour la série A, 5 minutes donnent environ 44,31 degrés par la droite, contre 41 observés. La valeur de 111,30 à 25 minutes est une extrapolation hors de l’intervalle de 1 à 12. Une équipe ne doit pas fonder une consigne sur ce seul calcul.
+
+**La droite du manuel vaut environ ŷ = 27,56061 + 3,34965x. Quelles durées placent la moyenne estimée entre 40 et 50 degrés ? Peut-on en déduire une garantie pour chaque lot ?**
+
+<details><summary>Correction</summary>
+
+Soustrais 27,56061 puis divise par la pente positive. La borne basse vaut 12,43939 ÷ 3,34965 ≈ 3,71 minutes. La borne haute vaut 22,43939 ÷ 3,34965 ≈ 6,70 minutes au centième. Cette plage porte sur la moyenne ajustée. Examine les intervalles de prédiction, les conditions physiques et les résultats d’essais avant de fixer une plage opérationnelle.
+
+</details>
 
 #### Vérifier une régression Excel à la main
 
@@ -3769,6 +4347,24 @@ L’effet A vaut (14+24)/2−(10+12)/2 = 8. B vaut 6. L’effet de A passe de 4 
 </details>
 
 ## I07 · Pilote, validation et plan d'implémentation
+
+#### Green · Du premier essai au passage en Control
+
+*CSSC · Green · CSSC v2, ch. 16, p. 220–223*
+
+Un prototype vérifie le fonctionnement. Un pilote observe aussi la manière dont le changement s’insère dans le travail. Pour une modification coûteuse ou difficile à inverser, commence par les scénarios isolés et les exceptions. Dans une première vague limitée, recherche les erreurs de conception avec des utilisateurs disponibles. Élargis ensuite aux différentes équipes et situations, y compris les moins favorables. Distingue une limitation dans le temps d’une limitation à un seul service. Une correction mineure et réversible peut parfois être déployée directement avec suivi documenté.
+
+Planifie pour chaque action un responsable, une date, une dépendance et une preuve de fin. Dans un exemple HxGN EAM fictif, le responsable métier valide le scénario hors connexion avant la formation. L’administrateur prépare les profils et le retour arrière, le formateur démontre un cas réussi et un échec, puis un relais forme la relève suivante sous observation. Conserve dans un emplacement contrôlé les calculs, la procédure opératoire (SOP), les exceptions, la version de référence et les supports courts. Retire les versions périmées des points d’usage.
+
+À la revue Improve, justifie la sélection économique, vérifie les résultats du pilote contre les critères prévus et consigne les réserves de l’équipe. Obtiens la décision de déploiement de l’autorité compétente. Vérifie les compétences clés et prépare avec le propriétaire les indicateurs, accès et consignes de réaction. Control vérifiera la tenue du résultat après le transfert.
+
+**Le pilote de jour est concluant. La nuit, personne ne peut rétablir l’ancien flux si le réseau tombe. Le sponsor demande de passer au déploiement général. Que manque-t-il ?**
+
+<details><summary>Correction</summary>
+
+La capacité de reprise nocturne reste non démontrée. Teste le scénario avec la relève concernée, identifie l’autorité de retour arrière et vérifie récupération et absence de doublons. Maintiens le périmètre autorisé tant que le risque critique reste ouvert.
+
+</details>
 
 #### Décider avant l’essai de ce qui autorise la généralisation
 
@@ -3978,6 +4574,44 @@ Un champ obligatoire assure la présence. Vérifier format, existence et compati
 
 ## C02 · Variation commune, spéciale et règles SPC
 
+#### Interpréter une file de travail sans confondre débit et service
+
+*CSSC · Green · CSSC Green ch. 24, p. 403–408 et 413 · NIST/SEMATECH §1.3.5.3 · complément Yellow*
+
+Le service traite régulièrement des demandes. Le stock ouvert reste-t-il maîtrisé ? Reconstitue les encours heure par heure. Stock final = stock initial + entrées − sorties, sous réserve d’aucun autre transfert. Le cas du manuel part de zéro. Les 179 entrées et 173 clôtures sur 19 heures laissent 6 tickets ouverts. À l’heure 17, le solde antérieur de 4 augmente de 17 − 12 = 5 et atteint 9.
+
+Les règles illustrées p. 406 cherchent notamment un point au-delà de trois écarts types, neuf points successifs du même côté du centre, deux points sur trois au-delà de deux écarts types du même côté ou quatre sur cinq au-delà d’un écart type du même côté. Ces seuils décrivent une convention de détection. Ici, un stock cumulé reprend le solde précédent. Cette dépendance peut produire des séries longues. Conserve sa courbe pour la gestion et examine séparément les flux, l’âge des tickets et les variations nettes avant de conclure à une cause spéciale.
+
+Une baisse peut venir d’une procédure améliorée, d’un incident de capture ou de clôtures prématurées. Vérifie un échantillon de résolutions et les événements de la période. Contiens les effets d’un incident identifié. Si la variation provient du fonctionnement habituel et que la cible reste manquée, agis sur le système de capacité et de priorité.
+
+**Le test à deux échantillons de la page 407 donne p ≈ 0,822. Peut-on garantir que les deux flux s’équilibrent ?**
+
+<details><summary>Correction</summary>
+
+Non. Les flux sont mesurés pendant les mêmes heures. Examine les 19 différences horaires. Leur moyenne vaut 6 ÷ 19 ≈ 0,316 et leur écart type 2,001. Sous hypothèses adaptées, le test apparié donne t ≈ 0,688, p bilatérale ≈ 0,500 et un intervalle à 95 % d’environ −0,65 à +1,28 ticket par heure. Vérifie la dépendance entre heures avant d’utiliser cet intervalle. Ni ce résultat ni celui du manuel ne prouvent l’équivalence. Fixe une marge acceptable et étudie les délais des demandes ouvertes.
+
+</details>
+
+#### Green · Huit signaux à reconnaître sur une carte de contrôle
+
+*CSSC · Green · CSSC v2, ch. 17, p. 228–230 · convention de ce chapitre*
+
+Lis les points dans leur ordre d’acquisition. Pour une carte de moyenne classique, la ligne centrale estime la moyenne de référence. L’allusion à la médiane p. 228 est incohérente avec cette carte. Utilise l’écart type de la statistique tracée. Pour une moyenne de n observations indépendantes de même variance, il vaut σ/√n. De part et d’autre du centre, la zone C occupe le premier écart type, B le deuxième et A le troisième. Les limites à trois écarts types ne sont pas des tolérances produit.
+
+Premiers signaux. 1. Un point dépasse une limite. 2. Neuf points consécutifs du même côté évoquent un changement de niveau. 3. Six valeurs strictement croissantes ou décroissantes suggèrent une dérive. 4. Quatorze valeurs alternant hausse et baisse évoquent une alternance de moyens ou une surcorrection. Aucun de ces profils ne désigne à lui seul la cause.
+
+Autres motifs. 5. Deux points sur trois au-delà de deux écarts types du même côté. 6. Quatre sur cinq au-delà d’un écart type du même côté. 7. Quinze points de suite dans la bande centrale à moins d’un écart type, tous côtés confondus. 8. Huit points de suite hors de cette bande, répartis des deux côtés. Les deux derniers invitent à vérifier le découpage en sous-groupes, la dispersion de référence ou un mélange de populations. Ces règles ne s’appliquent pas indistinctement à toute carte. Définis la convention avant le suivi.
+
+Pour des observations normales indépendantes et des paramètres connus, le risque par point du premier signal vaut environ 0,27 %. Ajouter des règles augmente les occasions de fausse alarme. Vérifie mesure, événements et changements de régime. Même un changement voulu doit être confirmé avant de fixer une nouvelle référence stable. Élargir automatiquement les limites pour faire disparaître un signal détruit le diagnostic.
+
+**Trois points standardisés valent +2,4, −0,3 et +2,2. Aucune limite à trois écarts types n’est franchie. Faut-il investiguer ?**
+
+<details><summary>Correction</summary>
+
+Oui sous la règle 5 retenue ici. Deux valeurs sur trois dépassent +2. Si la dernière valait −2,2, les deux extrêmes se trouveraient de côtés différents et cette règle ne se déclencherait pas.
+
+</details>
+
 #### Décider si une intervention locale est justifiée
 
 Les causes communes proviennent du fonctionnement habituel du système. Une cause spéciale correspond à une modification identifiable de ce fonctionnement. Les limites statistiques dépendent du processus, les spécifications viennent du besoin. Ajuster systématiquement un réglage après chaque fluctuation ordinaire peut ajouter de la variation.
@@ -4026,6 +4660,22 @@ La probabilité par point vaut environ 0,0027. La longueur moyenne avant signal 
 
 ## C03 · Carte I-MR : observations individuelles
 
+#### Identifier la bonne paire sur une carte I-MR
+
+*CSSC · Green · CSSC ch. 24, p. 396–399 · NIST/SEMATECH §6.3.2.2*
+
+Sur la carte I, chaque point correspond à une observation. Sur la carte MR, la première étendue existe à la deuxième date. Pour une étendue de longueur deux, MRᵢ = valeur absolue de la différence entre les observations i et i − 1. Le rang du point indique donc la fin de la paire. Ne trie jamais les mesures par grandeur avant de calculer les différences.
+
+Dans le tableau du manuel, il y a 22 valeurs quotidiennes et 21 écarts absolus totalisant 43. MR̄ = 43 ÷ 21 ≈ 2,048. La limite haute des étendues vaut 3,267 × 43 ÷ 21 ≈ 6,69. Les positions 15, 16 et 17 valent 24, 16 et 15. Le saut de 8 se produit entre 15 et 16, contrairement à la phrase p. 398. La paire suivante donne seulement 1. Le graphique porte sur des jours. La référence au mois dans le texte ne change pas cette unité.
+
+**Une différence brusque sur la carte MR révèle-t-elle laquelle des deux mesures est erronée ?**
+
+<details><summary>Correction</summary>
+
+Non. L’écart absolu perd même le sens du changement. Reviens aux deux valeurs et au contexte. Compare reports de saisie, exposition et jours ouvrés. Ici, les ventes sont des comptages. Si les opportunités varient, examine un taux ou un modèle de comptage avant d’interpréter cette carte comme un modèle fiable.
+
+</details>
+
 #### Construire une carte individuelle sans perdre la chronologie
 
 Utilise une carte I-MR quand une seule mesure continue comparable est disponible à chaque instant. Conserve l’ordre. L’étendue mobile est la valeur absolue de l’écart entre deux voisins. Pour des observations normales indépendantes et une étendue de deux, estime σ en divisant la moyenne des étendues par 1,128. Les limites individuelles se placent à la moyenne plus ou moins trois fois cette estimation.
@@ -4073,6 +4723,40 @@ Moyenne 12. Étendues mobiles absolues 2, 1, 4, 3 de moyenne 2,5. Pour des paire
 </details>
 
 ## C04 · Cartes Xbar-R et Xbar-S : sous-groupes rationnels
+
+#### Refaire la carte horaire X̄-R et lire le premier signal
+
+*CSSC · Green · CSSC ch. 24, p. 389–396 · NIST/SEMATECH §6.3.2.1*
+
+La feuille du manuel contient dix heures et cinq observations par heure. Saisis une colonne heure et une colonne valeur. Chaque groupe doit contenir les cinq observations prévues. Si une mesure manque, découper mécaniquement la colonne par blocs de cinq mélangerait deux heures. La première heure donne (14 + 12 + 15 + 11 + 10) ÷ 5 = 12,4 et une étendue de 15 − 10 = 5. À la deuxième heure, la moyenne vaut 72 ÷ 5 = 14,4 et l’étendue vaut 25 − 9 = 16.
+
+Les 50 lectures totalisent 609, donc X̄̄ = 609 ÷ 50 = 12,18. Les dix étendues totalisent 63, donc R̄ = 6,3. Pour n = 5, les coefficients arrondis donnent des limites R de 0 et 2,114 × 6,3 ≈ 13,32. La dispersion de la deuxième heure dépasse cette borne. Les limites des moyennes valent provisoirement 12,18 ± 0,577 × 6,3, environ 8,545 et 15,815. Un logiciel utilisant des constantes plus précises peut différer au dernier chiffre.
+
+**Peut-on clore l’enquête puisque 14,4 est à l’intérieur des limites X̄ ?**
+
+<details><summary>Correction</summary>
+
+Non. Une valeur élevée et une valeur faible peuvent se compenser sur la moyenne. Vérifie la saisie, le moment exact des relevés et les changements de charge avant d’accepter la stabilité de la dispersion. Si les mêmes appels restent dans plusieurs relevés, vérifie la dépendance. Pour apprendre la méthode avec une grandeur continue, remplace les dénombrements par des durées observées sur des demandes indépendantes.
+
+</details>
+
+#### Recalculer la feuille X̄ et choisir une estimation de référence
+
+*CSSC · Green · CSSC ch. 18, pp. 249–255 · NIST/SEMATECH §6.3.2.1*
+
+La feuille du manuel contient quatorze valeurs déjà présentées comme des moyennes. Reproduis le tracé pour apprendre à construire les séries. Dans Excel en anglais, entre les valeurs dans A2:A15. Calcule en J2 la moyenne =AVERAGE(A2:A15) et en J3 l’écart-type d’échantillon =STDEV.S(A2:A15). Leur somme initiale de 358,9 donne 358,9/14 ≈ 25,6357. Pour l’écart-type, additionne les écarts au carré, divise par 14 − 1 puis prends la racine. Tu obtiens environ 2,1150.
+
+En B2, référence le centre avec =$J$2. En C2 et D2, utilise =$J$2-3*$J$3 et =$J$2+3*$J$3. Les références absolues restent fixes pendant la recopie. Les limites de cet exercice sont 19,2907 et 31,9807. Ajoute quatre colonnes avec ±1 et ±2 à la place de ±3. Insère une courbe chronologique, conserve les marqueurs sur les seules moyennes et vérifie que les repères horizontaux restent visibles.
+
+Cette reproduction calcule la dispersion globale entre moyennes. Un changement de niveau peut l’élargir. Pour piloter un procédé, vérifie les sous-groupes rationnels, puis la dispersion interne sur R ou S et les limites correspondantes. Une série de moyennes sans les données internes ne permet pas de retrouver directement R̄. Si la taille des groupes varie, une même dispersion théorique des moyennes peut devenir inadéquate.
+
+**Sous quel repère tombe la moyenne de 21,4 ? Déclenche-t-elle seule la règle du point au-delà de trois écarts-types ?**
+
+<details><summary>Correction</summary>
+
+Le repère à −2 est 25,6357 − 2 × 2,1150 ≈ 21,4057. La valeur de 21,4 est juste en dessous mais reste supérieure à 19,2907. Aucun signal par la seule règle des trois écarts-types. Ne modifie pas les règles après avoir vu les points.
+
+</details>
 
 #### Quelle dispersion doit alimenter une carte X̄ ?
 
@@ -4146,6 +4830,22 @@ Carte R de 0 à 8,456. Vérifie sa stabilité avant d’interpréter les moyenne
 
 ## C05 · Cartes attributs p, np, c et u
 
+#### Une carte pour les unités et une autre pour les défauts
+
+*CSSC · Green · CSSC ch. 24, p. 386–389 et 399–413 · NIST/SEMATECH §§6.3.3.1–2*
+
+Une carte p rapporte les unités défaillantes au total examiné. Une carte np trace leur nombre. La mention de pourcentage p. 387 contredit l’axe et la définition de np. À taille constante, multiplie la proportion par n pour retrouver ce nombre. Sur vingt groupes de cent impressions, le manuel donne 43 cartes non conformes. La proportion globale vaut 43 ÷ 2 000 = 0,0215. Sa limite supérieure approchée est 0,0215 + 3√(0,0215 × 0,9785 ÷ 100) ≈ 0,0650. Les groupes 11, 13 et 19, avec 7, 9 et 7 unités non conformes, dépassent cette limite. À seulement 2,15 unités attendues par groupe, vérifie la discrétisation et le risque d’alerte avec le modèle binomial.
+
+Pour les pelotes p. 408–409, dix longueurs identiques sont examinées chaque jour. Les 296 défauts sur 21 jours donnent c̄ = 296 ÷ 21 ≈ 14,095 défauts par lot. Les limites de Poisson approchées c̄ ± 3√c̄ donnent 2,83 et 25,36. Les jours 2, 12 et 21 ont respectivement 2, 26 et 27 défauts. Recherche aussi l’origine de la valeur basse. On ignore comment les défauts sont répartis entre les pelotes. Le total ne suffit donc pas à établir combien dépassent le seuil individuel.
+
+**Au centre d’appels, 115 appels ont livré 26 erreurs et 9 appels non conformes à une exigence particulière. Que tracer quand le nombre écouté varie ?**
+
+<details><summary>Correction</summary>
+
+Pour toutes les erreurs, ū = 26 ÷ 115 ≈ 0,226 erreur par appel. Pour le critère binaire, p̄ = 9 ÷ 115 ≈ 7,83 %. Chaque équipe reçoit des limites selon son propre effectif. Un appel comportant trois erreurs peut compter trois fois au numérateur de u mais une seule fois dans p s’il enfreint le critère. La présence de quatre groupes au-dessus de 10 % dans les cinq derniers relevés mérite une revue métier même sans point hors limites.
+
+</details>
+
 #### Choisir la carte à partir du dénominateur
 
 Une commande non conforme est comptée une seule fois dans une carte p ou np, même avec trois erreurs. Une carte c ou u compte les trois erreurs. Choisis np pour le nombre d’unités non conformes à effectif fixe et p pour leur proportion. Choisis c pour un nombre d’événements à exposition fixe et u pour le taux par unité d’exposition.
@@ -4197,6 +4897,24 @@ p̄ = 14/200 = 0,07. La moyenne simple des pourcentages donnerait à tort 6 %. L
 </details>
 
 ## C06 · CUSUM, EWMA et choix d'une carte
+
+#### Choisir et paramétrer la carte avant de voir les signaux
+
+*CSSC · Green · CSSC ch. 24, p. 382–395 et 413–414 · Minitab, Data considerations for Xbar-R chart et Using tests for special causes in control charts*
+
+Pars de ce qu’une ligne représente. Si tu mesures en minutes une durée isolée par période, considère I-MR. Si tu prends plusieurs durées proches dans chaque période sous conditions comparables, suis la moyenne et la dispersion par X̄-R ou X̄-S. Pour un résultat binaire par ordre, suis la proportion p ou le nombre np à effectif fixe. Si un ordre peut produire plusieurs écarts, considère c à exposition constante ou u par unité d’exposition. Compter les appels en attente, comme dans le manuel, fournit des entiers. Avant de les traiter comme des mesures continues, examine leur distribution et leur dépendance temporelle.
+
+Dans l’interface Minitab du manuel, ouvre Stat, Control Charts, puis Variables for Subgroups pour Xbar-R ou Xbar-S, Variables for Individuals pour I-MR, ou Attribute Charts pour p. Pour les mesures en colonne, sélectionne les valeurs dans leur ordre d’acquisition et indique la taille ou l’identifiant du sous-groupe. Pour p, saisis les effectifs non conformes et le nombre examiné à chaque date. Avant de valider, vérifie les lignes manquantes, l’unité et les changements de régime. Les libellés de menus peuvent varier selon la version.
+
+Dans Options puis Tests, le livre propose de tout activer pour l’exercice. En production, choisis et consigne les règles selon le risque à détecter. Plus de règles peuvent entraîner davantage de fausses alertes. Archive les paramètres avec la période de référence. Identifie les causes spéciales documentées avant de figer les limites pour le suivi. L’absence de rouge sur dix points ne valide pas à elle seule une référence.
+
+**Un atelier prend huit mesures comparables par lot et s’inquiète aussi d’un faible déplacement persistant. Comment lever l’ambiguïté des pages 383–384 au seuil de huit ?**
+
+<details><summary>Correction</summary>
+
+Les inégalités strictes du texte laissent huit de côté. Minitab conseille X̄-R jusqu’à huit et X̄-S dès neuf. Ce choix dépend de la procédure utilisée. Après validation de la dispersion, envisage une EWMA qui conserve une mémoire décroissante ou une CUSUM qui accumule les écarts à une référence. Si les écarts entre lots dominent, examine séparément la variation dans chaque lot et celle des moyennes successives avec I-MR-R/S.
+
+</details>
 
 #### Lire les trois graphiques I-MR-R/S et distinguer EWMA
 
@@ -4293,6 +5011,78 @@ Avec une règle ≥ 5, le signal arriverait au quatrième point. Documenter la c
 </details>
 
 ## C07 · Plan de contrôle, audits, transfert et bénéfices
+
+#### Défendre une conclusion quand les analyses divergent
+
+*CSSC · Green · CSSC ch. 25, p. 423 et 426–428 · B252 et B253*
+
+Un Pareto des retours en atelier classe les motifs recensés. Pour un exemple fictif de 200 défauts, les trois premiers motifs regroupent 80, 50 et 35 occurrences. Le cumul vaut (80 + 50 + 35) ÷ 200 = 82,5 %. Le graphique oriente l’enquête. Il ne démontre ni les mécanismes causaux ni la gravité relative des effets. Si un motif rare a des conséquences importantes, explique pourquoi il fait aussi l’objet d’une décision.
+
+Pour éviter un message trompeur, inscris les effectifs et le critère de sélection sur le graphique. Identifie les catégories par texte et par contraste, même lorsque la couleur disparaît. Retire les animations qui ne servent pas à comprendre un enchaînement. Garde une deuxième figure seulement si elle répond à une autre question utile, comme l’évolution du taux rapporté au volume traité.
+
+Quand plusieurs tests divergent, reprends la question, l’unité analysée, l’indépendance, les exclusions et la distinction entre comparaison principale et explorations. Le vote majoritaire proposé p. 428 peut être trompeur. Trois analyses portant sur les mêmes données ne constituent pas trois réplications indépendantes. Rends accessibles les résultats contradictoires, fais vérifier le calcul et indique si une collecte complémentaire est nécessaire.
+
+**La direction voudrait retirer une semaine défavorable pour annoncer une amélioration avant la réunion. Comment réagir ?**
+
+<details><summary>Correction</summary>
+
+Retrouve les conditions d’exclusion fixées au départ. Si la semaine fait partie du fonctionnement visé, conserve-la. Si une panne de collecte est prouvée, documente son effet et présente une analyse de sensibilité. Signale la limite dans le courriel comme dans la réunion. La date de présentation ne justifie ni de modifier le critère ni d’interrompre la collecte à un résultat favorable.
+
+</details>
+
+#### Faire correspondre le graphique à la question statistique
+
+*CSSC · Green · CSSC ch. 25, p. 418–425 · NIST/SEMATECH §§1.3.3.7 et 1.3.5.3 · B250 et B251*
+
+Le cas p. 419 compare le débit horaire de deux processus. Les 23 observations de chaque groupe donnent des moyennes affichées de 4,00 et 6,35 dossiers par heure. Dans le sens nouveau moins ancien, la différence vaut environ +2,35. Un logiciel configuré dans le sens opposé rapporte un signe négatif. Vérifie l’ordre des colonnes et le sens de l’hypothèse avant d’interpréter le signe.
+
+Avec les écarts types affichés de 2,76 et 3,11, l’erreur type de la différence pour deux groupes indépendants vaut √(2,76²/23 + 3,11²/23) ≈ 0,867 dossier par heure. Dans le sens ancien moins nouveau, t ≈ −2,35/0,867 ≈ −2,71. Pour une hypothèse unilatérale décidée avant observation, le calcul de Welch donne p ≈ 0,005. Les statistiques arrondies expliquent le léger décalage avec la sortie du manuel. Vérifie indépendance, valeurs atypiques, comparabilité des demandes et conditions de travail. Un test sur le débit seul ne mesure ni les reprises ni la cause du changement.
+
+Le trait central d’une boîte à moustaches usuelle indique la médiane. Le commentaire des pages 424–425 peut induire une confusion avec la moyenne. Pour une question sur les moyennes, indique leurs valeurs et l’incertitude associée. La boîte complète ce message en montrant la dispersion. Sur une diapositive, précise en titre la question, puis l’unité, le périmètre, la période et le sens avant/après. Fais relire le visuel sans explication orale et vérifie que les libellés restent lisibles sur petit écran.
+
+**Le gain minimal utile est de 2 dossiers par heure. Le résultat p ≈ 0,005 prouve-t-il que ce seuil est dépassé ?**
+
+<details><summary>Correction</summary>
+
+Le test présenté compare l’écart à zéro. La borne inférieure unilatérale à 95 % du gain, obtenue en changeant le signe de la borne affichée p. 419, vaut environ 0,889. Elle est inférieure à 2. Le gain estimé dépasse le seuil, mais le doute subsiste. Présente cette limite avec le résultat et définis la suite de l’essai.
+
+</details>
+
+#### Préparer une revue qui débouche sur une décision
+
+*CSSC · Green · CSSC ch. 25, p. 415–421 · B246 à B249*
+
+Un comité doit décider s’il étend la saisie mobile des ordres de travail à un autre site. Commence par annoncer les options, la décision attendue et l’échéance. Relis le problème formulé en Define. Si l’objectif était de réduire les dossiers incomplets, la vitesse de saisie est une information complémentaire. Elle ne suffit pas à démontrer le gain recherché.
+
+Deux équipes traitent respectivement 100 et 250 demandes. Douze puis quinze dossiers sont incomplets. Le nombre augmente de trois mais la proportion passe de 12/100 = 12 % à 15/250 = 6 %. L’écart est de six points, soit une baisse relative de (12 − 6)/12 = 50 %. Donne aussi la période, la définition d’incomplet et les règles de sélection. Si le nouveau site traite des demandes plus simples, l’écart brut ne permet pas de prédire l’effet du déploiement. Compare les mêmes familles et chiffre l’incertitude avant un engagement coûteux.
+
+Pour la direction, relie l’effet aux ressources nécessaires, aux risques et à la condition d’arrêt. Pour l’équipe de terrain, montre sur un cas quelle étape change, comment corriger une erreur et qui contacter. La finance distingue le temps libéré d’une dépense réellement évitée. La conformité demande quelles preuves restent disponibles. Les utilisateurs peuvent confirmer si la baisse des reprises se traduit par une réponse plus exploitable. Conserve les mêmes chiffres et limite les informations sensibles aux personnes habilitées.
+
+**Le sponsor dispose de deux minutes et l’analyste souhaite présenter chaque résultat. Que garder ?**
+
+<details><summary>Correction</summary>
+
+Commence par la demande de pilote sur un deuxième site. Montre les deux taux avec leurs effectifs, le risque de différence de clientèle et la mesure de contrôle prévue. Garde le protocole et les analyses détaillées en annexe. Toute limite susceptible de modifier la décision figure dès la présentation principale.
+
+</details>
+
+#### Green · Écrire et faire essayer le plan de contrôle
+
+*CSSC · Green · CSSC v2, ch. 17, p. 225–227 et 231*
+
+Le propriétaire de la préparation des pièces signe un plan identifié et daté. Inscris service, processus, rédacteur, version, responsable des mises à jour et lien vers la procédure applicable. À chaque étape sensible, liste le critère critique pour le client (CTQ), l’unité, le domaine acceptable, le moyen de mesure, les occasions contrôlées, le responsable, la fréquence et le lieu d’enregistrement.
+
+Dans un magasin fictif, prévois un rapprochement entre référence commandée et référence scannée pour chaque ligne avant remise. Conserve dans le journal l’identifiant, l’heure, l’écart et la décision. Le magasinier isole une ligne en écart et fait rectifier la préparation. Un défaut de table de correspondance sort de sa délégation. Il signale les lignes concernées au responsable des données, qui identifie la période exposée. La remise reprend selon la décision autorisée après vérification sur un cas correct et un cas erroné. Une sonde automatisée exige aussi un contrôle de disponibilité. Un journal vide peut signaler une panne.
+
+À la revue finale, demande au propriétaire d’exécuter le scénario sans assistance. Compare performance, stabilité et aptitude au besoin. Rapproche le résultat des gains annoncés, documente les écarts, les accès et les responsabilités de suivi, puis informe le sponsor des risques résiduels. La rétrospective donne la parole aux équipes de jour et de nuit. Reconnais les contributions, conserve ce qu’il faut répéter ou éviter et enregistre les propositions futures avant de les sélectionner.
+
+**Le tableau de bord est vert depuis un mois, mais le registre des scans est vide depuis mardi. Quelle preuve exiger avant clôture ?**
+
+<details><summary>Correction</summary>
+
+Réconcilie les remises et les scans attendus par jour. Détermine le début de la perte de données et vérifie les opérations exposées. Fais tester au responsable la détection d’une interruption et la reprise de la consigne. La période sans données ne constitue pas un mois de conformité.
+
+</details>
 
 #### Quand plusieurs analyses racontent des histoires différentes
 
@@ -4411,6 +5201,22 @@ Il reste 192 dossiers distincts dont 180 évaluables. Taux observé parmi les da
 </details>
 
 ## C09 · Lean controls : Andon, Jidoka, Kanban et 5S durable
+
+#### Green · Transformer un repère visuel en décision
+
+*CSSC · Green · CSSC v2, ch. 17, p. 227*
+
+Pars du geste réel. Dans une zone de préparation, un emplacement marqué montre où ranger la pièce, une fiche illustrée montre son orientation et un signal Andon signale la difficulté qui exige du renfort. Le tableau d’audit récapitule la fréquence des écarts. Chacun a sa fonction. Un afficheur mensuel ne remplace pas un signal destiné à empêcher la prochaine remise erronée.
+
+Associe texte, symbole et couleur pour distinguer « en attente de vérification », « accepté » et « écart à traiter ». Affiche la référence à la procédure et sa version. Prévois le destinataire, le délai de réponse, le relais en cas d’absence, les opérations autorisées dans l’intervalle et la condition de retour à la normale. Observe un nouvel utilisateur dans un essai à blanc avant d’adopter la consigne.
+
+**Un voyant s’éteint dès que le responsable accuse réception. Quel risque subsiste ?**
+
+<details><summary>Correction</summary>
+
+Les collègues peuvent confondre prise en charge et résolution. Conserve un état visible « en traitement » jusqu’au contrôle de la correction et à la décision de reprise. Mesure séparément le délai de réponse et le délai de résolution.
+
+</details>
 
 #### Relier le signal visuel à une action mesurable
 
@@ -4999,15 +5805,15 @@ Portfolio : charte, SIPOC, données synthétiques ou autorisées, mesure, analys
 - CSSC · Ch. 13 · p. 166 · G · Charte et limites → D06, D07
 - CSSC · Ch. 14 · p. 178 · G · Mesure, analyse des risques et référence → M01, M05, M07, M09, M02, M08, M11
 - CSSC · Ch. 15 · p. 200 · G · Vérification causale → M06, A10, A01
-- CSSC · Ch. 16 · p. 215 · G · Choix et essai → I01, I07, C07
-- CSSC · Ch. 17 · p. 224 · G · Transfert et pilotage → C01, C02, C07
+- CSSC · Ch. 16 · p. 215 · G · Choix et essai → I01, I07, C07, D09
+- CSSC · Ch. 17 · p. 224 · G · Transfert et pilotage → C01, C02, C07, M07, C09, M10
 - CSSC · Ch. 18 · p. 232 · G · Graphiques et tableur → M02, C04
-- CSSC · Ch. 19 · p. 260 · G · Normale et ajustement → M04, A13
+- CSSC · Ch. 19 · p. 260 · G · Normale et ajustement → M04, A13, M02
 - CSSC · Ch. 20 · p. 289 · G · Corrélation et prédiction → A09, I04
 - CSSC · Ch. 21 · p. 312 · G · Autres lois → M04, M14, M15
 - CSSC · Ch. 22 · p. 343 · G · Inférence → A03, A04, A05, A06, A07, A08
 - CSSC · Ch. 23 · p. 364 · G · Dimensionnement → M05, A03, A06
-- CSSC · Ch. 24 · p. 382 · G · Cartes et signaux → C03, C04, C05, C06
+- CSSC · Ch. 24 · p. 382 · G · Cartes et signaux → C03, C04, C05, C06, C02
 - CSSC · Ch. 25 · p. 415 · G · Communication des résultats → C07, I09
 
 
