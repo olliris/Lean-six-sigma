@@ -124,7 +124,7 @@ function reader(id){
  const paired=french?[]:m.lessons.filter(t=>t.topic===l.topic&&t.id!==l.id);
  const related=paired.length?'<h3>Same topic</h3>'+outline(paired):'';
  const optional=(title,body)=>body?`<details class="opt"><summary>${title}<span class="tag optional">${tr('Optional','Facultatif')}</span></summary>${body}</details>`:'';
- const fg=(window.LSS_FIGURES||{})[l.id],figure=fg?`<figure class="figure">${K('Chart','Schéma')}<b>${safe(fg.title)}</b>${fg.svg}<figcaption>${safe(fg.caption)}</figcaption></figure>`:'';
+ const fg=(window.LSS_FIGURES||{})[l.id],figure=fg?`<figure class="figure">${K('Chart','Schéma')}<b>${safe(fg.title)}</b><div class="figscroll" tabindex="0" aria-label="${safe(fg.title)}">${fg.svg}</div><figcaption>${safe(fg.caption)}</figcaption></figure>`:'';
  const sections=[
  [tr('Understand','Comprendre'),goal+lessonReadings(l)+(french?l.theory:[l.theory]).map(para).join('')+figure+interactive(l)+optional(tr('Going further','Approfondissement')+' · '+(l.master||[]).length,deep)+optional(tr('Book studies','Études du manuel et lecture critique')+' · '+(l.book||[]).length,bookNotes(l))],
  [tr('Worked example','Exemple commenté'),`<div class="worked">${K('Case',tr('Professional example','Exemple professionnel'))}${para(l.example)}</div>`+(french?'':`<h3>Exam trap</h3>${para(l.trap)}`+seminar(l))],

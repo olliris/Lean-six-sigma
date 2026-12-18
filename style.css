@@ -101,7 +101,8 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-
 #nav svg,.tabbar svg{flex:none}
 .sidehead{padding:0 12px 6px;font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-2)}
 .sidelink{justify-content:space-between;min-height:40px;font-size:14px;color:var(--ink)}
-.sidelink span{color:var(--ink-2);font-variant-numeric:tabular-nums;font-weight:500}
+.sidelink em{font-style:normal;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sidelink span{flex:none;color:var(--ink-2);font-variant-numeric:tabular-nums;font-weight:500}
 .sidefoot{margin-top:auto;display:flex;flex-direction:column;gap:8px}
 .themebtn{justify-content:flex-start;width:100%;min-height:42px;border-color:var(--line);font-size:14px;font-weight:550;color:var(--ink-2)}
 .content{flex:1;min-width:0;display:flex;flex-direction:column}
@@ -194,7 +195,8 @@ footer p{margin:4px 0 0}
 .res b{font-variant-numeric:tabular-nums}
 .res button{min-height:36px;padding:0 12px;font-size:13px}
 .phasebars{display:flex;flex-direction:column;gap:10px}
-.pbar{display:grid;grid-template-columns:minmax(90px,160px) minmax(0,1fr) 52px;align-items:center;gap:12px;font-size:14px}
+.pbar>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pbar{display:grid;grid-template-columns:minmax(90px,220px) minmax(0,1fr) 52px;align-items:center;gap:12px;font-size:14px}
 .pbar .bar{margin:0}
 .pbar b{text-align:right;font-variant-numeric:tabular-nums}
 .timeline{list-style:none;margin:0;padding:0}
@@ -300,7 +302,9 @@ footer p{margin:4px 0 0}
 .readlinks .outline span{min-width:20px}
 .figure{margin:8px 0 24px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .figure .k{color:var(--ink-2)}
-.figure>svg{display:block;width:100%;height:auto;margin:6px 0 4px}
+.figscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 4px}
+.figscroll>svg{display:block;width:100%;height:auto}
+@media (max-width:600px){.figscroll>svg{min-width:560px}.figscroll::after{content:"";display:block}.figure figcaption::before{content:"↔  ";color:var(--accent)}}
 .figure>b{display:block;font-size:16px;margin-top:2px}
 .figure figcaption{font-size:14px;line-height:1.5;color:var(--ink-2)}
 .studyfig{width:100%;max-width:520px;height:auto;color:var(--accent);font-size:13px}
@@ -355,6 +359,32 @@ figcaption{font-size:14px;color:var(--ink-2)}
 .vz-band1{fill:var(--accent);opacity:.32}
 .vz-band2{fill:var(--accent);opacity:.18}
 .vz-band3{fill:var(--accent);opacity:.09}
+
+.vz-head{fill:var(--ink)}
+.vz-band2b{fill:var(--accent);opacity:.5}
+.vz-on{fill:var(--on-accent);font-family:var(--font-ui)}
+/* Exam trap block */
+.trapbox{background:var(--warn-soft);border:1px solid var(--warn-line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.trapbox .k{color:var(--warn-ink)}
+.trapbox p:last-child{margin-bottom:0}
+.seminar{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.seminar .k{color:var(--accent-ink)}
+.seminar>small{display:block;margin-top:10px}
+/* Legacy module page and stats (IAM) */
+.stat>small:first-child{display:block;font-size:13px;color:var(--ink-2);font-weight:550}
+.stat>b{display:block;font-size:28px;line-height:1.2;margin:4px 0 2px;font-weight:700;letter-spacing:-.02em}
+.module-title{font-size:17px;font-weight:650;margin:2px 0 6px}
+details.lesson{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:2px 16px;margin:10px 0}
+details.lesson[open]{padding-bottom:14px}
+details.lesson>summary{font-size:15px}
+.note{background:var(--surface-2);border-radius:var(--r);padding:14px 16px;margin:12px 0}
+.results-list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.results-list button{justify-content:flex-start;text-align:left;font-weight:500}
+.result-good{color:var(--good)}.result-bad{color:var(--bad)}
+.footer{margin-top:20px;font-size:13px;color:var(--ink-2)}
+.flash>div{display:flex;flex-direction:column;gap:10px;align-items:center}
+.flash b{font-family:var(--font-read);font-size:clamp(20px,3vw,26px);font-weight:600;line-height:1.45}
+.panel.flash{cursor:pointer}
 
 /* Questions */
 .qhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
