@@ -443,3 +443,69 @@ for item in qs:
   assert len(set(item['reasons']))==4,item['id']
   assert item['reasons'][item['answer']]==item['explanation'],item['id']
 
+
+def _pending_d_checks():
+    from math import isclose
+    assert round(60/9,2)==6.67 and round(60/7,2)==8.57 and 100-80==20
+    assert round((6+4)/(90+6+20+4)*100,2)==8.33
+    assert 5*9+3==48 and 5*3+3*9==42 and 5*10==50 and 5*12==60
+    assert 12/(100*4)==0.03 and 60*2+30*8+10*50==860 and 30*8+10*50==740
+    assert 140*60/420==20 and round(60/3.5,2)==17.14
+    assert (72+68-(80-4))/80==.8 and isclose((72/80)*(68/80),.765)
+    assert (100-1)/100==.99 and 0/1==0
+_pending_d_checks()
+print('Define · D02 to D15 reviewed question calculations OK')
+
+
+def _pending_m_checks():
+    from math import isclose,exp,sqrt,comb,perm
+    assert (10*10+90*20)/100==19 and (4*10+200)/5==48
+    assert isclose(3*.8,2.4) and comb(10,3)==120 and 1.6/.8==2
+    assert sum(x<18 for x in (11,12,12,18,21,29))/6==.5
+    assert sum(x-5 for x in (2,4,4,6,9))==0 and sum((x-5)**2 for x in (2,4,4,6,9))==28
+    assert 10*.1*.9==.9 and round(100*(100*.2)/(900*.04+100*.2),2)==35.71
+    assert 8*3+2*9==42 and 8*9+2*1==74
+    assert ((95-90)-(11-10))/(90-10)==.05
+    assert round(600*sqrt(5)/30,1)==44.7 and round(100*sqrt(5/21),1)==48.8
+    assert round(10/12,2)==.83 and round((1-.05**.001)*100,3)==.299
+    assert perm(8,3)==336 and comb(8,3)==56
+    assert round(20/(6*sqrt(3**2+4**2)),2)==.67 and round(20/18,2)==1.11
+    assert round(100*exp(-.002*100),2)==81.87 and round(100*.9**3*.1,2)==7.29
+    assert isclose((45/50-.6)/.4,.75)
+_pending_m_checks()
+print('Measure · M01 to M15 reviewed question calculations OK')
+
+
+def _analyze_audit():
+    from math import isclose, sqrt
+    assert (21-1)==20 and 12/sqrt(144)==1 and 3/(8/4)==1.5
+    assert round(4800/(48+36),1)==57.1 and (100-12+100-24)/2==82
+    assert round(100*((9/10+80/100)-(85/100+7/10))/2,1)==7.5
+    assert round(100*(89-92)/110,2)==-2.73 and 5/20==.25
+    assert isclose(.1+.2,.30) and isclose(.1+.2-.1*.2,.28)
+    assert round(sqrt(4**2/16+10**2/25),2)==2.24
+    assert sum([1,4,5])-3*4/2==4 and 2/128==.015625
+    assert round((.13-.1)/sqrt(.13*.87/400),2)==1.78 and isclose((52/400-.1)/sqrt(.1*.9/400),2)
+    assert (48/3)/(64/16)==4
+    assert round(12/(6*7)*sum(x*x/2 for x in (3,7,11))-3*7,2)==4.57
+    assert 12/(4*3*4)*sum(x*x for x in (4,8,12))-3*4*4==8
+    assert sum(i for i,x in enumerate(sorted([8,-1,-5,3],key=abs),1) if x>0)==6
+    assert sum((x-y)**2/y for x,y in [(15,10),(35,40),(5,10),(45,40)])==6.25
+_analyze_audit()
+
+
+def _phase_ic_review():
+ from math import sqrt,ceil,isclose
+ from statistics import correlation
+ assert round((18-6)*100/18,1)==66.7 and isclose(.8*(4-3)+.2*(2-5),.2)
+ assert ceil(36*15/60*1.2/5)==3 and 336/420==.8
+ assert isclose(correlation([1,2,3],[2,4,3]),.5)
+ assert (10-14-12+24)/4==2 and (14-20)-(18-18)==-6
+ assert round(1-(1-.0027)**370,2)==.63 and 8.4<4*2.114<8.6
+ assert round(3*sqrt(.07*.93/150),4)==.0625 and round(3*sqrt(.07*.93/50),4)==.1082
+ assert max(0,2+7-10-.5)==0 and 18*(1500-500)-12000==6000
+ assert 12/(200-8)==.0625 and 3-1==2 and 20-1==19
+ assert 32+2*sqrt(3**2+4**2)==42 and (1+.5*10)**2==36
+ assert 16*(.5**2+.25**2)==5
+_phase_ic_review()
+
