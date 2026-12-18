@@ -21,6 +21,7 @@ let backup;
 function boot(){
  const ctx=vm.createContext({document:{getElementById:get,addEventListener(){},createElement(){return {click(){}}}},
  window:{scrollTo(){},addEventListener(){}},localStorage:{getItem:k=>mem[k],setItem:(k,v)=>mem[k]=v},clearInterval(){},setInterval(){},setTimeout(){},confirm(){return true},alert(m){throw Error(m)},Blob,URL:{createObjectURL(b){backup=b;return 'blob:test'}},console,assert});
+ if(lean&&fs.existsSync('figures.js'))vm.runInContext(read('figures.js'),ctx);
  vm.runInContext(src,ctx);
  return s=>lean?ctx.evaluate(s):vm.runInContext(s,ctx)
 }
@@ -32,6 +33,17 @@ function boot(){
   assert.equal((paths.match(/data-learn="lesson"/g)||[]).length,lean?(level==='Y'?149:253):(level==='certificate'?27:58));
   for(const m of paths.matchAll(/data-value="([^"]+)"/g))assert(ev('currentList().some(l=>l.id==='+JSON.stringify(m[1])+')'));
   ev('currentList().forEach(l=>{reader(l.id);assert(root.innerHTML.includes("step-3"));assert.equal(resumeId(currentList()),l.id);for(let t of l.master||[])assert(root.innerHTML.includes(safe(t.title)))})');
+ }
+ if(lean){
+  // Redesign: figures, learning log, weak points, retry of wrong answers.
+  const figs=ev('Object.keys(window.LSS_FIGURES||{})');
+  assert(figs.length>=8);
+  for(const f of figs){ev('setLevel("G");reader("'+f+'")');assert(ev('root.innerHTML.includes(\'class="figure"\')'),f)}
+  assert(ev('S.log.length>0&&S.log[0].label.includes("Leçon ouverte")'));
+  ev('home()');assert(ev('root.innerHTML.includes("Points faibles")&&root.innerHTML.includes("Réussite par phase")'));
+  ev('startPractice("","all","","all","D01");for(const id of S.session.ids)answer(S.session.order[id].find(o=>o!==byId[id].answer));finish(false)');
+  ev('root.events.click.at(-1)({target:{closest(){return {dataset:{action:"retrywrong",id:""}}}}})');
+  assert(ev('S.session&&!S.session.exam&&S.session.ids.length>0'));ev('S.session=null;S.answers={};S.log=[];save()');
  }
  assert.equal(d.reading.length,lean?25:40);
  assert(d.reading.every(r=>r.ids.every(id=>ls.some(l=>l.id===id))));

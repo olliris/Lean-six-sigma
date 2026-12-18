@@ -1,5 +1,12 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+
+## 4.0 · 18 décembre 2026 · Refonte de l'interface (branche `redesign`)
+
+Nouvelle interface « Study Lab » partagée avec l'app IAM : barre latérale sur ordinateur, barre d'onglets et menu « Plus » sur iPhone, mode clair et sombre, recherche globale (leçons, notes et glossaire). Le tableau de bord affiche la reprise exacte, la progression, les points faibles, les derniers examens, la réussite par phase et l'historique d'apprentissage. Les leçons sont découpées en blocs (objectif, exemple professionnel, exercice à correction masquée, consolidation) avec un sommaire et des boutons précédent et suivant. Les approfondissements et les études du manuel sont repliés et marqués « Facultatif ». Huit schémas exacts, générés par figures_build.py à partir des exemples des leçons : DMAIC, SIPOC et ligne de temps, Pareto, Ishikawa, loi normale, capabilité, carte I et régression. Les examens gardent le chronomètre, la marque « à revoir » et l'absence de correction avant soumission. Après chaque session, un bouton permet de refaire uniquement les erreurs.
+
+Aucune donnée pédagogique n'a été modifiée : course.json et le JSON embarqué sont identiques, et les identifiants de leçons et de questions sont conservés. La clé de stockage `lss-study-lab-v1` est inchangée. Un champ facultatif `log` (historique) y a été ajouté, et le thème est enregistré séparément sous `study-lab-theme`. Contrôles réussis : node qa.cjs, avec en plus les schémas, l'historique et la reprise des erreurs ; audit_check.py ; check_math.py ; comparaison du texte rendu avant et après pour les 62 leçons, les 9 pages et les 514 questions ; rendu Chrome à 320, 375, 768 et 1280 px sans défilement horizontal ; cibles tactiles d'au moins 44 px et contrastes AA en clair et en sombre. Aucun essai sur un iPhone réel.
+
 ## 3.5 · 18 décembre 2026 · [Ouvrir la formation](https://olliris.github.io/Lean-six-sigma/)
 
 | Programme CSSC | Objectifs revus | Reste |
