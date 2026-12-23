@@ -1,5 +1,9 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## Parcours guidé et ressources universitaires · 23 décembre 2026
+
+La branche publiée `redesign` intègre le parcours de 68 unités (6 remises à niveau et 62 leçons existantes), en 9 paliers, et les 12 compléments MIT/NPTEL/NIST. L’interface de tableau de bord, les figures, les 514 QCM, les notes et les résultats antérieurs restent accessibles. Le parcours guidé est accessible depuis l’accueil et la navigation mobile. Son suivi est distinct du cours complet DMAIC, avec validation pédagogique à 80 % des dernières réponses correctes et toutes les questions traitées. Le contenu original du cours et ses identifiants sont inchangés.
+
 
 ## 4.0 · 18 décembre 2026 · Refonte de l'interface (branche `redesign`)
 
