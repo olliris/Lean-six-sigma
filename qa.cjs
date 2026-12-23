@@ -27,6 +27,9 @@ function boot(){
 }
 (async()=>{
  let ev=boot();
+ if(lean){
+  ev('assert.equal(guidedUnits.length,68);assert.equal(new Set(guidedUnits.map(u=>u.id)).size,68);assert(D.lessons.every(l=>guidedById[l.id]));assert.equal(resourceItems.length,12);show("Guided");guidedRender("F01",0);guidedRender("F01",2);guidedAction("guided-answer","F01:0");assert(!guidedDone("F01"));guidedAction("guided-answer","F01:1");guidedAction("guided-done","F01");assert(guidedDone("F01"));assert.equal(guidedNext().id,"F02");for(const l of D.lessons){reader(l.id);assert(root.innerHTML.includes("Revenir au parcours guidé"));guidedPages(l.id).forEach((p,i)=>guidedRender(l.id,i))}show("Resources");assert(root.innerHTML.includes("NIST"));guidedAction("guided-quiz","D01");assert.equal(S.session.ids.length,21);S.session=null;S.guided={};save();show("Home")');
+ }
  for(const level of lean?["Y","G"]:["certificate","diploma"]){
   ev('setLevel("'+level+'");catalog();findStudy("a");dashboard();home();assert(root.innerHTML.includes("launch"))');
   const paths=ev('outcomeIndex()');
