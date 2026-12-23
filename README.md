@@ -1,5 +1,10 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## Vidéos universitaires et compléments NIST · 23 décembre 2026
+
+Le menu « Vidéos & statistiques » propose 12 compléments en quatre étapes (découvrir, comprendre, appliquer, maîtriser), avec exercices corrigés et accès depuis les leçons associées. Trois vidéos MIT OCW peuvent être chargées dans la page à la demande ; les ressources NPTEL renvoient à leur lecteur officiel (l'intégration directe n'a pas été vérifiée). Les références de sections NIST/SEMATECH et les exemples originaux sont dans `app.js`, sous `EDU_RESOURCES`. Le suivi des compléments est local et distinct de la maîtrise des cours. Aucun objectif CSSC, identifiant de question ou score n'a été changé. Les tests de non-régression Node (62 leçons, 514 QCM) et le test de la nouvelle navigation et du suivi en DOM simulé ont réussi. Les lecteurs externes n'ont pas été testés sur iOS ; ce lot ne constitue pas une relecture exhaustive du NIST ou de toutes les vidéos.
+
+
 ## 3.5 · 18 décembre 2026 · [Ouvrir la formation](https://olliris.github.io/Lean-six-sigma/)
 
 | Programme CSSC | Objectifs revus | Reste |
