@@ -44,3 +44,11 @@ Voir `MATHS_AUDIO_COVERAGE.csv` pour distinguer précisément la couverture écr
 Les 8 micro-leçons de F01–F02 ont désormais un approfondissement dédié ; 17 restent à couvrir précisément en F03–F06. Les synthèses précédentes sont conservées et positionnées après les approfondissements de F01 et F02. Chaque épisode a un titre explicite dans le catalogue. Les scripts originaux fournis sont conservés comme référence, l’écoute de vérification des mots et de la voix n’a pas pu être effectuée.
 
 Contrôles du lot : 101 calculs contrôlés (dont 33 nouveaux), 13 fichiers audio et durées, 62 leçons et 514 QCM conservés ; tests multimodaux et tests de maîtrise simulés réussis. Le navigateur Chromium local reste indisponible.
+
+### Compléments F03 et F04
+- Lire les tableaux et graphiques sans se tromper (5 min 55 s) — 14 chapitres, étapes 1, 2, 3 de F03 ; MP3 décodé, niveaux et silences contrôlés.
+- Moyenne, médiane, mode et dispersion (6 min 49 s) — 16 chapitres, étapes 1, 2, 3, 4 de F04 ; MP3 décodé, niveaux et silences contrôlés.
+
+15 micro-leçons sur 25 sont couvertes par un approfondissement. Les 10 dernières concernent les symboles, la variance, les probabilités et l’inférence. Exemples vérifiés, dont le paradoxe de Simpson (changement de mélange des groupes) ; contrôle auditif non confirmé.
+
+Contrôles du lot F03–F04 : 136 calculs sélectionnés réussis (+35), 15 fichiers audio et durées vérifiés, tests de régression et de navigation simulée réussis. La mise en ligne de F01–F02 (13 épisodes) a été vérifiée sur Pages : les trois nouveaux MP3 ont été chargés par le navigateur sans erreur.

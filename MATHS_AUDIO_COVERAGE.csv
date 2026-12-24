@@ -7,13 +7,13 @@ F01,5,Pourcentages et proportionnalité,publié,F01-proportion,publié,283.248,"
 F02,1,Comparer en unités et en pourcentage,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
 F02,2,Points de pourcentage et variations successives,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
 F02,3,Comparer des volumes et des définitions,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
-F03,1,"Lire un tableau : titres, unités et dénominateurs",publié,,à produire,,
-F03,2,"Lire les graphiques : barres, courbes, histogrammes",publié,,à produire,,
-F03,3,Taux global : pourquoi pondérer ?,publié,,à produire,,
-F04,1,Moyenne arithmétique : partager le total,publié,,à produire,,
-F04,2,Médiane et mode : deux autres façons de résumer,publié,,à produire,,
-F04,3,"Dispersion, étendue et quartiles",publié,,à produire,,
-F04,4,Lire et interpréter les écarts signés,publié,,à produire,,
+F03,1,"Lire un tableau : titres, unités et dénominateurs",publié,F03-tableaux-graphiques,publié,355.152,"QC technique, écoute non confirmée"
+F03,2,"Lire les graphiques : barres, courbes, histogrammes",publié,F03-tableaux-graphiques,publié,355.152,"QC technique, écoute non confirmée"
+F03,3,Taux global : pourquoi pondérer ?,publié,F03-tableaux-graphiques,publié,355.152,"QC technique, écoute non confirmée"
+F04,1,Moyenne arithmétique : partager le total,publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
+F04,2,Médiane et mode : deux autres façons de résumer,publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
+F04,3,"Dispersion, étendue et quartiles",publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
+F04,4,Lire et interpréter les écarts signés,publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
 F05,1,"Puissances, racines et parenthèses",publié,,à produire,,
 F05,2,Équations : garder la balance équilibrée,publié,,à produire,,
 F05,3,Variance de population : construire le calcul,publié,,à produire,,

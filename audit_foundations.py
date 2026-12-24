@@ -50,6 +50,29 @@ cases += [
 ('audio exercise points',9-12,-3),('audio exercise relative',F(9-12,12)*100,-25),
 ('audio exercise volume',200*F(9,100),18)
 ]
+# F03/F04 supplemental podcast examples.
+cases += [
+('audio F03 Monday',F(3,30)*100,10),('audio F03 Tuesday',F(4,80)*100,5),
+('audio F03 Wednesday',F(2,40)*100,5),('audio F03 total',30+80+40,150),
+('audio F03 global',F(3+4+2,150)*100,6),
+('audio F03 histogram', [sum(a<=x<b for x in [1,2,3,5,6,7,9,10]) for a,b in [(0,4),(4,8),(8,12)]],[3,3,2]),
+('audio F03 boundary',4 in range(4,8),True),('audio F03 weighted', round(100*7/110,2),6.36),
+('audio F03 simple average',F(10+5,2),F(15,2)),
+('audio Simpson simple before',F(9,90)*100,10),('audio Simpson complex before',F(4,10)*100,40),
+('audio Simpson global before',F(9+4,100)*100,13),('audio Simpson simple after',F(0,10)*100,0),
+('audio Simpson complex after',F(27,90)*100,30),('audio Simpson global after',F(27,100)*100,27),
+('audio F03 exercise global',F(2+3,10+90)*100,5),
+('audio F04 mean',mean([4,6,8]),6),('audio F04 mean not observed',mean([2,4,4,10]),5),
+('audio F04 outlier',mean([2,4,4,50]),15),('audio F04 median odd',median([3,9,1]),3),
+('audio F04 median even',median([9,2,5,4]),4.5),('audio F04 mode',multimode([2,4,4,50]),[4]),
+('audio F04 mean A',mean([4,5,6]),5),('audio F04 mean B',mean([1,5,9]),5),
+('audio F04 range A',6-4,2),('audio F04 range B',9-1,8),
+('audio F04 Q1',median([1,2,3,4]),2.5),('audio F04 Q3',median([5,6,7,30]),6.5),
+('audio F04 IQR',6.5-2.5,4),('audio F04 full range',30-1,29),
+('audio F04 signed sum',sum(x-mean([2,4,6]) for x in [2,4,6]),0),
+('audio F04 exercise median',median([3,4,4,8,12]),4),('audio F04 exercise mode',multimode([3,4,4,8,12]),[4]),
+('audio F04 exercise range',12-3,9),('audio F04 exercise mean',mean([3,4,4,8,12]),6.2)
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)
