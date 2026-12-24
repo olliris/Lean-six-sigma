@@ -97,6 +97,19 @@ cases += [
 ('F06 audio normal two sd',(20-4,20+4),(16,24)),('F06 audio uniform 5-10',F(10-5,20),F(1,4)),('F06 audio one head',F(2,4),F(1,2)),
 ('F06 audio sample p',F(2,20),F(1,10)),('F06 audio sample smaller',F(1,20),F(5,100)),('F06 audio sample larger',F(3,20),F(15,100)),('F06 audio sampling exercise',F(12,80),F(15,100))
 ]
+# Supplementary F06 confidence intervals and hypothesis tests.
+cases += [
+('F06 audio standard error sixteen',4/sqrt(16),1),('F06 audio margin sixteen',1.96*4/sqrt(16),1.96),
+('F06 audio CI low sixteen',20-1.96,18.04),('F06 audio CI high sixteen',20+1.96,21.96),
+('F06 audio standard error sixty-four',4/sqrt(64),.5),('F06 audio margin sixty-four',1.96*4/sqrt(64),.98),
+('F06 audio CI low sixty-four',20-.98,19.02),('F06 audio CI high sixty-four',20+.98,20.98),
+('F06 audio IC exercise error',2/sqrt(4),1),('F06 audio IC exercise margin',1.96*2/sqrt(4),1.96),
+('F06 audio IC exercise low',10-1.96,8.04),('F06 audio IC exercise high',10+1.96,11.96),
+('F06 audio four heads',F(1,2)**4,F(1,16)),('F06 audio four decision',F(1,16)<=F(5,100),False),
+('F06 audio five heads',F(1,2)**5,F(1,32)),('F06 audio five decision',F(1,32)<=F(5,100),True),
+('F06 audio five bilateral',2*F(1,32),F(1,16)),('F06 audio six heads',F(1,2)**6,F(1,64)),('F06 audio six decision',F(1,64)<=F(5,100),True),
+('F06 audio six rounded percent',round(100/64,2),1.56),('F06 audio p12 decision',F(12,100)<=F(5,100),False)
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)

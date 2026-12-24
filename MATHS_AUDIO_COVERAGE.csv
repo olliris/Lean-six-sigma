@@ -22,5 +22,5 @@ F06,1,"Probabilité, fréquence et événement",publié,F06-probabilites,publié
 F06,2,Probabilités conditionnelles et arbre,publié,F06-probabilites,publié,419.04,"QC technique, écoute non confirmée"
 F06,3,Distributions discrètes et continues,publié,F06-distributions-echantillons,publié,440.04,"QC technique, écoute non confirmée"
 F06,4,Échantillonnage et biais,publié,F06-distributions-echantillons,publié,440.04,"QC technique, écoute non confirmée"
-F06,5,Intervalles de confiance : de l’estimation à l’incertitude,publié,,à produire,,
-F06,6,Tests d’hypothèses : décider sans surinterpréter,publié,,à produire,,
+F06,5,Intervalles de confiance : de l’estimation à l’incertitude,publié,F06-intervalles-confiance,publié,376.032,"QC technique, écoute non confirmée"
+F06,6,Tests d’hypothèses : décider sans surinterpréter,publié,F06-tests-hypotheses,publié,437.04,"QC technique, écoute non confirmée"

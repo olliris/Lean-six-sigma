@@ -66,3 +66,10 @@ Contrôles du lot F03–F04 : 136 calculs sélectionnés réussis (+35), 15 fich
 - Distributions et échantillonnage : comprendre les données et le hasard (7 min 20 s) — 15 chapitres, micro-leçons 3, 4 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
 
 23/25 micro-leçons approfondies, 19 fichiers audio disponibles ; durée cumulée 111.2 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.
+
+
+### Compléments F06-intervalles-confiance, F06-tests-hypotheses
+- Intervalles de confiance : mesurer l'incertitude d'une moyenne (6 min 16 s) — 13 chapitres, micro-leçons 5 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+- Tests d'hypothèses : p-valeur, seuil et décision (7 min 17 s) — 14 chapitres, micro-leçons 6 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+
+25/25 micro-leçons approfondies, 21 fichiers audio disponibles ; durée cumulée 124.7 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.
