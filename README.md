@@ -1,5 +1,10 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## Formation multimodale · 24 décembre 2026 · premier lot
+
+Deux introductions audio pilotes sur F01 et F02, parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). Les contenus, QCM et sauvegardes antérieurs sont préservés. Les principales leçons audio restent à produire.
+
+
 ## Parcours guidé depuis zéro · 23 décembre 2026
 
 Le parcours principal est désormais ordonné selon neuf paliers de prérequis, indépendamment des cinq phases DMAIC : 6 nouvelles unités de calcul et raisonnement + les 62 leçons d'origine (68 unités). Les notions sont présentées progressivement : introduction en langage simple, théorie par petits écrans, exemple, exercice corrigé, approfondissements, puis QCM. Le seuil pédagogique de validation est de 80 % des dernières réponses correctes avec toutes les questions traitées, et une confirmation du travail personnel ; il ne s'agit pas d'un seuil de certification. La validation des six unités introductives utilise un QCM propre à chaque unité. Le parcours guidé donne accès à toutes les questions Yellow et Green ; la progression, les notes et les résultats antérieurs restent dans le même stockage, avec un champ indépendant `guided`. Les cours complets DMAIC, études, vidéos, ateliers, examens et données restent accessibles. Aucun identifiant du cours ou des questions n'a été changé. Le test Node couvre les 68 unités, les 62 leçons, les 514 QCM et les 2030 options. Le navigateur mobile réel n'a pas été vérifié (Chromium indisponible sur l'environnement local).

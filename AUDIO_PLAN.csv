@@ -1,0 +1,69 @@
+ordre,palier,unit_id,titre,intro_id,intro_statut,episode_principal_id,type,duree_cible_min,statut_principal,revision_id,statut_revision,evaluation
+1,Se lever · Les outils de base,F01,Compter et pourcentages,F01-intro,pilote publié — QC technique uniquement,F01-main,capsule maths,5–15,à produire,F01-revision,à produire,QCM de fondations existant et nouveaux exercices
+2,Se lever · Les outils de base,F02,Comparer les taux,F02-intro,pilote publié — QC technique uniquement,F02-main,capsule maths,5–15,à produire,F02-revision,à produire,QCM de fondations existant et nouveaux exercices
+3,Se lever · Les outils de base,F03,Tableaux et graphiques,F03-intro,à produire,F03-main,capsule maths,5–15,à produire,F03-revision,à produire,QCM de fondations existant et nouveaux exercices
+4,Se lever · Les outils de base,F04,Moyenne médiane dispersion,F04-intro,à produire,F04-main,capsule maths,5–15,à produire,F04-revision,à produire,QCM de fondations existant et nouveaux exercices
+5,Se lever · Les outils de base,F05,Symboles et calculs,F05-intro,à produire,F05-main,capsule maths,5–15,à produire,F05-revision,à produire,QCM de fondations existant et nouveaux exercices
+6,Se lever · Les outils de base,F06,Probabilité et échantillon,F06-intro,à produire,F06-main,capsule maths,5–15,à produire,F06-revision,à produire,QCM de fondations existant et nouveaux exercices
+7,Découvrir le métier Lean Six Sigma,D01,"Lean, Six Sigma et choix de méthode",D01-intro,à produire,D01-main,cours principal,20–40,à produire,D01-revision,à produire,QCM existants et exercices
+8,Découvrir le métier Lean Six Sigma,D02,"Valeur, gaspillage, Gemba et flux",D02-intro,à produire,D02-main,cours principal,20–40,à produire,D02-revision,à produire,QCM existants et exercices
+9,Découvrir le métier Lean Six Sigma,D04,"Processus, SIPOC, cartographie et VSM",D04-intro,à produire,D04-main,cours principal,20–40,à produire,D04-revision,à produire,QCM existants et exercices
+10,Découvrir le métier Lean Six Sigma,D05,"VOC, VOB, VOE, CTQ et Kano",D05-intro,à produire,D05-main,cours principal,20–40,à produire,D05-revision,à produire,QCM existants et exercices
+11,Découvrir le métier Lean Six Sigma,D03,"5S, management visuel et standard work",D03-intro,à produire,D03-main,cours principal,20–40,à produire,D03-revision,à produire,QCM existants et exercices
+12,Découvrir le métier Lean Six Sigma,D10,"Takt, débit, capacité et contraintes",D10-intro,à produire,D10-main,cours principal,20–40,à produire,D10-revision,à produire,QCM existants et exercices
+13,Découvrir le métier Lean Six Sigma,D09,"COPQ, Pareto et bénéfices financiers",D09-intro,à produire,D09-main,cours principal,20–40,à produire,D09-revision,à produire,QCM existants et exercices
+14,Découvrir le métier Lean Six Sigma,D06,"Charte, sélection du projet et business case",D06-intro,à produire,D06-main,cours principal,20–40,à produire,D06-revision,à produire,QCM existants et exercices
+15,Découvrir le métier Lean Six Sigma,D07,"Rôles, équipe, RACI et planification",D07-intro,à produire,D07-main,cours principal,20–40,à produire,D07-revision,à produire,QCM existants et exercices
+16,Découvrir le métier Lean Six Sigma,D12,"PERT, chemin critique, risques et dossier de projet",D12-intro,à produire,D12-main,cours principal,20–40,à produire,D12-revision,à produire,QCM existants et exercices
+17,Découvrir le métier Lean Six Sigma,D13,"De Shewhart à Six Sigma, choisir une méthode",D13-intro,à produire,D13-main,cours principal,20–40,à produire,D13-revision,à produire,QCM existants et exercices
+18,Découvrir le métier Lean Six Sigma,D15,"Supply chain, clients internes et tableaux de bord",D15-intro,à produire,D15-main,cours principal,20–40,à produire,D15-revision,à produire,QCM existants et exercices
+19,Marcher · Mesurer et décrire,M01,Plan de collecte et définition opérationnelle,M01-intro,à produire,M01-main,cours principal,20–40,à produire,M01-revision,à produire,QCM existants et exercices
+20,Marcher · Mesurer et décrire,M02,"Types de données, échelles et graphiques",M02-intro,à produire,M02-main,cours principal,20–40,à produire,M02-revision,à produire,QCM existants et exercices
+21,Marcher · Mesurer et décrire,M03,"Moyenne, médiane, variance et écart-type",M03-intro,à produire,M03-main,cours principal,20–40,à produire,M03-revision,à produire,QCM existants et exercices
+22,Marcher · Mesurer et décrire,M04,"Probabilités, distributions et normalité",M04-intro,à produire,M04-main,cours principal,20–40,à produire,M04-revision,à produire,QCM existants et exercices
+23,Marcher · Mesurer et décrire,D08,"DPU, DPO, DPMO, FTY et RTY",D08-intro,à produire,D08-main,cours principal,20–40,à produire,D08-revision,à produire,QCM existants et exercices
+24,Marcher · Mesurer et décrire,M05,"Échantillonnage, biais et taille d'échantillon",M05-intro,à produire,M05-main,cours principal,20–40,à produire,M05-revision,à produire,QCM existants et exercices
+25,Marcher · Mesurer et décrire,M08,"MSA : biais, précision, linéarité et stabilité",M08-intro,à produire,M08-main,cours principal,20–40,à produire,M08-revision,à produire,QCM existants et exercices
+26,Marcher · Mesurer et décrire,A01,"Stratification, Pareto et Multi-Vari",A01-intro,à produire,A01-main,cours principal,20–40,à produire,A01-revision,à produire,QCM existants et exercices
+27,Marcher · Mesurer et décrire,C02,"Variation commune, spéciale et règles SPC",C02-intro,à produire,C02-main,cours principal,20–40,à produire,C02-revision,à produire,QCM existants et exercices
+28,Contrôler la variation et la performance,C03,Carte I-MR : observations individuelles,C03-intro,à produire,C03-main,cours principal,20–40,à produire,C03-revision,à produire,QCM existants et exercices
+29,Contrôler la variation et la performance,C04,Cartes Xbar-R et Xbar-S : sous-groupes rationnels,C04-intro,à produire,C04-main,cours principal,20–40,à produire,C04-revision,à produire,QCM existants et exercices
+30,Contrôler la variation et la performance,C05,"Cartes attributs p, np, c et u",C05-intro,à produire,C05-main,cours principal,20–40,à produire,C05-revision,à produire,QCM existants et exercices
+31,Contrôler la variation et la performance,M10,"Stabilité, capabilité : Cp, Cpk, Pp, Ppk",M10-intro,à produire,M10-main,cours principal,20–40,à produire,M10-revision,à produire,QCM existants et exercices
+32,Contrôler la variation et la performance,M11,"Baseline, capabilité attribut et incertitude",M11-intro,à produire,M11-main,cours principal,20–40,à produire,M11-revision,à produire,QCM existants et exercices
+33,Contrôler la variation et la performance,M13,"Cpm, court terme, long terme et conversion sigma",M13-intro,à produire,M13-main,cours principal,20–40,à produire,M13-revision,à produire,QCM existants et exercices
+34,Contrôler la variation et la performance,C10,"Carte médiane, documentation, formation et audits",C10-intro,à produire,C10-main,cours principal,20–40,à produire,C10-revision,à produire,QCM existants et exercices
+35,Comprendre les preuves statistiques,M12,Combinatoire et distributions d'inférence,M12-intro,à produire,M12-main,cours principal,20–40,à produire,M12-revision,à produire,QCM existants et exercices
+36,Comprendre les preuves statistiques,A02,"Inférence, distribution d'échantillonnage et théorème central limite",A02-intro,à produire,A02-main,cours principal,20–40,à produire,A02-revision,à produire,QCM existants et exercices
+37,Comprendre les preuves statistiques,A03,"Tests d'hypothèses, alpha, beta, puissance",A03-intro,à produire,A03-main,cours principal,20–40,à produire,A03-revision,à produire,QCM existants et exercices
+38,Comprendre les preuves statistiques,A04,Choisir le test statistique : arbre de décision,A04-intro,à produire,A04-main,cours principal,20–40,à produire,A04-revision,à produire,QCM existants et exercices
+39,Comprendre les preuves statistiques,A05,Tests t et variance : calcul et interprétation,A05-intro,à produire,A05-main,cours principal,20–40,à produire,A05-revision,à produire,QCM existants et exercices
+40,Comprendre les preuves statistiques,A08,"Proportions, tableaux de contingence et khi-deux",A08-intro,à produire,A08-main,cours principal,20–40,à produire,A08-revision,à produire,QCM existants et exercices
+41,Comprendre les preuves statistiques,A07,Tests non paramétriques et données ordinales,A07-intro,à produire,A07-main,cours principal,20–40,à produire,A07-revision,à produire,QCM existants et exercices
+42,Comprendre les preuves statistiques,A06,"ANOVA, égalité des variances et post-hoc",A06-intro,à produire,A06-main,cours principal,20–40,à produire,A06-revision,à produire,QCM existants et exercices
+43,Comprendre les preuves statistiques,A13,Tester une distribution par les effectifs,A13-intro,à produire,A13-main,cours principal,20–40,à produire,A13-revision,à produire,QCM existants et exercices
+44,Comprendre les preuves statistiques,M09,Gage R&R variable et accord attribut,M09-intro,à produire,M09-main,cours principal,20–40,à produire,M09-revision,à produire,QCM existants et exercices
+45,Courir · Chercher les causes,M06,"Fishbone, 5 Whys et matrice X-Y",M06-intro,à produire,M06-main,cours principal,20–40,à produire,M06-revision,à produire,QCM existants et exercices
+46,Courir · Chercher les causes,M07,FMEA : analyse des défaillances et priorités,M07-intro,à produire,M07-main,cours principal,20–40,à produire,M07-revision,à produire,QCM existants et exercices
+47,Courir · Chercher les causes,A09,"Corrélation, causalité et validation des causes",A09-intro,à produire,A09-main,cours principal,20–40,à produire,A09-revision,à produire,QCM existants et exercices
+48,Courir · Chercher les causes,I04,Régression linéaire simple et interprétation,I04-intro,à produire,I04-main,cours principal,20–40,à produire,I04-revision,à produire,QCM existants et exercices
+49,Courir · Chercher les causes,I05,"Régression multiple, non-linéarité et transformations",I05-intro,à produire,I05-main,cours principal,20–40,à produire,I05-revision,à produire,QCM existants et exercices
+50,Courir · Chercher les causes,A11,Gap analysis et arbre de défaillances,A11-intro,à produire,A11-main,cours principal,20–40,à produire,A11-revision,à produire,QCM existants et exercices
+51,Courir · Chercher les causes,A10,"Synthèse Analyze : preuves, décision et jalon",A10-intro,à produire,A10-main,cours principal,20–40,à produire,A10-revision,à produire,QCM existants et exercices
+52,Courir · Chercher les causes,D11,Les sept outils de management et la facilitation d'équipe,D11-intro,à produire,D11-main,cours principal,20–40,à produire,D11-revision,à produire,QCM existants et exercices
+53,Courir · Chercher les causes,A12,"8D, forces de changement et actions durables",A12-intro,à produire,A12-main,cours principal,20–40,à produire,A12-revision,à produire,QCM existants et exercices
+54,Construire et tester des solutions,I01,Générer des solutions et choisir un futur processus,I01-intro,à produire,I01-main,cours principal,20–40,à produire,I01-revision,à produire,QCM existants et exercices
+55,Construire et tester des solutions,I02,"Kaizen, flux tiré, Kanban et réduction du WIP",I02-intro,à produire,I02-main,cours principal,20–40,à produire,I02-revision,à produire,QCM existants et exercices
+56,Construire et tester des solutions,I03,"SMED, équilibrage du travail, TPM et OEE",I03-intro,à produire,I03-main,cours principal,20–40,à produire,I03-revision,à produire,QCM existants et exercices
+57,Construire et tester des solutions,I06,"Design of Experiments : facteurs, effets et interactions",I06-intro,à produire,I06-main,cours principal,20–40,à produire,I06-revision,à produire,QCM existants et exercices
+58,Construire et tester des solutions,I08,"Preuve de concept, simulation et try-storming",I08-intro,à produire,I08-main,cours principal,20–40,à produire,I08-revision,à produire,QCM existants et exercices
+59,Construire et tester des solutions,I07,"Pilote, validation et plan d'implémentation",I07-intro,à produire,I07-main,cours principal,20–40,à produire,I07-revision,à produire,QCM existants et exercices
+60,Construire et tester des solutions,D14,"IA et amélioration continue, de la suggestion à la preuve",D14-intro,à produire,D14-main,cours principal,20–40,à produire,D14-revision,à produire,QCM existants et exercices
+61,Construire et tester des solutions,I09,Prédire sans utiliser le futur,I09-intro,à produire,I09-main,cours principal,20–40,à produire,I09-revision,à produire,QCM existants et exercices
+62,Sprinter · Piloter et conserver le gain,M14,"Durées de vie, loi exponentielle et Weibull",M14-intro,à produire,M14-main,cours principal,20–40,à produire,M14-revision,à produire,QCM existants et exercices
+63,Sprinter · Piloter et conserver le gain,M15,Essais jusqu’au succès et échantillonnage séquentiel,M15-intro,à produire,M15-main,cours principal,20–40,à produire,M15-revision,à produire,QCM existants et exercices
+64,Sprinter · Piloter et conserver le gain,C06,"CUSUM, EWMA et choix d'une carte",C06-intro,à produire,C06-main,cours principal,20–40,à produire,C06-revision,à produire,QCM existants et exercices
+65,Sprinter · Piloter et conserver le gain,C01,"Standardiser, Poka-Yoke et plan de réaction",C01-intro,à produire,C01-main,cours principal,20–40,à produire,C01-revision,à produire,QCM existants et exercices
+66,Sprinter · Piloter et conserver le gain,C09,"Lean controls : Andon, Jidoka, Kanban et 5S durable",C09-intro,à produire,C09-main,cours principal,20–40,à produire,C09-revision,à produire,QCM existants et exercices
+67,Sprinter · Piloter et conserver le gain,C07,"Plan de contrôle, audits, transfert et bénéfices",C07-intro,à produire,C07-main,cours principal,20–40,à produire,C07-revision,à produire,QCM existants et exercices
+68,Projet intégrateur et préparation finale,C08,Projet intégrateur : work orders et qualité des données,C08-intro,à produire,C08-main,cours principal,20–40,à produire,C08-revision,à produire,QCM existants et exercices

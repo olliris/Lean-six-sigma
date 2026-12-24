@@ -1,0 +1,254 @@
+ordinal,scope,chapter,theme,candidate_lessons,evidence,question,review,white_prerequisite,written_lesson,exercise_in_lesson,audio_main_target,audio_revision_target,audio_published
+B001,Y+G,1,Décider sur preuve,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B002,Y+G,1,Intuition et limites,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B003,Y+G,1,Essai contrôlé,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B004,Y+G,1,Échelle sigma,D01,D01 §2,Trace-C1-J,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B005,Y+G,1,Impact du volume,D01,D01 §2,Trace-C1-C,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B006,Y+G,1,Conversion,D01,D01 §2,Trace-C1-A,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B007,Y+G,1,Choix des priorités,D01,D01 §3,Trace-C1-E,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B008,Y+G,1,Principes,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B009,Y+G,1,Besoins clients,D01,D01 §3,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B010,Y+G,1,Flux de valeur,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B011,Y+G,1,Amélioration continue,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B012,Y+G,1,Dispersion,D01,D01 §4,Field-D01-2,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B013,Y+G,1,Étapes inutiles,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B014,Y+G,1,Transfert de compétence,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B015,Y+G,1,Surveillance,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B016,Y+G,1,Obstacles,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B017,Y+G,1,Soutien,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B018,Y+G,1,Moyens,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B019,Y+G,1,Exécution,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B020,Y+G,1,Données accessibles,D01,D01 §1,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B021,Y+G,1,Transposition aux services,D01,D01 §4,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B022,Y+G,2,Origines des cartes de contrôle,D13,"CSSC ch. 2 p. 12–14 · Cartes, z, PDCA et PDSA",C6-2-A,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B023,Y+G,2,Système Toyota,D13,CSSC ch. 2 p. 15–16 · Flux et jidoka,C6-2-B,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B024,Y+G,2,Réduction des défauts chez Motorola,D13,CSSC ch. 2 p. 16–17 · Définition et dénominateur,C6-2-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B025,Y+G,2,Déploiements industriels internationaux,D13,"CSSC ch. 2 p. 17–18 · Finances, dirigeants et incitations",C6-2-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B026,Y+G,2,Diffusion des démarches,D13,CSSC ch. 2 p. 18–19 · Limites du déploiement,C6-2-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B027,Y+G,2,Missions sur le terrain,D07,CSSC ch. 2 p. 19 · Priorisation et ressources,C6-2-D,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B028,Y+G,2,Responsabilité selon la ceinture,D07,CSSC ch. 2 p. 19–21 · Attribution des livrables,C6-2-D,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B029,Y+G,2,Sensibilisation initiale,D07,CSSC ch. 2 p. 19 · Sensibilisation et revues,C6-2-E,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B030,Y+G,2,Contribution Yellow,D07,CSSC ch. 2 p. 20 · Collecte et lecture des résultats,C6-2-D,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B031,Y+G,2,Conduite Green,D07,CSSC ch. 2 p. 20–21 · Pilotage et analyse d’accord,C6-2-D,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B032,Y+G,2,Encadrement Black,D07,CSSC ch. 2 p. 21 · Conduite multisite,C6-2-E,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B033,Y+G,2,Mentorat Master Black,D07,CSSC ch. 2 p. 21 · Harmonisation et mentorat,C6-2-E,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B034,Y+G,2,Distinguer les certifications,D07,CSSC ch. 2 p. 21–22 · Examens et lecture par niveau,C6-2-F,reviewed,oui (chap. 1–3),D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B035,Y+G,3,Comparer les démarches,D13,CSSC ch. 3 p. 23–26 · Cas des factures,Field-D13-1,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B036,Y+G,3,Optimisation Lean,D13,CSSC ch. 3 p. 23–24 · Kaizen et doublons,C6-3-A,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B037,Y+G,3,Qualité totale,D13,CSSC ch. 3 p. 24–25 · Huit composantes et autonomie,C6-3-A,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B038,Y+G,3,Refonte radicale,D13,CSSC ch. 3 p. 25–26 · Reconstruction et déploiement,Field-D13-1,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B039,Y+G,3,Niveaux Rummler-Brache,D13,CSSC ch. 3 p. 26–28 · Neuf cases et six temps,C6-3-B,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B040,Y+G,3,Cycle Scrum,D13,CSSC ch. 3 p. 28 · Sprint et qualité,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B041,Y+G,3,Expérience client,D13,CSSC ch. 3 p. 29 · Parcours et délais,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B042,Y+G,3,Approche JumpStart,D13,CSSC ch. 3 p. 29–30 · Atelier et limites,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
+B043,Y+G,3,Critères de choix,D01,CSSC ch. 3 p. 30–31 · Critères de lancement,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B044,Y+G,3,Causes incertaines,D01,CSSC ch. 3 p. 30 · Alerte et mesure,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B045,Y+G,3,Périmètre flou,D01,CSSC ch. 3 p. 30–31 · Périmètre et arbitrage,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B046,Y+G,3,Dépendances complexes,D01,CSSC ch. 3 p. 31 · Interactions et stratification,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B047,Y+G,3,Pertes liées au procédé,D01,CSSC ch. 3 p. 31 · Coût unitaire et projection,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B048,Y+G,5,Repérer les sept pertes,D02,CSSC ch. 5 p. 51–61 · Trajet du kit,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B049,Y+G,5,Produire trop tôt,D02,CSSC ch. 5 p. 52–53 · Lancement excédentaire,LSS-057,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B050,Y+G,5,Corriger et refaire,D02,CSSC ch. 5 p. 54–55 · Prévention et reroutage,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B051,Y+G,5,Immobiliser du stock,D02,CSSC ch. 5 p. 55–56 · Calcul des en-cours,LSS-057,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B052,Y+G,5,Déplacements humains,D02,CSSC ch. 5 p. 56–57 · Spaghetti et temps par saisie,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B053,Y+G,5,Transports entre opérations,D02,CSSC ch. 5 p. 57–58 · Transfert physique et numérique,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B054,Y+G,5,Travail superflu,D02,CSSC ch. 5 p. 58–60 · Détail superflu,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B055,Y+G,5,Files et blocages,D02,CSSC ch. 5 p. 60–61 · Attente et capacité,LSS-057,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B056,Y+G,5,Autres ressources gaspillées,D02,CSSC ch. 5 p. 61–62 · Pertes invisibles,C6-5-B,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B057,Y+G,5,Compétences inexploitées,D02,CSSC ch. 5 p. 61 · Expertise immobilisée,C6-5-B,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B058,Y+G,5,Suggestions perdues,D02,CSSC ch. 5 p. 62 · Collecte des idées,C6-5-B,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B059,Y+G,5,Trésorerie immobilisée,D02,CSSC ch. 5 p. 62 · Coût d’opportunité,C6-5-B,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B060,Y+G,5,Classer les tâches sans valeur,D02,CSSC ch. 5 p. 62–63 · Nécessité de la tâche,LSS-002,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B061,Y+G,5,Contraintes nécessaires,D02,CSSC ch. 5 p. 63 · Preuve requise,LSS-002,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B062,Y+G,5,Activités supprimables,D02,CSSC ch. 5 p. 63 · Copie inutile,LSS-002,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
+B063,Y+G,5,Organisation du poste,D03,CSSC ch. 5 p. 63–65 · Atelier et fichiers,LSS-003,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B064,Y+G,5,Écarter le superflu,D03,CSSC ch. 5 p. 63–64 · Tri et archivage,LSS-003,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B065,Y+G,5,Ranger par usage,D03,CSSC ch. 5 p. 64 · Emplacement et confusion,LSS-003,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B066,Y+G,5,Nettoyer et inspecter,D03,CSSC ch. 5 p. 64–65 · Nettoyage et signalement,LSS-059,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B067,Y+G,5,Fixer la pratique,D03,CSSC ch. 5 p. 65 · Consigne et réaction,LSS-003,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B068,Y+G,5,Ancrer les habitudes,D03,CSSC ch. 5 p. 65 · Suivi des récidives,LSS-059,reviewed,non,D03,exercice + étude de référence,D03-main,D03-revision,non — à produire
+B069,Y+G,5,Réapprovisionner au besoin,I02,CSSC ch. 5 p. 65–66 · Simulation de rupture,LSS-109,reviewed,non,I02,exercice + étude de référence,I02-main,I02-revision,non — à produire
+B070,Y+G,5,Combiner Lean et qualité,I02,CSSC ch. 5 p. 66 · Flux et défauts dans DMAIC,LSS-109,reviewed,non,I02,exercice + étude de référence,I02-main,I02-revision,non — à produire
+B071,Y+G,6,Lire une dispersion,M03,p. 67–74 · Lire une dispersion sans perdre de vue la cible · Lire une dispersion,LSS-157,reviewed,non,M03,exercice + étude de référence,M03-main,M03-revision,non — à produire
+B072,Y+G,6,Concentration des pertes,D09,p. 74–80 · Reconstruire un Pareto et contrôler la courbe · Concentration des pertes,LSS-009,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B073,Y+G,6,Pareto dans un tableur,D09,p. 74–80 · Reconstruire un Pareto et contrôler la courbe · Pareto dans un tableur,LSS-009,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B074,Y+G,6,Recueillir les attentes,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Recueillir les attentes,C6-6-V,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B075,Y+G,6,Planifier les entretiens,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Planifier les entretiens,C6-6-V,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B076,Y+G,6,Choisir le canal,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Choisir le canal,C6-6-V,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B077,Y+G,6,Interpréter les réponses ordinales,D05,p. 80–84 · Organiser une campagne Voice of the Customer · Interpréter les réponses ordinales,C6-6-V,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B078,Y+G,6,Choix du dénominateur,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Choix du dénominateur",LSS-128,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
+B079,Y+G,6,Défauts par million,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Défauts par million",LSS-128,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
+B080,Y+G,6,Défauts par unité,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Défauts par unité",LSS-128,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
+B081,Y+G,6,Réussite sans reprise,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Réussite sans reprise",LSS-136,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
+B082,Y+G,6,Rendement sur plusieurs étapes,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Rendement sur plusieurs étapes",LSS-136,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
+B083,Y+G,7,Modéliser les facteurs de Y,D01,p. 88–89 · Construire un modèle de retard que l’on peut contredire · Modéliser les facteurs de Y,C6-7-Y,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B084,Y+G,7,Remonter la chaîne causale,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Remonter la chaîne causale,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B085,Y+G,7,Limites des pourquoi,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Limites des pourquoi,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B086,Y+G,7,Animer un questionnement,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Animer un questionnement,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B087,Y+G,7,Délimiter le problème,D06,p. 92–96 · Écrire un constat puis une cible défendable · Délimiter le problème,C6-7-P,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B088,Y+G,7,Reconnaître un constat étayé,D06,p. 92–96 · Écrire un constat puis une cible défendable · Reconnaître un constat étayé,C6-7-P,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B089,Y+G,7,Repérer le biais de solution,D06,p. 92–96 · Écrire un constat puis une cible défendable · Repérer le biais de solution,C6-7-P,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B090,Y+G,7,Rédiger un écart,D06,p. 92–96 · Écrire un constat puis une cible défendable · Rédiger un écart,C6-7-P,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B091,Y+G,7,Transformer un écart en cible,D06,p. 92–96 · Écrire un constat puis une cible défendable · Transformer un écart en cible,C6-7-P,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B092,Y+G,8,Borner le flux,D04,p. 97–100 · Observer le flux à quatre niveaux · Borner le flux,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B093,Y+G,8,Niveaux de description,D04,p. 97–100 · Observer le flux à quatre niveaux · Niveaux de description,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B094,Y+G,8,Séquence réelle,D04,p. 97–100 · Observer le flux à quatre niveaux · Séquence réelle,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B095,Y+G,8,Temps opératoire,D04,p. 97–100 · Observer le flux à quatre niveaux · Temps opératoire,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B096,Y+G,8,Dépendances,D04,p. 97–100 · Observer le flux à quatre niveaux · Dépendances,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B097,Y+G,8,Affectation des moyens,D04,p. 97–100 · Observer le flux à quatre niveaux · Affectation des moyens,LSS-061,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B098,Y+G,8,Éléments d’une carte,D04,p. 100–104 · Observer le flux à quatre niveaux · Éléments d’une carte,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B099,Y+G,8,Ressources entrantes,D04,p. 100–104 · Observer le flux à quatre niveaux · Ressources entrantes,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B100,Y+G,8,Livrables,D04,p. 100–104 · Observer le flux à quatre niveaux · Livrables,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B101,Y+G,8,Déclencheurs,D04,p. 100–104 · Observer le flux à quatre niveaux · Déclencheurs,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B102,Y+G,8,Opérations,D04,p. 100–104 · Observer le flux à quatre niveaux · Opérations,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B103,Y+G,8,Embranchements,D04,p. 100–104 · Observer le flux à quatre niveaux · Embranchements,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B104,Y+G,8,Liens entre éléments,D04,p. 100–104 · Observer le flux à quatre niveaux · Liens entre éléments,LSS-060,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B105,Y+G,8,Responsable transversal,D07,p. 104–105 · Qui maîtrise le flux après le projet ? · Responsable transversal,C6-8-O,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B106,Y+G,8,Pouvoir de décision,D07,p. 104–105 · Qui maîtrise le flux après le projet ? · Pouvoir de décision,C6-8-O,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B107,Y+G,8,Traces du processus,M01,p. 105 · Transformer les traces d’un processus en mesures · Traces du processus,Field-M01-1,reviewed,non,M01,exercice + étude de référence,M01-main,M01-revision,non — à produire
+B108,Y+G,8,Périmètre SIPOC,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Périmètre SIPOC,LSS-004,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B109,Y+G,8,Utilité de la vue globale,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Utilité de la vue globale,LSS-004,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B110,Y+G,8,Construire la carte,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Construire la carte,LSS-004,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B111,Y+G,8,Atelier collectif,D04,p. 105–109 · Atelier SIPOC de l’entreprise au message numérique · Atelier collectif,LSS-004,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B112,Y+G,8,Comparer des cartes,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Comparer des cartes,C6-8-S,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B113,Y+G,8,Processus d’entreprise,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Processus d’entreprise,C6-8-S,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B114,Y+G,8,Flux numérique,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Flux numérique,C6-8-S,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B115,Y+G,8,Moyens facilitateurs,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Moyens facilitateurs,C6-8-S,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B116,Y+G,8,Exercice de cartographie,D04,p. 109–113 · Atelier SIPOC de l’entreprise au message numérique · Exercice de cartographie,C6-8-S,reviewed,non,D04,exercice + étude de référence,D04-main,D04-revision,non — à produire
+B117,Y+G,9,Exigences critiques,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Exigences critiques,LSS-005,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B118,Y+G,9,Prioriser les attentes,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Prioriser les attentes,LSS-005,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B119,Y+G,9,Arbre de traduction CTQ,D05,p. 114–120 · De l’attente implicite à l’arbre CTQ · Arbre de traduction CTQ,LSS-005,reviewed,non,D05,exercice + étude de référence,D05-main,D05-revision,non — à produire
+B120,Y+G,9,Distinguer qualité et non-qualité,D09,p. 120–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Distinguer qualité et non-qualité,LSS-070,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B121,Y+G,9,Types de défaillance,D09,p. 120–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Types de défaillance,LSS-070,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B122,Y+G,9,Chiffrer les reprises,D09,p. 121–122 · Piloter les coûts de qualité sans affaiblir les contrôles · Chiffrer les reprises,LSS-152,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B123,Y+G,9,Prévention et détection,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Prévention et détection,LSS-069,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B124,Y+G,9,Additionner les postes,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Additionner les postes,LSS-069,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B125,Y+G,9,Effet des projets,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Effet des projets,LSS-069,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B126,Y+G,9,Piloter les arbitrages,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Piloter les arbitrages,LSS-069,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B127,Y+G,9,Conséquences commerciales,D09,p. 122–126 · Piloter les coûts de qualité sans affaiblir les contrôles · Conséquences commerciales,LSS-069,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B128,Y+G,10,Limiter les projets en cours,D06,"p. 127–128 · Portefeuille, huit heures disponibles et arbitrage de surcharge",C6-10-A,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B129,Y+G,10,Arbitrage du portefeuille,D06,"p. 128–132 · Portefeuille, cinq étapes et inversion du classement pondéré",C6-10-A,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B130,Y+G,10,Faisabilité,D06,"p. 132–139 · Viabilité DMAIC, quinze critères, score et correction p. 138",C6-10-B,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B131,Y+G,10,Choisir localement,D06,"p. 139 · Portefeuille, Pareto local et arbitrage du référentiel partagé",C6-10-A,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B132,Y+G,10,Exercice de sélection,D06,"p. 140 · Viabilité DMAIC, exercice sur la borne 3 et incertitudes",C6-10-B,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B133,Y+G,11,Réunir les métiers,D07,"p. 141–143 · Équipe, noyau, expertise ponctuelle et personnes ressources",C6-11-A,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B134,Y+G,11,Délégations de l’équipe,D07,"p. 143–148 · Équipe, délégations, animation, transfert et observation de nuit",C6-11-A,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B135,Y+G,11,Ordonnancement,D12,"p. 148–149 · Calendrier, Gantt et ordonnancement par dépendances",Field-D12-1,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
+B136,Y+G,11,Découpage par phase,D12,"p. 148–149 · Calendrier, chevauchement de Define et Measure",Field-D12-1,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
+B137,Y+G,11,Calcul du chemin critique,D12,"p. 149–151 · Calendrier, marges, parcours avant et arrière, deux branches critiques",Case-D12,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
+B138,Y+G,11,Revue de jalon,D12,"p. 151–152 · Revue de jalon, contrôles intermédiaires et décision du sponsor",C6-11-B,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
+B139,Y+G,11,Budget du projet,D12,"p. 152–153 · Revue de jalon, engagements, trésorerie et coûts complets",C6-11-B,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
+B140,Y+G,11,Critères de réussite,D06,"p. 153 · Convenir du succès, cible conjointe disponibilité et preuves",LSS-065,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B141,Y+G,12,Améliorer ou concevoir,D01,"p. 154–158 · DMADV, décision de reconception et révision du mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B142,Y+G,12,Accord sur le problème,D01,"p. 155–156 et 158–159 · DMAIC, trajet, indicateur, SIPOC et mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B143,Y+G,12,État initial,D01,"p. 156 et 159–160 · DMAIC, demandes uniques et comparaison des codages",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B144,Y+G,12,Mécanisme causal,D01,"p. 156 et 160–161 · DMAIC, hypothèse, comparaison et reproduction du défaut",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B145,Y+G,12,Essai du changement,D01,"p. 157 et 161–162 · DMAIC, essai contrôlé et biais de composition",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B146,Y+G,12,Maintien du gain,D01,"p. 157 et 162–163 · DMAIC, réaction simulée, transfert et capitalisation",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B147,Y+G,12,Conception,D01,"p. 157 et 163–164 · DMADV, construction hors ligne et optimisation",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B148,Y+G,12,Vérification du besoin,D01,"p. 164–165 · DMADV, exigences et preuve de conservation du reçu",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B149,Y+G,12,Fractionnement en projets,D01,"p. 165 · DMADV, découpage par phases et preuve inter-lots",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B150,G,13,Construire la charte,D06,"p. 166–167 · Charte, négociation et mandat progressif",Field-D06-1,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B151,G,13,Gabarit commun,D06,"p. 167 et 176–177 · Charte, gabarit commun et annexes",Field-D06-1,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B152,G,13,Contenu indispensable,D06,"p. 167–170 · Charte, clients, moyens, engagement de temps et gain attendu",LSS-006,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B153,G,13,Vérifier la cohérence,D06,"p. 170–171 · Charte, plafond de gain, autorité et appuis",LSS-064,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B154,G,13,Règles de collaboration,D07,"p. 171 · Atelier Define, règles confirmées et attributions",C6-13-A,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B155,G,13,Outils de cadrage,D07,"p. 171–172 · Atelier Define, choix de l’outil par question",C6-13-A,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B156,G,13,Influence des acteurs,D07,"p. 172–174 · Atelier Define, quatre cadrans et révision du pouvoir et de l’intérêt",C6-13-A,reviewed,non,D07,exercice + étude de référence,D07-main,D07-revision,non — à produire
+B157,G,13,Frontières du projet,D06,"p. 174 · Constat et mandat, classement des autorisations en attente",C6-13-B,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B158,G,13,Contraste est / n’est pas,D06,"p. 175 · Constat et mandat, comparateurs et données manquantes",C6-13-B,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B159,G,13,Passage en mesure,D06,"p. 175 · Constat et mandat, revue des cinq livrables et obstacle à la mesure",C6-13-B,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
+B160,G,14,Risques de défaillance,M07,p.178–181 recotation S/O/D et priorité,LSS-017,reviewed,non,M07,exercice + étude de référence,M07-main,M07-revision,non — à produire
+B161,G,14,Protocole de collecte,M01,"p.181–186 définition, contrôles et exclusions",LSS-011,reviewed,non,M01,exercice + étude de référence,M01-main,M01-revision,non — à produire
+B162,G,14,Comptages ou grandeurs,M02,p.181–183 proportion discrète et temps,LSS-012,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B163,G,14,Échelles de mesure,M02,p.183–184 quatre échelles et opérations,LSS-075,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B164,G,14,Pertinence de l’instrument,M08,"p.184–187 résolution, stabilité et inversion du biais",LSS-083,reviewed,non,M08,exercice + étude de référence,M08-main,M08-revision,non — à produire
+B165,G,14,Variation des opérateurs et répétitions,M09,"p.187–191 accord, répétitions et discrimination",LSS-019,reviewed,non,M09,exercice + étude de référence,M09-main,M09-revision,non — à produire
+B166,G,14,Exécution du relevé,M01,p.191–193 plan stratifié et incidence des dossiers ouverts,LSS-074,reviewed,non,M01,exercice + étude de référence,M01-main,M01-revision,non — à produire
+B167,G,14,Performance de référence,M11,p.193–198 médiane des taux et exposition,LSS-089,reviewed,non,M11,exercice + étude de référence,M11-main,M11-revision,non — à produire
+B168,G,14,Passage en analyse,M11,p.199 revue de la mesure et limites avant décision,LSS-021,reviewed,non,M11,exercice + étude de référence,M11-main,M11-revision,non — à produire
+B169,G,15,Recherche de causes,M06,"p. 200–203 · Doublons, mécanismes et hypothèses concurrentes",LSS-081,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B170,G,15,Arborescence d’Ishikawa,M06,p. 201–203 · Construction des branches et pourquoi successifs,Field-M06-1,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B171,G,15,Plan de confirmation,M06,"p. 203–204 · Matrice de vérification, journaux et essai isolé",LSS-081,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
+B172,G,15,Lecture graphique,A01,"p. 205–212 · Dénominateurs du Pareto, quartiles et comparaison de distributions",LSS-092,reviewed,non,A01,exercice + étude de référence,A01-main,A01-revision,non — à produire
+B173,G,15,Preuve statistique,A10,"p. 212–214 · Valeur p, corrélation recalculée et interaction",C6-15-A10,reviewed,non,A10,exercice + étude de référence,A10-main,A10-revision,non — à produire
+B174,G,15,Passage en amélioration,A10,"p. 214 · Revue des causes, effet utile et arbitrage",LSS-031,reviewed,non,A10,exercice + étude de référence,A10-main,A10-revision,non — à produire
+B175,G,16,Classement multicritère,I01,p. 215–218 · Matrice multiplicative et sensibilité au score,C6-15-I01,reviewed,non,I01,exercice + étude de référence,I01-main,I01-revision,non — à produire
+B176,G,16,Comparer coûts et gains,D09,"p. 218–220 · Coûts, capacité, récupération et VAN recalculée",LSS-153,reviewed,non,D09,exercice + étude de référence,D09-main,D09-revision,non — à produire
+B177,G,16,Prototype opérationnel,I07,"p. 220–222 · Pilote limité, comparaison et effets de contexte",LSS-115,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B178,G,16,Déploiement,I07,p. 222 · Dépendances et décision de déploiement,LSS-038,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B179,G,16,Procédures,I07,p. 222–223 · SOP à jour et maîtrise des versions,C6-15-I07,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B180,G,16,Apprentissage des gestes,I07,p. 223 · Formation des relais et observation des exceptions,C6-15-I07,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B181,G,16,Passage au propriétaire,I07,"p. 223 · Accès, relève et capacité de reprise",C6-15-I07,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B182,G,16,Passage au contrôle,I07,p. 223 · Critères du jalon Improve et preuve avant extension,LSS-038,reviewed,non,I07,exercice + étude de référence,I07-main,I07-revision,non — à produire
+B183,G,17,Actualisation du risque résiduel,M07,p. 224–225 · Recotation documentée et voie de secours,LSS-082,reviewed,non,M07,exercice + étude de référence,M07-main,M07-revision,non — à produire
+B184,G,17,Consignes de surveillance,C07,p. 225–227 · Plan de contrôle du magasin et essai de réaction,LSS-045,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B185,G,17,Signaux visuels,C09,"p. 227 · États visibles, escalade et résolution",LSS-126,reviewed,non,C09,exercice + étude de référence,C09-main,C09-revision,non — à produire
+B186,G,17,Lecture des cartes,C02,"p. 228–230 · Zones, huit règles et vérification avant recalcul",LSS-040,reviewed,non,C02,exercice + étude de référence,C02-main,C02-revision,non — à produire
+B187,G,17,Stabilité et aptitude,M10,p. 230–231 · Marge standardisée et comparaison Cp et Cpk,LSS-020,reviewed,non,M10,exercice + étude de référence,M10-main,M10-revision,non — à produire
+B188,G,17,Retour d’expérience,C07,p. 231 · Rétrospective et priorités futures,C6-15-C07,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B189,G,17,Clôture du projet,C07,p. 231 · Clôture probante et bilan des gains,LSS-124,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B190,G,18,Choix de représentation,M02,p. 232–235 · Choix entre comparaison des volumes et taux selon la décision,C6-18-A,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B191,G,18,Comparer des catégories,M02,"p. 235–242 · Catégories ordonnées, juxtaposition, empilement et dénominateurs",C6-18-A,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B192,G,18,Parts d’un total,M02,"p. 242–246 · Secteurs, catégories exclusives et sous-ensemble agrandi",C6-18-B,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B193,G,18,Nuage de points,M02,"p. 246–249 · Couples numériques, axe XY et effet de l’exposition",C6-18-C,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B194,G,18,Limites des moyennes à la main,C04,"p. 249–255 · Feuille à 14 moyennes, références fixes, repères ±1 à ±3, variation interne",LSS-042,reviewed,non,C04,exercice + étude de référence,C04-main,C04-revision,non — à produire
+B195,G,18,Modules complémentaires du tableur,M02,p. 255–259 · Activer l’Utilitaire d’analyse et repérer le module VBA,C6-18-D,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B196,G,19,Choix d’une loi,M04,"p. 260–262 · Description du lot, inférence et choix du modèle",LSS-014,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B197,G,19,Probabilités appliquées,M04,"p. 261–262 · Issues équiprobables, union et tirages successifs sans remise",C6-19-A,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B198,G,19,Distribution par classes,M02,"p. 262–268 · Sens du retard, profils, largeur des classes et risques de mélange",C6-19-B,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B199,G,19,Histogramme sur tableur,M02,"p. 269–273 · Plages Excel, inclusion des bornes et dépassement",C6-19-B,reviewed,non,M02,exercice + étude de référence,M02-main,M02-revision,non — à produire
+B200,G,19,Modèle gaussien,M04,"p. 274–275 · Hypothèse gaussienne, aires centrales et limites des conclusions",LSS-078,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B201,G,19,Ajustement par classes,A13,"p. 275–287 · Effectifs reconstruits, queue manquante, conditions et décision",C6-19-C,reviewed,non,A13,exercice + étude de référence,A13-main,A13-revision,non — à produire
+B202,G,19,Lecture des aires normales,M04,p. 287–288 · De la densité à la probabilité et au quantile inverse,C6-19-D,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B203,G,20,Association,A09,"p. 289–293 · nuage XY, dépendance quadratique, confusion par charge",LSS-105,reviewed,non,A09,exercice + étude de référence,A09-main,A09-revision,non — à produire
+B204,G,20,Intensité et sens,A09,"p. 293–295 · sommes centrées, signe et coefficient sans unité",Field-A09-1,reviewed,non,A09,exercice + étude de référence,A09-main,A09-revision,non — à produire
+B205,G,20,Deux calculs sur tableur,A09,"p. 294–299 · CORREL et matrice ToolPak, recalcul des quatre séries",C6-20-X,reviewed,non,A09,exercice + étude de référence,A09-main,A09-revision,non — à produire
+B206,G,20,Droite de prédiction,I04,p. 299–303 · estimation de la droite et résidu à trois dossiers,Field-I04-2,reviewed,non,I04,exercice + étude de référence,I04-main,I04-revision,non — à produire
+B207,G,20,Sortie de régression,I04,"p. 300–308 · lecture ANOVA, erreur résiduelle, Multiple R, R² et ajustement",C6-20-R,reviewed,non,I04,exercice + étude de référence,I04-main,I04-revision,non — à produire
+B208,G,20,Interprétation métier,I04,p. 308–311 · plage de fonctionnement et incertitude sur une nouvelle mesure,LSS-111,reviewed,non,I04,exercice + étude de référence,I04-main,I04-revision,non — à produire
+B209,G,21,Référence normale,M04,"p. 312–313 et 319 · aire normale sur un domaine exclu, limites du TCL",C6-21-N,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B210,G,21,Variables continues asymétriques,M04,"p. 314–315 · densité et survie exponentielle, délai entre deux seuils",C6-21-N,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B211,G,21,Durée lognormale,M14,"p. 316–317 · médiane, moyenne et quantile sur logarithmes des durées",C6-21-L,reviewed,non,M14,exercice + étude de référence,M14-main,M14-revision,non — à produire
+B212,G,21,Durée Weibull,M14,p. 318–319 · comparaison des formes et calcul de durée B10,Field-M14-1,reviewed,non,M14,exercice + étude de référence,M14-main,M14-revision,non — à produire
+B213,G,21,Autres lois continues,M14,"p. 319–326 · sept familles, comparaison des queues triangulaire et uniforme",C6-21-U,reviewed,non,M14,exercice + étude de référence,M14-main,M14-revision,non — à produire
+B214,G,21,Comptage discret,M04,"p. 327–331 · unité binaire, barre de probabilité et tirage sans remise",C6-21-B,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B215,G,21,Succès sur essais,M04,p. 327–333 · calcul combinatoire et risque de lot touché,C6-21-B,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B216,G,21,Occurrences dans le temps,M04,"p. 334–340 · taux et exposition, récurrence, seuil et file instantanée",C6-21-P,reviewed,non,M04,exercice + étude de référence,M04-main,M04-revision,non — à produire
+B217,G,21,Autres modèles discrets,M15,"p. 340–341 · rang du premier et du troisième rejet, conventions de comptage",Field-M15-1,reviewed,non,M15,exercice + étude de référence,M15-main,M15-revision,non — à produire
+B218,G,21,Choisir selon le mécanisme,M15,"p. 341–342 · coût attendu, prévention et coût net",C6-21-C,reviewed,non,M15,exercice + étude de référence,M15-main,M15-revision,non — à produire
+B219,G,22,Logique de décision,A03,"p. 343–345 · Population, hypothèses et probabilité conditionnelle",LSS-024,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B220,G,22,Arbre de choix,A04,"p. 345–352 · Critère, dépendance et nombre de groupes",LSS-025,reviewed,non,A04,exercice + étude de référence,A04-main,A04-revision,non — à produire
+B221,G,22,Comparer des fréquences,A08,p. 346–347 et 354–355 · Test binomial exact et paires discordantes,LSS-104,reviewed,non,A08,exercice + étude de référence,A08-main,A08-revision,non — à produire
+B222,G,22,Mesures normales,A05,"p. 347–350 et 356–359 · Erreur standard, test t et lecture de Welch",LSS-224,reviewed,non,A05,exercice + étude de référence,A05-main,A05-revision,non — à produire
+B223,G,22,Approches par rangs,A07,"p. 351–352 et 359–362 · Rangs signés, égalités et groupes distincts",LSS-102,reviewed,non,A07,exercice + étude de référence,A07-main,A07-revision,non — à produire
+B224,G,22,Utilité du test,A03,p. 352–353 · Effet utile et incertitude sur le gain,Case-A03,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B225,G,22,Séquence de calcul,A03,p. 353–354 · Protocole et décision avec α fixé,LSS-024,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B226,G,22,Étude guidée,A03,p. 354–362 · Lire une sortie arrondie et distinguer l’effet,C6-22-A,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B227,G,22,Usage selon la phase,A03,"p. 362–363 · Enquête, pilote et contrôles répétés",C6-22-B,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B228,G,22,Vocabulaire de décision,A03,p. 363 · Interpréter la statistique sous H₀,LSS-024,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B229,G,23,Deux risques d’erreur,A03,p. 364–366 · Coûts des erreurs et puissance pour un effet donné,LSS-095,reviewed,non,A03,exercice + étude de référence,A03-main,A03-revision,non — à produire
+B230,G,23,Paramètres de dimensionnement,M05,"p. 366–367 · Données, effet et risques de décision",C6-23-A,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B231,G,23,Choix des hypothèses,M05,"p. 367–369 · Conversion confiance et seuil, hypothèses de dispersion",C6-23-B,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B232,G,23,Adapter le calcul au plan,M05,p. 369–370 · Procédure de dimensionnement et cible fixe,LSS-180,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B233,G,23,Interpréter une sortie de puissance,M05,p. 370–372 · Lecture des champs et de la puissance réelle,C6-23-A,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B234,G,23,Moyenne unique,M05,p. 373–376 · Δ en unités physiques et différence standardisée,C6-23-C,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B235,G,23,Proportion unique,M05,"p. 376–377 · Diminution de cinq points, loi exacte et approximation",C6-23-D,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B236,G,23,Deux moyennes,M05,p. 378–381 · Effectif par groupe et sensibilité à Δ,C6-23-E,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B237,G,23,Échantillon aléatoire,M05,p. 381 · Représentativité des équipes et dépendance,LSS-015,reviewed,non,M05,exercice + étude de référence,M05-main,M05-revision,non — à produire
+B238,G,24,Sélection de carte,C06,"p. 382–389 · type de donnée, exposition et choix de carte",C6-24-A,reviewed,non,C06,exercice + étude de référence,C06-main,C06-revision,non — à produire
+B239,G,24,Configuration logicielle,C06,p. 389–395 · saisie et cohérence des sous-groupes Minitab,C6-24-A,reviewed,non,C06,exercice + étude de référence,C06-main,C06-revision,non — à produire
+B240,G,24,Moyenne et dispersion,C04,p. 389–396 · dispersion de la deuxième heure et moyenne,C6-24-B,reviewed,non,C04,exercice + étude de référence,C04-main,C04-revision,non — à produire
+B241,G,24,Mesures isolées,C03,p. 396–399 · reconstruire les paires et localiser le saut,Case-C03,reviewed,non,C03,exercice + étude de référence,C03-main,C03-revision,non — à produire
+B242,G,24,Proportion défaillante,C05,"p. 386–389 et 399–413 · unités défaillantes, exposition et défauts",C6-24-C,reviewed,non,C05,exercice + étude de référence,C05-main,C05-revision,non — à produire
+B243,G,24,Diagnostiquer un signal,C02,"p. 403–408 · tickets en attente, non-rejet et dépendance",C6-24-D,reviewed,non,C02,exercice + étude de référence,C02-main,C02-revision,non — à produire
+B244,G,24,Origine de la variation,C02,p. 406–408 et 413 · événement assignable ou système à modifier,C6-24-E,reviewed,non,C02,exercice + étude de référence,C02-main,C02-revision,non — à produire
+B245,G,24,Cartes complémentaires,C06,p. 413–414 · composantes entre lots et faibles déplacements persistants,LSS-044,reviewed,non,C06,exercice + étude de référence,C06-main,C06-revision,non — à produire
+B246,G,25,Risques de communication,C07,p. 415–417 · limiter la surcharge sans cacher le biais de sélection,C6-25-A,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B247,G,25,Justifier les chiffres,C07,"p. 417–419 · deux taux, exposition et portée de la preuve",C6-25-A,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B248,G,25,Synthèse pour décideur,C07,"p. 417–421 · option, décision, limites et annexe",C6-25-B,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B249,G,25,Public concerné,C07,"p. 418–421 · adapter direction, terrain, conformité et finance",C6-25-B,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B250,G,25,Récit et graphique,C07,"p. 421–423 · question, comparaison et conclusion contextualisée",C6-25-C,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B251,G,25,Hiérarchie des messages,C07,"p. 423–425 · moyenne, médiane, légende et lisibilité",C6-25-C,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B252,G,25,Limites des outils,C07,"p. 426–428 · typologie, fréquence et limites du Pareto",C6-25-D,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
+B253,G,25,Préserver le problème initial,C07,"p. 427–428 · critère principal, désaccord des analyses et exclusion",C6-25-E,reviewed,non,C07,exercice + étude de référence,C07-main,C07-revision,non — à produire
