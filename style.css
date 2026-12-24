@@ -492,3 +492,16 @@ details.lesson>summary{font-size:15px}
  body{background:#fff}#main{padding:0}
  .challenge details{display:block}.opt{border:0}
 }
+
+/* Accessible multimodal surfaces, additive to the existing visual system. */
+.mm-unit{margin:1rem 0;background:var(--accent-soft);border:1px solid var(--accent-line)}
+.mm-unit h3,.mm-case h3{margin-top:0}.mm-status{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0;color:var(--ink-2);font-size:.85rem}
+.mm-status span{border:1px solid var(--line);border-radius:8px;padding:.3rem .5rem;background:var(--surface)}
+.mm-episode{padding:.75rem 0;border-top:1px solid var(--line);display:grid;gap:.5rem}
+.mm-episode audio{width:100%;max-width:100%;min-width:0}.mm-controls{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.mm-controls select{width:auto}.mm-controls label{display:flex;align-items:center;gap:.4rem}
+.mm-transcript{white-space:pre-wrap;overflow-wrap:anywhere}.mm-list{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:.8rem 0}.mm-list:last-child{border-bottom:0}
+.mm-list>div:first-child{min-width:0;flex:1 1 220px}.mm-case{border-left:4px solid var(--accent);margin-top:1rem}.mm-math section{padding:.4rem 0}.mm-math .worked{margin:.5rem 0}
+#mm-prompt,#mm-question{max-width:100%;width:100%;overflow-wrap:anywhere}.mm-unit button,.mm-list button{white-space:normal;min-height:44px}
+@media(max-width:600px){.mm-status{gap:.3rem}.mm-status span{font-size:.78rem}.mm-list .actions{width:100%;flex-wrap:wrap}.mm-unit .actions{flex-wrap:wrap}.mm-controls{font-size:.9rem}}
+#mm-ai-result{white-space:pre-wrap;overflow-wrap:anywhere}
+

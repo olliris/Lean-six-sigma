@@ -1,0 +1,8 @@
+name = "lss-private-tutor"
+main = "worker.mjs"
+compatibility_date = "2026-12-24"
+# Rate limit required; Worker refuses requests if binding or secrets absent.
+[[ratelimits]]
+name = "TUTOR_LIMITER"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }

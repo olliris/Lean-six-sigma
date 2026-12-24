@@ -1,5 +1,10 @@
 # Lean Six Sigma Study Lab — Yellow & Green Belt
 
+## Formation multimodale · 24 décembre 2026 · premier lot
+
+Deux introductions audio pilotes sur F01 et F02, parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). L’interface redesign, les contenus, QCM et sauvegardes antérieurs sont préservés. Les principales leçons audio restent à produire.
+
+
 ## Parcours guidé et ressources universitaires · 23 décembre 2026
 
 La branche publiée `redesign` intègre le parcours de 68 unités (6 remises à niveau et 62 leçons existantes), en 9 paliers, et les 12 compléments MIT/NPTEL/NIST. L’interface de tableau de bord, les figures, les 514 QCM, les notes et les résultats antérieurs restent accessibles. Le parcours guidé est accessible depuis l’accueil et la navigation mobile. Son suivi est distinct du cours complet DMAIC, avec validation pédagogique à 80 % des dernières réponses correctes et toutes les questions traitées. Le contenu original du cours et ses identifiants sont inchangés.

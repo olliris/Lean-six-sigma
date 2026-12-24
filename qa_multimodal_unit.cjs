@@ -1,0 +1,26 @@
+const fs=require("node:fs"),vm=require("node:vm"),assert=require("node:assert/strict");
+process.chdir(__dirname);
+const html=fs.readFileSync("index.html","utf8"),dataset=html.match(/<script [^>]+application\/json[^>]*>(.*?)<\/script>/s)[1];
+const mem={},els={},get=id=>els[id]??={value:"",textContent:id==="dataset"?dataset:"",focus(){},scrollIntoView(){},events:{},addEventListener(t,fn){(this.events[t]??=[]).push(fn)},style:{},classList:{toggle(){}}};
+const context=vm.createContext({document:{getElementById:get,addEventListener(){},createElement(){return {click(){}}}},window:{scrollTo(){},addEventListener(){}},localStorage:{getItem:k=>mem[k],setItem:(k,v)=>mem[k]=v},clearInterval(){},setInterval(){},setTimeout(){},confirm(){return true},alert(x){throw Error(x)},Blob,URL,console,assert});
+vm.runInContext(fs.readFileSync("app.js","utf8").replace('save();show("Home");\n})();','globalThis.evaluate=(expr)=>eval(expr);save();show("Home");\n})();'),context);
+const ev=s=>context.evaluate(s);
+ev('assert.equal(guidedUnits.length,68);assert.equal(Object.keys(MATH_EXTRA).length,6);assert.equal(Object.keys(CASE_STAGES).length,5);assert(guidedPages("F01")[0][1].includes("Les quatre opérations"));assert(guidedPages("F05")[0][1].includes("Variance d’échantillon"));assert.equal(mmEpisodes("F01").length,1);assert.equal(mmEpisodes("D01").length,0);show("Podcast");assert(root.innerHTML.includes("F01-introduction.mp3"));assert(!root.innerHTML.includes("src=\\"\\""));assert.equal(guidedCount(),0);assert(!S.read.F01);mmAudio("F01-intro").heard=true;mmAudio("F01-intro").position=12;save();assert.equal(guidedCount(),0);assert(!S.read.F01);assert(JSON.parse(localStorage.getItem(key)).multimodal.audio["F01-intro"].heard);mmCoach("F01");assert(root.innerHTML.includes("Code d’accès privé"));assert(mmPrompt("F01","Explique le pourcentage").includes("Compter, diviser"));assert(mmPrompt("F01","Explique le pourcentage").includes("position : 12 s"));mmCoach("M03");assert(mmPrompt("M03","Explique").includes("M03"));mmState().difficulties.push({id:"test",unit:"M03",text:"Pourquoi n−1 ?",resolved:false});save();mmReview();assert(root.innerHTML.includes("Pourquoi n−1 ?"));mmCasePage();assert(root.innerHTML.includes("Define — cadrer"));assert(root.innerHTML.includes("Control — pérenniser"));assert(root.innerHTML.includes("données fictives"))');
+const episodes=ev("AUDIO_EPISODES");
+for(const e of episodes){assert(fs.existsSync(e.src));assert(fs.statSync(e.src).size>0);assert(e.transcript);assert(e.chapters.every(c=>c.seconds<e.duration));}
+console.log("PASS multimodal: "+episodes.length+" audio source(s), progress separation and persistence, maths, project, contextual prompt, review history");
+ev(`{
+ const events={};let label={textContent:""},playCalls=0;
+ const a={dataset:{mmAudio:"F01-intro"},currentTime:0,duration:120,seeking:false,ended:false,playbackRate:1,pause(){},play(){playCalls++;return Promise.resolve()},addEventListener(n,f){events[n]=f}};
+ root.querySelectorAll=()=>[a];root.querySelector=s=>s.includes("audio")?a:label;
+ mmState().audio["F01-intro"]={position:14,heard:false};mmState().speed=1.5;
+ mmBindAudio();assert.equal(a.playbackRate,1.5);events.loadedmetadata();assert.equal(a.currentTime,14);
+ events.seeking();a.currentTime=119;events.seeked();a.ended=true;events.ended();assert(!mmAudio("F01-intro").heard);
+ a.ended=false;a.currentTime=0;events.seeking();events.seeked();
+ for(let t=2;t<=120;t+=2){a.currentTime=t;events.timeupdate()}
+ mmState().autoplay=true;page="Podcast";a.ended=true;events.ended();
+ assert(mmAudio("F01-intro").heard);assert(!guidedDone("F01"));assert(!S.read.F01);assert(root.innerHTML.includes("F02-introduction.mp3"));
+ assert.equal(mmState().currentEpisode,"F02-intro");assert(playCalls>=1);
+ delete root.querySelectorAll;delete root.querySelector;
+}`);
+console.log("PASS simulated media: speed, resume, seeking not counted as listening, 90% coverage, sequential next episode, no mastery granted");
