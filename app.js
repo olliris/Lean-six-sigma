@@ -419,10 +419,10 @@ root.addEventListener('click',e=>{
 const FOUNDATIONS = [
  ["F01","Compter, diviser, calculer un pourcentage","Un nombre brut ne suffit pas pour comparer deux ateliers. Divise le nombre de cas concernés par le nombre total de cas, puis multiplie par 100.","Sur 40 ordres, 6 sont incomplets : 6 ÷ 40 = 0,15, soit 15 %. Sur 100 ordres, 15 incomplets représentent aussi 15 %.","8 dossiers incomplets sur 50 : quel pourcentage ?",["8 %","16 %","62,5 %"],1,"8 ÷ 50 × 100 = 16 %."],
  ["F02","Comparer une situation avant et après","Une différence entre deux taux se mesure en points de pourcentage. Une réduction relative compare la baisse à la valeur de départ.","Le taux de retours passe de 20 % à 15 % : baisse de 5 points, ou 5 ÷ 20 = 25 % de réduction relative.","Un taux passe de 10 % à 8 %. Quelle est sa réduction relative ?",["2 %","20 %","80 %"],1,"(10 − 8) ÷ 10 = 0,20 ; baisse de 2 points et de 20 % relativement."],
- ["F03","Lire un tableau et une série dans le temps","Une ligne représente une observation. Une colonne contient une caractéristique. Mets toujours les observations dans l'ordre réel avant de chercher une évolution.","Lundi : 3 défauts sur 30 ; mardi : 4 sur 80. Mardi a plus de défauts, mais un taux plus faible (5 % contre 10 %).","Quel jour présente le taux le plus élevé ?",["Lundi","Mardi","Impossible de comparer"],0,"3/30 = 10 %, contre 4/80 = 5 %. Les volumes importent."],
+ ["F03","Lire un tableau et une série dans le temps","Une ligne représente une observation. Une colonne contient une caractéristique. Mets toujours les observations dans l'ordre réel avant de chercher une évolution.","Lundi : 3 dossiers défectueux sur 30 ; mardi : 4 sur 80. Mardi a plus de dossiers défectueux, mais un taux plus faible (5 % contre 10 %).","Quel jour présente le taux le plus élevé ?",["Lundi","Mardi","Impossible de comparer"],0,"3/30 = 10 %, contre 4/80 = 5 %. Les volumes importent."],
  ["F04","Moyenne, valeur centrale et dispersion","La moyenne additionne puis divise. La médiane est la valeur du milieu après tri (ou la moyenne des deux centrales si le nombre de données est pair). La dispersion décrit à quel point les valeurs sont éloignées les unes des autres.","Durées : 2, 4, 6 minutes. Moyenne 4, médiane 4, étendue 6 − 2 = 4 minutes.","Quelle série est plus dispersée : A = 4, 5, 6 ; B = 1, 5, 9 ?",["A","B","Les deux pareil"],1,"Même moyenne (5), mais étendue de 2 pour A et de 8 pour B."],
- ["F05","Comprendre les symboles et les calculs","Une lettre représente un nombre : n est souvent le nombre d'observations. Un carré multiplie un nombre par lui-même ; une racine carrée inverse ce calcul pour les valeurs positives. Σ veut dire additionner.","Si n=3 et les écarts sont −2, 0, 2, la somme des carrés est 4 + 0 + 4 = 8. La racine carrée de 9 vaut 3.","Si la moyenne des carrés des écarts vaut 16, quelle est sa racine carrée ?",["8","4","256"],1,"4 × 4 = 16. L'écart-type est la racine carrée de la variance."],
- ["F06","Probabilité, population et échantillon","Une probabilité va de 0 (impossible) à 1 (certain). La population est l'ensemble qui t'intéresse ; l'échantillon est la partie réellement observée. Une estimation peut varier d'un échantillon à l'autre.","Tu contrôles 20 dossiers sur 200. Deux présentent un défaut : fréquence observée 10 %. Ce n'est pas une certitude que toute la population a exactement 10 % de défauts.","Que représentent les 20 dossiers ?",["La population entière","L'échantillon","Une preuve de causalité"],1,"Les 20 dossiers sont l'échantillon. Les 200 constituent la population étudiée."]
+ ["F05","Comprendre les symboles et les calculs","Une lettre représente un nombre : n est souvent le nombre d'observations. Un carré multiplie un nombre par lui-même ; une racine carrée donne la valeur non négative dont le carré est le nombre de départ. Σ veut dire additionner.","Si n=3 et les écarts sont −2, 0, 2, la somme des carrés est 4 + 0 + 4 = 8. La racine carrée de 9 vaut 3.","Si la moyenne des carrés des écarts vaut 16, quelle est sa racine carrée ?",["8","4","256"],1,"4 × 4 = 16. L'écart-type est la racine carrée de la variance."],
+ ["F06","Probabilité, population et échantillon","Une probabilité va de 0 à 1. Pour les issues finies équiprobables, 0 signifie impossible et 1 certain ; ce raccourci ne s’applique pas à tous les modèles continus. La population est l'ensemble qui t'intéresse ; l'échantillon est la partie réellement observée. Une estimation peut varier d'un échantillon à l'autre.","Tu contrôles 20 dossiers sur 200. Deux présentent un défaut : fréquence observée 10 %. Ce n'est pas une certitude que toute la population a exactement 10 % de défauts.","Que représentent les 20 dossiers ?",["La population entière","L'échantillon","Une preuve de causalité"],1,"Les 20 dossiers sont l'échantillon. Les 200 constituent la population étudiée."]
 ];
 const GUIDED_GROUPS=[
  ["Se lever · Les outils de base","Repartir de zéro : calculer et lire des données sans jargon.","F01 F02 F03 F04 F05 F06"],
@@ -522,26 +522,350 @@ const GUIDED_BRIDGES={
  M14:["R(t) signifie probabilité de dépasser le temps t sans première défaillance. F(t) = probabilité cumulée de défaillance avant ou à t. Leur somme vaut 1 sous ce modèle."],
  C06:["CUSUM additionne les écarts selon une règle ; EWMA donne davantage de poids aux données récentes via une moyenne pondérée. Ces outils viennent après la carte de contrôle classique."]
 };
+// Socle mathématique v2 : micro-leçons et exemples originaux, données fictives.
+const MF_LESSONS={
+F01:[
+["Nombres, unités et opérations","Commence par compter des objets. Un nombre donne une quantité ; l’unité dit ce que l’on compte. Additionner (add) réunit des quantités de même nature ; soustraire (subtract) retire ou compare ; multiplier (multiply) répète des groupes ; diviser (divide) partage en groupes égaux. Une division par zéro n’a pas de résultat défini : on ne peut pas répartir entre zéro groupe.","Pour a + b ou a − b, a est la quantité de départ et b celle ajoutée ou retirée. a × b signifie ici a groupes de b. a ÷ b signifie a objets partagés en b groupes (b ≠ 0). Vérifie une division par la multiplication inverse.",
+["Courses : 7 pommes + 5 pommes = 12 pommes. Tu en manges 3 : 12 − 3 = 9 pommes. Additionner 9 pommes et 4 euros n’a pas de sens sans conversion.",
+"Garage : 4 tiroirs de 6 clés. 6 + 6 + 6 + 6 = 24, donc 4 × 6 = 24 clés. Si 24 clés sont distribuées à 3 personnes, 24 ÷ 3 = 8 clés/personne ; 8 × 3 = 24 confirme le partage.",
+"Maintenance : 6 caisses de 8 pièces, plus 3 pièces isolées. D’abord 6 × 8 = 48, puis 48 + 3 = 51 pièces. (6 + 3) × 8 = 72 répondrait à une autre question."],
+[["5 boîtes de 4 filtres et 2 filtres à part : combien ?","5 × 4 = 20 ; 20 + 2 = 22 filtres."],["36 masques pour 4 équipes à parts égales ?","36 ÷ 4 = 9 masques par équipe ; 9 × 4 = 36."]]],
+["Comprendre les décimales et l’arrondi","Une virgule sépare unités et fractions d’unité. Dans 12,34, le 1 vaut dix, le 2 deux unités, le 3 trois dixièmes, le 4 quatre centièmes. Un zéro final après la virgule ne change pas la valeur. Aligne les virgules pour ajouter ou soustraire. Pour arrondir au centième, regarde le chiffre des millièmes : si au moins 5, augmente d’une unité le chiffre des centièmes ; sinon conserve-le. Pour les nombres positifs, c’est la convention scolaire utilisée ici.","1 unité = 10 dixièmes = 100 centièmes. 1 heure = 60 minutes (pas 100). Un centième d’heure = 0,6 minute. 1 m = 100 cm. Un arrondi (rounding) ne remplace pas la valeur exacte dans les calculs suivants.",
+["Prix : 2,35 € + 1,70 € = 4,05 €. Centièmes : 5 + 0 = 5 ; dixièmes : 3 + 7 = 10, soit une unité reportée ; unités : 2 + 1 + 1 = 4.",
+"Temps : 1,5 heure = 1 heure + 0,5 × 60 minutes = 1 h 30 min. 1 h 15 min = 1 + 15/60 = 1,25 heure.",
+"Mesure : une longueur de 1,237 m arrondie au centième vaut 1,24 m, car le millième est 7. Pour convertir en cm, 1,237 × 100 = 123,7 cm ; n’arrondis pas d’abord à 1,24 m."],
+[["0,7 ou 0,65 : lequel est le plus grand ?","0,70 > 0,65 : 70 centièmes contre 65."],["2,25 heures en minutes ?","2 × 60 + 0,25 × 60 = 120 + 15 = 135 min."]]],
+["Fractions : partager, simplifier, calculer","Une fraction décrit un nombre de parts égales. Dans 3/4, 3 est le numérateur (numerator), 4 le dénominateur (denominator) : 3 parts parmi 4 égales. Le dénominateur ne peut pas être zéro. Multiplier ou diviser les deux termes par un même nombre non nul conserve la fraction. Pour ajouter, exprime les parts avec le même dénominateur.","a/b = a ÷ b. a/b + c/b = (a+c)/b ; pour des dénominateurs différents, cherche un dénominateur commun. Multiplier des fractions : (a/b) × (c/d) = ac/bd. Diviser par une fraction non nulle : multiplier par son inverse.",
+["Pizza : 3/4 = 75/100, car 4 × 25 = 100 et 3 × 25 = 75. Donc 3/4 = 0,75. Autre méthode : partager 300 centièmes entre 4 donne 75 centièmes ; 3 ÷ 4 = 0,75.",
+"Repas : 1/2 + 1/4. Une moitié vaut 2/4 ; 2/4 + 1/4 = 3/4. On n’ajoute pas les dénominateurs : 2/6 serait faux.",
+"Stock : réserve 2/3 de 12 filtres : 12 ÷ 3 = 4 filtres par tiers ; 4 × 2 = 8. Diviser 3/4 par 1/4 revient à demander combien de quarts entrent dans trois quarts : 3."],
+[["Simplifie 6/24 puis écris-le en décimal.","Divise par 6 : 1/4. 1/4 = 25/100 = 0,25."],["1/3 + 1/6 ?","1/3 = 2/6 ; 2/6 + 1/6 = 3/6 = 1/2."]],"fraction"],
+["Nombres signés et ordre des opérations","Une valeur négative est située à gauche de zéro sur une droite numérique. Elle peut désigner une température ou un écart, et non un nombre physique de pièces. Une différence réelle − prévue peut être négative. Soustraire un négatif revient à ajouter son opposé. En calcul, traite parenthèses, puissances, multiplications/divisions de gauche à droite, puis additions/soustractions de gauche à droite. Les puissances seront expliquées en F05.","a − b peut être négatif ; −(−b) = b. Produit de deux nombres de même signe : positif (s’ils ne sont pas nuls). Produit de signes différents : négatif. La règle des signes vaut aussi pour la division (diviseur non nul).",
+["Température : −3 °C + 5 °C = 2 °C. Depuis −3, avance de cinq graduations vers la droite. Il ne faut pas additionner 3 + 5 sans le signe.",
+"Budget : prévu 12 €, réel 9 €. Écart = réel − prévu = 9 − 12 = −3 €. Trois euros sous le budget. À l’inverse 15 − 12 = +3 €.",
+"Calcul : 8 − 2 × 3 = 8 − 6 = 2. Avec parenthèses (8 − 2) × 3 = 6 × 3 = 18. −2 × −3 = 6, mais −2 × 3 = −6."],
+[["−4 + 7 ?","En partant de −4, avancer de 7 donne 3."],["3 + 12 ÷ 4 × 2 ?","12 ÷ 4 = 3 ; 3 × 2 = 6 ; 3 + 6 = 9."]]],
+["Pourcentages et proportionnalité","Un pourcentage (percent) exprime une proportion pour cent. Commence par identifier le total et les cas concernés. Une règle de trois fonctionne lorsque le rapport reste constant (p. ex. prix unitaire inchangé). Un taux de pièces non conformes compte chaque pièce au plus une fois ; plusieurs défauts sur une même pièce donnent un autre indicateur.","p = (a ÷ b) × 100 : a = cas répondant au critère, b = total non nul, p = pourcentage. Pour trouver le nombre correspondant à p %, calcule b × p/100. Pour un ratio constant, prix unitaire = coût ÷ quantité.",
+["Sur 20 œufs, 5 cassés. 5 ÷ 20 = 1/4 = 0,25 ; 0,25 × 100 = 25 %. Sur 100 œufs, la même proportion correspondrait à 25 œufs, sans garantir un futur résultat.",
+"Prix : 4 filtres coûtent 20 €. 20 ÷ 4 = 5 €/filtre. À prix constant, 7 filtres coûtent 7 × 5 = 35 €. Avec frais fixes, la relation n’est plus proportionnelle.",
+"Ordres EAM fictifs : 500 ordres et 90 retours distincts. 90 ÷ 500 = 0,18, soit 18 %. Cible 7 % : 500 × 7/100 = 35 retours. Gain visé : 90 − 35 = 55 retours de moins, à volume constant."],
+[["9 dossiers incomplets sur 60 : quel pourcentage ?","9 ÷ 60 = 0,15 ; × 100 = 15 %."],["15 % de 80 équipements ?","80 × 15 ÷ 100 = 12 équipements."]]]
+],
+F02:[
+["Comparer en unités et en pourcentage","Avant/après : la différence signée est la valeur finale moins la valeur initiale. La différence en valeur absolue ne conserve pas le signe ; le sens doit alors être indiqué. La variation relative rapporte la différence à la valeur de départ. Le calcul usuel suppose un départ strictement positif ; avec zéro ou des valeurs négatives, privilégie la différence avec une interprétation adaptée.","Δ = après − avant ; Δ se lit delta (écart). Variation relative (%) = (Δ ÷ avant) × 100, pour avant > 0. Si elle est négative, il y a baisse ; si elle est positive, hausse.",
+["Courses : 50 € devient 40 €. Δ = 40 − 50 = −10 €. −10 ÷ 50 = −0,2 ; × 100 = −20 %. C’est une baisse de 20 %.",
+"Trajet : 20 min devient 25 min. Δ = 5 min ; 5 ÷ 20 = 0,25 ; × 100 = 25 % d’augmentation. Diviser par 25 répondrait à une autre question.",
+"Pièces manquantes : 0 devient 4. Δ = +4 pièces. La variation relative n’est pas définie car sa division par zéro est impossible. Dire « +400 % » serait inventé."],
+[["Durée 30 min puis 24 min : différence signée et variation ?","24 − 30 = −6 min ; −6 ÷ 30 × 100 = −20 %."],["Budget 80 € puis 100 € ?","Δ = +20 € ; 20 ÷ 80 × 100 = +25 %."]]],
+["Points de pourcentage et variations successives","Lorsqu’on compare deux pourcentages, la différence brute s’exprime en points de pourcentage (percentage points). La variation relative est encore une proportion de la valeur initiale. Une hausse puis une baisse du même pourcentage ne s’annulent pas car la base change.","Points = p_final − p_initial. Variation relative (%) = (p_final − p_initial)/p_initial × 100, si p_initial > 0. Pour multiplier un prix par une hausse de r %, multiplie par 1+r/100 ; baisse de r % : 1−r/100.",
+["Taux de 20 % à 15 % : 15 − 20 = −5 points. −5 ÷ 20 × 100 = −25 % relativement. Une baisse relative de seulement 5 % donnerait 20 × 0,95 = 19 %.",
+"100 € + 10 % : 100 × 1,10 = 110 €. Puis −10 % : 110 × 0,90 = 99 €. Perte totale de 1 €, soit −1 %.",
+"Objectif EAM : 18 % vers 7 %. Différence = −11 points. Baisse relative visée = 11 ÷ 18 × 100 ≈ 61,1 %. Cela ne prouve pas une amélioration réelle : c’est une cible fictive."],
+[["Taux de 12 % à 9 % : baisse en points et relative ?","−3 points ; −3 ÷ 12 × 100 = −25 %."],["200 € puis +20 % puis −20 % ?","200 × 1,20 = 240 ; 240 × 0,80 = 192 €."]]],
+["Comparer des volumes et des définitions","Un taux ne compare que des situations définies de la même façon : unité, période, critère et population. Un retour répété d’un même ordre est une occurrence supplémentaire mais pas forcément un ordre supplémentaire. Une hausse de volume peut accroître le nombre de problèmes malgré une amélioration du taux.","Taux d’unités défectueuses = (unités avec ≥1 défaut ÷ unités contrôlées) × 100. Défauts par unité = nombre total de défauts ÷ nombre d’unités (peut dépasser 1).",
+["Atelier A : 8 retours sur 40 = 20 %. Atelier B : 12 sur 100 = 12 %. B a plus de retours mais une moindre proportion ; il faut aussi comparer types de demandes et période.",
+"Sur 10 appareils, 2 sont non conformes, chacun avec 3 anomalies. 2/10 × 100 = 20 % d’appareils non conformes ; 6/10 = 0,6 anomalie/appareil. Ce ne sont pas des taux interchangeables.",
+"Stock : 5 ruptures sur 50 références = 10 % ; 6 sur 120 = 5 %. Le compteur augmente de 1, mais le taux diminue de 5 points. Préciser le sens de « référence en rupture »."],
+[["4 dossiers défectueux sur 80, 9 erreurs au total : taux de dossiers défectueux ?","4 ÷ 80 × 100 = 5 % ; 9 ÷ 80 = 0,1125 erreur/dossier."],["Passage de 4/20 à 6/60 : quel taux est le plus élevé ?","4/20 = 20 % ; 6/60 = 10 %. Le premier."]]]
+],
+F03:[
+["Lire un tableau : titres, unités et dénominateurs","Une ligne représente une observation ou un groupe. Une colonne représente une variable (une caractéristique mesurée). Lis d’abord les en-têtes, puis les unités et le périmètre. Une case vide n’est pas forcément zéro : elle peut être manquante. Pour comparer une proportion, prends le total de la même ligne.","Taux = cas/total × 100. Total de deux groupes disjoints = total A + total B. Une moyenne simple additionne des valeurs puis divise par leur nombre : cette notion sera développée en F04.",
+["Le tableau ci-dessous présente 3 jours fictifs. Lundi : 3 dossiers incomplets sur 30, soit 10 %. Mardi : 4 sur 80, soit 5 %. Mercredi : 2 sur 40, soit 5 %.",
+"Total : (3 + 4 + 2) = 9 dossiers incomplets sur (30 + 80 + 40) = 150 dossiers ; 9 ÷ 150 × 100 = 6 %. Ne divise pas 9 par 3 jours pour obtenir un pourcentage.",
+"Mardi et mercredi ont le même taux mais pas le même volume. Si la colonne des cas mercredi est vide, le total des cas n’est pas connu ; ne transforme pas cette case en zéro."],
+[["Jeudi 6 cas sur 60 : taux ?","6 ÷ 60 × 100 = 10 %."],["Le tableau donne 30 + 80 + 40 dossiers. Combien ?","150 dossiers."]],"table"],
+["Lire les graphiques : barres, courbes, histogrammes","Un graphique traduit des nombres en positions ou longueurs. Axe horizontal : catégories, temps ou mesure ; axe vertical : quantité et unité. Lis les graduations avant de comparer. Les barres de comparaison démarrent normalement à zéro ; pour une courbe, un axe resserré peut être justifié mais doit rester explicite. L’histogramme représente des classes numériques adjacentes, non des catégories : les classes de cet exemple ont toutes une largeur égale.","Fréquence d’une classe = nombre de valeurs dans l’intervalle. Les bornes [a,b[ incluent a et excluent b : cela évite de compter deux fois une valeur frontière.",
+["Barres du tableau : 30, 80 et 40 dossiers. La deuxième barre représente 80, et non 80 %. Mardi a le plus grand volume.",
+"Courbe : délais moyens par semaine 8, 6, 9 et 5 minutes. De semaine 1 à 2, −2 min ; puis +3 ; puis −4. Ce n’est pas une baisse monotone (toujours décroissante).",
+"Histogramme : durées 1, 2, 3, 5, 6, 7, 9, 10. Les classes [0,4[, [4,8[, [8,12[ comptent 3, 3, 2. Une durée de 4 irait dans la deuxième classe. Total 8 mesures."],
+[["Quel graphique pour suivre le temps de réparation chaque semaine ?","Courbe chronologique, avec axe semaine et durée."],["Dans les classes [0,4[ et [4,8[, où placer 4 ?","Dans [4,8[ seulement."]],"graphs"],
+["Taux global : pourquoi pondérer ?","La moyenne simple des taux ne représente le taux global que dans certains cas, notamment quand les volumes sont égaux. Un taux global est une moyenne pondérée (weighted average) des taux, avec poids proportionnels aux effectifs, à condition que les groupes soient disjoints et comparables.","p_global = (a₁ + a₂)/(n₁ + n₂) × 100. a₁ et a₂ sont les cas, n₁ et n₂ les volumes. Formule équivalente : (n₁p₁+n₂p₂)/(n₁+n₂), avec p en pourcentage.",
+["Deux ateliers : 3/30 = 10 %, 4/80 = 5 %. Ensemble 7/110 × 100 ≈ 6,36 %, différent de (10+5)/2 = 7,5 %. Le deuxième atelier pèse davantage.",
+"Volumes égaux : 2/20 = 10 %, 6/20 = 30 %. Global 8/40 = 20 %. Ici la moyenne simple (10+30)/2 = 20 % fonctionne.",
+"Effet du mix (paradoxe de Simpson) : avant, A 8/10=80 %, B 10/100=10 %, global 18/110≈16,36 %. Après, A 70/100=70 %, B 0/10=0 %, global 70/110≈63,64 %. Les deux taux baissent, le taux global augmente parce que le mix a changé. Vérifie les catégories."],
+[["2 sur 10 et 3 sur 90 : global ?","5 ÷ 100 × 100 = 5 %."],["5 sur 50 et 1 sur 10 : global ?","6 ÷ 60 × 100 = 10 %. Les taux sont égaux."]]]
+],
+F04:[
+["Moyenne arithmétique : partager le total","La moyenne (mean) répond à la question : si toutes les observations étaient remplacées par une valeur identique sans changer le total, quelle serait cette valeur ? Elle n’a pas besoin d’être une observation réellement présente. Une valeur très élevée ou basse peut fortement la déplacer.","Moyenne = somme des valeurs ÷ nombre de valeurs. x̄ (x barre) désigne la moyenne d’échantillon ; n = nombre de valeurs, n ≥ 1. Les observations doivent être mesurées dans la même unité.",
+["Courses : dépenses 4 €, 6 €, 8 €. Total = 18 €. Trois achats : 18 ÷ 3 = 6 € en moyenne.",
+"Trajets : 2, 4, 4, 10 min. Total 20 min ; 20 ÷ 4 = 5 min. Aucun trajet n’a duré 5 min, c’est normal.",
+"Atelier : 2, 4, 4, 50 min. Total 60 ; ÷ 4 = 15 min. Le chiffre de 50 peut signaler une panne réelle : vérifier le contexte, ne pas l’effacer automatiquement."],
+[["4, 7, 10 : moyenne ?","(4+7+10) ÷ 3 = 21 ÷ 3 = 7."],["6, 8, 10, 12 : moyenne ?","36 ÷ 4 = 9."]]],
+["Médiane et mode : deux autres façons de résumer","La médiane (median) partage les données ordonnées en deux moitiés : au moins la moitié des observations sont ≤ à la médiane et au moins la moitié ≥ à elle. Si n impair, prends la valeur centrale ; si n pair, moyenne des deux centrales. Le mode (mode) est une valeur de fréquence maximale ; selon la convention, une série sans répétition n’a pas de mode informatif. Plusieurs valeurs peuvent avoir la même fréquence maximale.","Trie d’abord. Pour n impair, rang (n+1)/2 ; pour n pair, rangs n/2 et n/2+1. Une moyenne de deux valeurs a le même mécanisme : addition puis division par 2.",
+["3, 9, 1 → trier 1, 3, 9. n = 3 ; (3+1)/2 = 2 ; médiane = valeur de rang 2 = 3.",
+"9, 2, 5, 4 → trier 2, 4, 5, 9. Rangs 2 et 3 : 4 et 5 ; (4+5)/2 = 4,5. Pas de mode unique.",
+"Durées 2, 4, 4, 50 : médiane (4+4)/2 = 4 ; mode 4 ; moyenne 15. La médiane résiste mieux à l’extrême, la moyenne reflète la consommation totale de temps."],
+[["8, 3, 4, 12, 4 : médiane et mode ?","Tri 3,4,4,8,12 ; médiane 4, mode 4."],["1, 1, 2, 3, 3 : modes ?","1 et 3, chacun deux fois."]]],
+["Dispersion, étendue et quartiles","La dispersion (spread) décrit combien les valeurs varient. L’étendue est rapide mais dépend de deux extrêmes. Les quartiles séparent les observations ordonnées en quatre parties approximatives ; plusieurs conventions existent. Ici, pour un nombre pair, on calcule Q1 comme médiane de la moitié basse, Q3 comme médiane de la moitié haute. L’écart interquartile mesure l’étendue de la moitié centrale au sens des quartiles.","Étendue = maximum − minimum. IQR (interquartile range) = Q3 − Q1. Toutes ces mesures restent dans l’unité initiale. Ne compare pas des minutes et des heures sans conversion.",
+["Trajets A 4,5,6 : moyenne 5, étendue 6−4 = 2 min. B 1,5,9 : moyenne 5, étendue 9−1 = 8 min. Même centre, étalement différent.",
+"Durées triées 1,2,3,4,5,6,7,30. Q1 = (2+3)/2 = 2,5 ; Q3 = (6+7)/2 = 6,5 ; IQR = 4 min ; étendue = 29 min.",
+"Deux ateliers : A 8,8,8,8 ; B 5,7,9,11. Moyennes A 8, B (5+7+9+11)/4 = 8. Étendues A 0, B 6. Il faut investiguer la variabilité de B avant de conclure sur sa performance."],
+[["4,4,5,9 : étendue ?","9 − 4 = 5."],["2,4,6,8,10,12,14,16 : Q1, Q3 et IQR selon la convention ci-dessus ?","Q1=(4+6)/2=5 ; Q3=(12+14)/2=13 ; IQR=8."]],"dots"],
+["Lire et interpréter les écarts signés","Pour comprendre la variance, calcule la différence entre chaque valeur et la moyenne. Le signe indique le côté de la moyenne. À moyenne exacte, la somme des écarts signés vaut zéro : ce n’est donc pas une mesure de dispersion. Une distance absolue enlève le signe ; une autre méthode met chaque écart au carré, étudié en F05.","Écart individuel = observation − moyenne. |a| désigne la valeur absolue de a, sa distance à zéro. Un écart négatif ne signifie pas une erreur de mesure.",
+["Durées 2,4,6 : moyenne 4. Écarts 2−4 = −2, 4−4 = 0, 6−4 = +2. Somme 0 alors que les trajets diffèrent.",
+"Temps de maintenance 5,7,12 : moyenne (5+7+12)/3 = 8. Écarts −3, −1, +4 ; somme 0. Distances 3, 1, 4 ; total des distances 8 min.",
+"Une durée inférieure de 2 min à la moyenne n’est pas forcément meilleure : elle peut correspondre à un équipement plus simple à maintenir. Vérifier le niveau de service et la comparabilité."],
+[["Valeurs 3,5,7 ; écart de 3 à la moyenne ?","Moyenne 5 ; 3−5=−2."],["Valeurs 2,8 ; écarts signés ?","Moyenne 5 ; −3 et +3."]]]
+],
+F05:[
+["Puissances, racines et parenthèses","Un exposant indique combien de fois la base est multipliée par elle-même. Le carré sert à traiter des distances de part et d’autre de zéro de la même façon. La racine carrée d’un nombre positif ou nul est la valeur non négative dont le carré donne ce nombre.","a² = a × a. √b = r si r ≥ 0 et r² = b. (−a)² = a² mais −a² = −(a²). Les racines ne se distribuent pas sur une somme : √(a+b) n’est pas en général √a+√b.",
+["3² = 3×3 = 9. Attention : 3×2 = 6 n’est pas le carré. 2³ = 2×2×2 = 8.",
+"(−3)² = (−3)×(−3) = 9. −3² = −(3×3) = −9. Les parenthèses décident quelle quantité est élevée au carré.",
+"√25 = 5 car 5×5 = 25. Pour √(8/3), calcule le quotient entier 8/3 puis sa racine : ≈1,633 (pas √8 ÷ 3 ≈0,943)."],
+[["(−4)² ?","16."],["√49 et 2³ ?","7 et 8."]]],
+["Équations : garder la balance équilibrée","Une équation affirme que deux expressions sont égales. Une inconnue est un nombre à déterminer. Toute addition, soustraction ou multiplication par un nombre non nul, réalisée des deux côtés, conserve l’équivalence (de même pour la division non nulle). Cette technique permet d’isoler une quantité recherchée.","x + a = b ⇒ x = b − a. ax = b ⇒ x = b/a, si a ≠ 0. Vérifie toujours en remplaçant x dans l’équation initiale.",
+["x + 3 = 10. Retire 3 aux deux membres : x = 7. Vérification 7 + 3 = 10.",
+"4x = 20. Divise les deux membres par 4 : x = 5. Vérification 4×5 = 20. 4x signifie 4 fois x.",
+"3x + 2 = 17. Soustrais 2 : 3x = 15. Divise par 3 : x = 5. Contexte : trois pièces au même prix plus 2 € de frais ; chaque pièce coûte 5 €."],
+[["x − 4 = 11 ?","Ajoute 4 : x = 15."],["5x + 10 = 40 ?","5x = 30 ; x = 6."]]],
+["Variance de population : construire le calcul","La variance (variance) est une moyenne de distances au carré par rapport à la moyenne, lorsque la population finie entière est connue. Mettre au carré empêche les écarts opposés de s’annuler, et pénalise davantage les grands écarts. L’écart-type (standard deviation) ramène la quantité dans l’unité d’origine. Ce n’est pas la distance moyenne absolue.","μ (mu) = moyenne de population ; N = nombre d’observations de population ; xᵢ = iᵉ mesure ; Σ = somme sur toutes les mesures. σ² (sigma carré) = Σ(xᵢ−μ)²/N ; σ = √(σ²). Chaque symbole correspond à une colonne ou une opération du tableau.",
+["Trois durées 2,4,6 : μ = 12/3 = 4. Écarts −2,0,+2. Carrés 4,0,4 ; Σ = 8. N=3 ; σ² = 8/3 ≈ 2,667 min². σ = √(8/3) ≈ 1,633 min.",
+"Population 5,5,5 : μ = 5 ; trois écarts 0 ; variance 0/3 = 0 ; σ = 0. Pas de variation dans ces mesures.",
+"Population 2,6 : μ = (2+6)/2 = 4 ; carrés 4 et 4 ; variance 8/2 = 4 min² ; σ = 2 min. Une dispersion exprimée en minutes aide à comparer les processus comparables."],
+[["Population 1,3,5 : variance (exacte) et écart-type ?","μ=3 ; carrés 4,0,4 ; σ²=8/3 ; σ≈1,633."],["Population 6,10 : écart-type ?","μ=8 ; carrés 4 et 4 ; 8/2=4 ; √4=2."]],"variance"],
+["Échantillon : pourquoi diviser par n−1 ?","Un échantillon est une partie observée de la population. Lorsque sa moyenne estime une moyenne inconnue, les écarts à cette moyenne calculée ont une contrainte : ils totalisent zéro ; le dernier est déterminé par les autres. Pour des observations indépendantes de même distribution et de variance finie, diviser la somme des carrés par n−1 donne un estimateur sans biais de la variance de population. Ce n’est pas une garantie que l’écart-type s est sans biais. Ne pas utiliser n−1 pour décrire une population entière.","x̄ = moyenne de l’échantillon ; n = taille (n ≥ 2) ; s² = Σ(xᵢ−x̄)²/(n−1) ; s=√(s²). Un degré de liberté est ici perdu par estimation de la moyenne.",
+["Échantillon 2,4,6 : x̄=4 ; somme des carrés 8 ; n−1 = 3−1 = 2. s²=8/2=4 min² ; s=2 min. Population identique : σ≈1,633 min. Même données, but différent.",
+"Échantillon 1,5 : moyenne 3 ; écarts −2 et 2 ; carrés 4+4=8 ; n−1=1 ; s²=8 ; s=√8≈2,828 min. Une seule observation ne permet pas ce calcul.",
+"Ordres de maintenance : trois durées d’un mois ne suffisent pas à garantir une étude représentative. La correction n−1 corrige un biais mathématique sous hypothèses ; elle ne corrige ni sélection biaisée, ni dépendance entre observations."],
+[["Échantillon 3,5,7 : s² et s ?","x̄=5 ; somme des carrés=8 ; n−1=2 ; s²=4 ; s=2."],["Pour n=1, peut-on calculer s² avec n−1 ?","Non : le dénominateur serait zéro."]]]
+],
+F06:[
+["Probabilité, fréquence et événement","Un événement (event) est une condition sur un résultat incertain. Une probabilité P(A) varie de 0 à 1. Dans les exemples finis où chaque issue a une probabilité positive, 0 signifie impossible et 1 certain. Dans un modèle continu, une valeur exacte peut avoir probabilité 0 sans être logiquement impossible. Une fréquence observée décrit les données, pas nécessairement la probabilité vraie.","Dans un modèle d’issues équiprobables fini, P(A) = nombre d’issues favorables ÷ nombre d’issues possibles. Complément Aᶜ = événement « pas A » : P(Aᶜ)=1−P(A).",
+["Pièce équilibrée : une issue pile sur deux, P(pile)=1/2=0,5=50 %. Dix lancers avec six piles : fréquence 6/10=60 %, pas une preuve de biais.",
+"Dé équilibré : P(6)=1/6≈16,7 %. P(pas 6)=5/6≈83,3 %. Ensemble 100 %.",
+"Retard : modèle hypothétique P(retard)=0,2. P(pas retard)=1−0,2=0,8. Ce modèle ne prédit pas exactement 2 retards sur chaque groupe de 10."],
+[["Dé équilibré : probabilité d’un nombre pair ?","3 issues (2,4,6) sur 6 : 1/2."],["P(A)=0,35 ; P(pas A) ?","1−0,35=0,65."]]],
+["Probabilités conditionnelles et arbre","Une probabilité conditionnelle (conditional probability) tient compte d’une information connue. P(B|A) se lit « probabilité de B sachant A ». Elle change le groupe de référence. Deux événements sont indépendants si connaître l’un ne change pas la probabilité de l’autre (lorsqu’elle est définie). Pour une intersection, suis la branche et multiplie ; pour des chemins disjoints qui conduisent au même résultat, additionne.","P(B|A)=P(A et B)/P(A), si P(A)>0. P(A et B)=P(A)×P(B|A). Si indépendants, P(B|A)=P(B).",
+["Dans un sac : 2 rouges et 3 bleues. Sans remise : P(rouge d’abord)=2/5 ; s’il est rouge, P(rouge ensuite)=1/4 ; deux rouges = 2/5×1/4=1/10=10 %.",
+"Avec remise et mélange : P(rouge ensuite|rouge d’abord)=2/5 ; deux rouges = (2/5)²=4/25=16 %. Remise implique ici indépendance dans le modèle.",
+"Sur 100 ordres, 40 préventifs, dont 8 incomplets ; 60 correctifs dont 3 incomplets. P(incomplet|préventif)=8/40=20 %. P(préventif et incomplet)=8/100=8 %. P(incomplet)=(8+3)/100=11 %. Corrélation de catégorie, pas démonstration de cause."],
+[["Sac 3 rouges et 2 bleues : deux bleues sans remise ?","2/5×1/4=1/10=10 %."],["Sur 30 dossiers urgents, 6 incomplets. P(incomplet|urgent) empirique ?","6/30=0,2=20 %."]],"tree"],
+["Distributions discrètes et continues","Une variable aléatoire associe un nombre à chaque résultat. Une distribution (distribution) décrit les probabilités des valeurs ou régions. Discrète : valeurs séparées, p. ex. nombre de pannes. Continue : durée idéalisée, p. ex. toute valeur entre 0 et 1. Pour le continu, la probabilité correspond à l’aire sous une densité sur un intervalle, non à la hauteur seule. La loi normale est un modèle continu symétrique en cloche ; elle n’est pas adaptée à toute donnée.","En discret, les probabilités sont non négatives et leur somme vaut 1. En continu, l’aire totale vaut 1. Dans une normale exacte, environ 68 % sont à moins d’un écart-type de μ ; environ 95 % à moins de deux.",
+["Deux pièces équilibrées indépendantes : FF, FP, PF, PP ont chacune 1/4. X=nombre de piles : P(0)=1/4, P(1)=2/4, P(2)=1/4. Somme=1.",
+"Durée uniforme idéale entre 0 et 10 minutes : l’intervalle [2,5] occupe 3 min sur 10 ; P=3/10=30 %. P(X=5)=0 dans ce modèle, bien que 5 soit une valeur possible.",
+"Si les mesures normales ont μ=20 min et σ=2 min, environ 68 % se trouvent entre 18 et 22, et environ 95 % entre 16 et 24. Ces proportions ne sont pas garanties si les données sont asymétriques, multimodales ou dépendantes."],
+[["Deux pièces équilibrées et indépendantes : P(exactement une pile) ?","2 séquences sur 4 : 1/2."],["Uniforme continue de 0 à 20, P(entre 5 et 10) ?","Longueur 5/20 = 0,25."]],"distribution"],
+["Échantillonnage et biais","La population (population) doit être délimitée dans le temps et par type d’unité. Un échantillon (sample) est un sous-ensemble observé ; le hasard contribue à éviter une sélection systématique mais ne garantit pas une représentation parfaite. Un paramètre décrit la population ; une statistique calculée sur l’échantillon l’estime. Biais (bias) = erreur systématique ; variabilité d’échantillonnage = fluctuations entre tirages.",
+"Proportion observée p̂ = k/n (p chapeau), k = nombre de cas, n = nombre observé. Moyenne d’échantillon x̄ = somme/n. La précision dépend notamment de n, de la variabilité et du plan de collecte.",
+["Population 200 dossiers du mois, échantillon de 20 tirés au hasard, 2 incomplets : p̂=2/20=0,10. La proportion exacte des 200 reste inconnue.",
+"Deux échantillons de 20 : 1 incomplet puis 3 incomplets → 5 % et 15 %. Ce changement peut venir du hasard, sans modification du processus.",
+"Ne sélectionner que les dossiers déjà clos peut exclure les plus problématiques. Un grand échantillon ainsi biaisé ne résout pas le problème. Définir critères et période, puis tirer au hasard dans la liste adaptée."],
+[["Population 800 ; 80 tirés ; 12 incomplets. p̂ en % ?","12 ÷ 80 × 100 = 15 %."],["Le plus gros échantillon est-il toujours sans biais ?","Non : la méthode de sélection et la qualité des mesures comptent."]]],
+["Intervalles de confiance : de l’estimation à l’incertitude","Un intervalle de confiance fréquentiste (confidence interval) est construit par une méthode dont la fréquence de couverture, lors de répétitions du plan sous ses hypothèses, atteint le niveau annoncé. Un paramètre fixe n’a pas 95 % de probabilité de se trouver dans l’intervalle déjà calculé. Dans cet exemple simplifié, mesures indépendantes normales, σ de population connue ; la moyenne d’échantillon varie d’un tirage à l’autre avec écart-type σ/√n (erreur standard, standard error). Le quantile 1,96 est fourni : il délimite environ 95 % d’une loi normale centrée réduite.","IC à 95 % pour μ dans ce modèle : x̄ ± 1,96 × σ/√n. x̄ = moyenne observée, σ = écart-type connu, n = taille ; ± donne deux bornes ; produit = marge d’erreur. Quand σ est inconnue, voir la loi t et A02, pas remplacer sans condition.",
+["Temps moyens fictifs : x̄=20 min, σ=4 min, n=16. √16=4 ; erreur standard 4/4=1 min ; marge=1,96×1=1,96 min. Bornes 20−1,96=18,04 et 20+1,96=21,96 min.",
+"Même σ=4, n=64 : √64=8 ; erreur standard 4/8=0,5 ; marge=0,98 min. Si x̄=20, IC [19,02 ; 20,98]. Quadrupler n divise ici la marge par deux.",
+"Si une procédure de couverture 95 % est répétée dans des conditions identiques, une grande série d’intervalles couvrira la moyenne fixe environ 95 % du temps. Le niveau ne mesure ni la conformité des pièces ni la probabilité d’une valeur exacte."],
+[["x̄=10, σ=2, n=4 : marge à 95 % ?","√4=2 ; erreur standard=2/2=1 ; marge=1,96."],["Si n passe de 16 à 64 avec σ constant, que devient la marge ?","Elle est divisée par deux dans ce modèle."]]],
+["Tests d’hypothèses : décider sans surinterpréter","Un test (hypothesis test) part d’une hypothèse nulle H₀ de référence et d’une alternative H₁ annoncées avant les observations. Le risque α est le taux maximal choisi de rejet de H₀ quand elle est vraie dans le modèle (erreur de type I). La p-valeur est une probabilité, sous H₀, d’un résultat au moins aussi extrême selon la statistique et le sens du test. Elle n’est pas la probabilité que H₀ soit vraie. Si p ≤ α, rejeter H₀ ; sinon ne pas la rejeter (pas la prouver). Le type II est le non-rejet d’une H₀ fausse ; son risque dépend de l’alternative.","Exemple exact unilatéral : H₀, pièce équilibrée avec lancers indépendants ; H₁, probabilité de pile supérieure à 1/2. Pour n piles sur n lancers, P(au moins n piles sous H₀) = (1/2)ⁿ. α=0,05 choisi d’avance.",
+["Quatre lancers tous pile : p=(1/2)⁴=1/16=0,0625. 0,0625 > 0,05 : ne pas rejeter H₀. Ce n’est pas une preuve que la pièce est équilibrée.",
+"Cinq lancers tous pile : p=1/32=0,03125. 0,03125 ≤ 0,05 : rejeter H₀ dans ce test unilatéral. Si le test est bilatéral (pile ou face favorisé), ici p=2/32=0,0625, conclusion différente. Choisir le sens avant les données.",
+"Projet EAM : H₀ « pas de baisse du taux de retours », H₁ « baisse ». Définir plan et risque avant analyse. Une p-valeur de 0,03 si calculée par un test approprié ne signifie pas 97 % de chances que la solution fonctionne ; vérifier taille de l’effet, IC, conditions et sécurité."],
+[["Test unilatéral précédent : 6 lancers indépendants, tous pile, p ?","(1/2)⁶=1/64=0,015625 ; rejeter au seuil 0,05."],["p=0,12, α=0,05 : conclusion ?","Ne pas rejeter H₀ ; elle n’est pas démontrée vraie."]]]
+]
+};
+
+const MF_SOURCES={
+ F01:[["OpenStax · Prealgebra 2e (2020), chapitres 1, 3–6","https://openstax.org/books/prealgebra-2e"]],
+ F02:[["OpenStax · Prealgebra 2e, chapitre 6 (pourcentages)","https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"]],
+ F03:[["NIST/SEMATECH · Histogramme, § 1.3.3.14","https://www.itl.nist.gov/div898/handbook/eda/section3/eda33e.htm"]],
+ F04:[["NIST/SEMATECH · Mesures de position, § 1.3.5.1","https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"],["NIST/SEMATECH · Mesures de dispersion, § 1.3.5.6","https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm"]],
+ F05:[["OpenStax · Prealgebra 2e, chapitres 2–3","https://openstax.org/books/prealgebra-2e"],["NIST/SEMATECH · Mesures de dispersion, § 1.3.5.6","https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm"]],
+ F06:[["MIT OCW · 18.05 Introduction to Probability and Statistics (printemps 2022)","https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/"],["NIST · Intervalles de confiance, § 7.1.4","https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm"],["NIST · Tests et intervalles, § 7.1.5","https://www.itl.nist.gov/div898/handbook/prc/section1/prc15.htm"]]
+};
+function mfTable(headers,rows,caption){
+ return '<div class="tablewrap"><table><caption>'+esc(caption)+'</caption><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,i)=>i===0?'<th scope="row">'+esc(v)+'</th>':'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function mfBars(labels,vals,maximum,caption,unit,adjacent=false){
+ return '<figure class="mf-figure"><figcaption>'+esc(caption)+'</figcaption><div class="mf-chart'+(adjacent?' mf-hist':'')+'" role="img" aria-label="'+esc(labels.map((l,i)=>l+': '+vals[i]+' '+unit).join('; '))+'"><div class="mf-axis"><span>'+maximum+'</span><span>'+maximum/2+'</span><span>0</span></div><div class="mf-bars">'+vals.map((v,i)=>'<div class="mf-bar-col"><div class="mf-bar-track"><div class="mf-bar" style="height:'+100*v/maximum+'%"><span>'+esc(v)+'</span></div></div><span class="mf-bar-label">'+esc(labels[i])+'</span></div>').join('')+'</div></div><small>'+esc(unit)+' · échelle à partir de zéro</small></figure>';
+}
+function mfVisual(key){
+ if(key==='fraction')return '<figure class="mf-figure"><figcaption>3 parts sur 4 = 75 parts sur 100 = 75 %</figcaption><div class="mf-fraction" role="img" aria-label="Trois quarts colorés sur quatre parts égales">'+[1,2,3,4].map(i=>'<span class="'+(i<=3?'filled':'')+'">1/4</span>').join('')+'</div><p>Chaque case est un quart. Trois cases colorées représentent trois quarts.</p></figure>';
+ if(key==='table')return mfTable(["Jour","Dossiers contrôlés","Dossiers incomplets","Taux"],[["Lundi",30,3,"10 %"],["Mardi",80,4,"5 %"],["Mercredi",40,2,"5 %"],["Total",150,9,"6 %"]],"Données EAM fictives : une ligne par jour");
+ if(key==='graphs')return mfBars(["Lun.","Mar.","Mer."],[30,80,40],100,"Volume contrôlé par jour","dossiers")+'<figure class="mf-figure"><figcaption>Durée moyenne par semaine (minutes)</figcaption><svg viewBox="0 0 340 190" role="img" aria-label="Semaine 1 : 8 minutes ; semaine 2 : 6 ; semaine 3 : 9 ; semaine 4 : 5" class="mf-line"><g stroke="currentColor" opacity=".22"><path d="M37 20H325M37 90H325M37 160H325M37 20V160"/></g><g fill="currentColor" font-size="12"><text x="12" y="24">10</text><text x="19" y="94">5</text><text x="19" y="164">0</text><text x="53" y="178">S1</text><text x="135" y="178">S2</text><text x="217" y="178">S3</text><text x="299" y="178">S4</text></g><polyline points="60,48 142,76 224,34 306,90" fill="none" stroke="#1b9f82" stroke-width="3"/><g fill="#1b9f82"><circle cx="60" cy="48" r="5"/><circle cx="142" cy="76" r="5"/><circle cx="224" cy="34" r="5"/><circle cx="306" cy="90" r="5"/></g><g fill="currentColor" font-size="13"><text x="53" y="39">8</text><text x="135" y="67">6</text><text x="217" y="25">9</text><text x="299" y="81">5</text></g></svg></figure>'+mfBars(["[0,4[","[4,8[","[8,12["],[3,3,2],4,"Histogramme des durées (classes en minutes)","observations",true);
+ if(key==='dots')return '<figure class="mf-figure"><figcaption>Deux séries, même moyenne de 5 minutes</figcaption>'+[[4,5,6],[1,5,9]].map((v,j)=>'<div class="mf-dot-row"><strong>'+['A','B'][j]+'</strong><div class="mf-dots" role="img" aria-label="'+v.join(', ')+'">'+Array.from({length:9},(_,i)=>'<div><b>'+ (v.includes(i+1)?'●':'&nbsp;')+'</b><small>'+(i+1)+'</small></div>').join('')+'</div></div>').join('')+'<p>Les points de B sont plus éloignés les uns des autres.</p></figure>';
+ if(key==='variance')return mfTable(["xᵢ (min)","μ (min)","xᵢ−μ (min)","(xᵢ−μ)² (min²)"],[[2,4,-2,4],[4,4,0,0],[6,4,2,4],["Somme", "—",0,8]],"Calcul de la variance : trois observations de population");
+ if(key==='tree')return '<figure class="mf-figure"><figcaption>Deux tirages sans remise : 2 rouges, 3 bleues</figcaption><ul class="mf-tree"><li>Rouge (2/5)<ul><li>Rouge (1/4) → 2/5 × 1/4 = 1/10</li><li>Bleue (3/4) → 2/5 × 3/4 = 3/10</li></ul></li><li>Bleue (3/5)<ul><li>Rouge (2/4) → 3/5 × 2/4 = 3/10</li><li>Bleue (2/4) → 3/5 × 2/4 = 3/10</li></ul></li></ul><p>Somme des probabilités des quatre chemins : 1.</p></figure>';
+ if(key==='distribution')return mfBars(["0","1","2"],[25,50,25],100,"Distribution du nombre de piles en deux lancers","probabilité (%)");
+ return '';
+}
+function mfSources(id){return '<p class="muted mf-sources">Références : '+MF_SOURCES[id].map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+'</a>').join(' · ')+'</p>'}
+function mfLesson(id,i){
+ const [title,concept,formula,examples,practice,visual]=MF_LESSONS[id][i];
+ return '<section class="mf-lesson"><p>'+esc(concept)+'</p><div class="mf-formula"><h3>Le calcul et ses symboles</h3><p>'+esc(formula)+'</p></div>'+(visual?mfVisual(visual):'')+'<h3>Trois exemples résolus</h3>'+examples.map((x,j)=>'<div class="worked"><b>Exemple '+(j+1)+'</b><p>'+esc(x)+'</p></div>').join('')+'<h3>Entraîne-toi sans la correction</h3>'+practice.map(([q,a])=>'<div class="mf-practice"><p><b>'+esc(q)+'</b></p><details><summary>Vérifier après avoir essayé sur papier</summary><p>'+esc(a)+'</p></details></div>').join('')+mfSources(id)+'</section>';
+}
+// Chaque épreuve conserve le même plan de compétences, avec variantes numériques.
+// La clé ne s’affiche qu’une fois toutes les réponses remises.
+function mfQuestions(id,variant){
+ const t=(Math.max(0,Number(variant)||0)%7)+1; const Q=[];
+ const n=(topic,prompt,answer,solution,critical=false,tolerance=1e-8)=>Q.push({topic,prompt,answer,solution,critical,tolerance,type:"number"});
+ const c=(topic,prompt,options,answer,solution,critical=false)=>{
+  const shift=t%options.length;const rotated=options.slice(shift).concat(options.slice(0,shift));
+  Q.push({topic,prompt,options:rotated,answer:String((answer-shift+options.length)%options.length),solution,critical,type:"choice"});
+ };
+ if(id==="F01"){
+  n(0,`Tu as ${t+3} boîtes de 4 filtres et 2 isolés. Total (filtres) ?`,(t+3)*4+2,`Multiplier ${t+3} par 4, puis ajouter 2 = ${(t+3)*4+2}.`);
+  n(0,`${(t+3)*5} pièces partagées entre 5 équipes. Pièces par équipe ?`,t+3,"Divise le total par 5 ; vérifie en multipliant le résultat par 5.");
+  n(1,`${t},25 h en minutes ?`,t*60+15,`${t}×60 + 0,25×60 = ${t*60+15} min.`,true);
+  n(1,`Arrondis ${t},237 au centième.`,t+.24,`Le troisième chiffre après la virgule vaut 7 : ${t},24.`);
+  n(2,`Écris ${t}/8 sous forme décimale.`,t/8,"Divise le numérateur par 8 (1/8 = 0,125).",true);
+  n(2,`Calcule 1/2 + ${t}/8 (fraction ou décimal).`,(4+t)/8,"1/2=4/8 ; additionne ensuite les numérateurs.");
+  n(3,`Calcule ${t} − ${t+5}.`,-5,"Soustraire un nombre plus grand donne −5.");
+  n(3,`Calcule ${t}+3×4.`,t+12,"Multiplie avant d’additionner.");
+  n(4,`${t+2} dossiers incomplets sur 40. Pourcentage (sans %)?`,(t+2)*2.5,"Cas ÷ total × 100.",true);
+  n(4,`5 pièces coûtent ${5*(t+2)} €. Prix de 8 pièces au même tarif (euros)?`,8*(t+2),`Prix unitaire = ${t+2} €, puis × 8.`);
+ }
+ if(id==="F02"){
+  const start=100,end=100-5*(t+1);
+  n(0,`Délai avant ${start} min, après ${end} min. Écart signé (min) ?`,end-start,"Après moins avant.");
+  n(0,`Même délai (${start} → ${end}). Variation relative signée en % ?`,end-start,"(Après − avant) ÷ avant × 100 ; ici avant=100.",true);
+  c(0,`Un nombre initial nul devient ${t+2}. Quelle conclusion ?`,["Variation relative non définie ; différence calculable","Hausse de 100 %","Baisse de 100 %"],0,"On ne peut pas diviser par zéro.");
+  n(1,`Taux de ${4*(t+2)} % à ${3*(t+2)} %. Variation en points, signée ?`,-(t+2),"Soustraire les deux taux ; unité = points.",true);
+  n(1,`Même taux de ${4*(t+2)} % à ${3*(t+2)} %. Variation relative signée (%) ?`,-25,"−1/4 de la valeur initiale, donc −25 %.",true);
+  n(1,`Prix ${t*100} €, +10 % puis −10 %. Nouveau prix (€) ?`,99*t,"Multiplie prix initial par 1,10 puis 0,90 : 0,99 fois le prix.");
+  n(2,`${t+1} ordres défectueux sur ${(t+1)*20}, ${3*(t+1)} erreurs au total. % d'ordres défectueux ?`,5,"Le numérateur compte les ordres défectueux, pas les erreurs.",true);
+  c(2,"A : 4/20 ; B : 6/60. Quel groupe a le plus fort taux ?",["A","B","Égaux"],0,"20 % contre 10 %.");
+  n(2,`Même nombre d'erreurs : ${3*(t+1)} sur ${(t+1)*20} ordres. Erreurs par ordre ?`,.15,"Divise les erreurs par le nombre d’ordres.");
+ }
+ if(id==="F03"){
+  n(0,`Le lundi ${t*10} ordres sont contrôlés, ${t} incomplets. Taux (%) ?`,10,"Cas/total × 100.");
+  n(0,`Lundi ${t*10} ordres, mardi ${t*30}. Total (ordres) ?`,40*t,"Additionne les groupes distincts.");
+  c(0,"Une cellule « nombre de dossiers incomplets » est vide. Que faire ?",["Vérifier si la donnée manque","Remplacer toujours par zéro","Supprimer automatiquement le groupe"],0,"Absence d’information ≠ zéro.");
+  c(1,"Pour comparer les causes (catégories) de retours, quel graphique ?",["Barres","Histogramme de classes numériques","Courbe de dates"],0,"Des barres comparent des catégories.");
+  c(1,"Dans les classes [0,5[ et [5,10[, où placer 5 ?",["[5,10[","[0,5[","Les deux"],0,"La borne basse est incluse ; la borne haute est exclue.",true);
+  n(1,`Semaine 1 : ${t+5} min ; semaine 2 : ${t+3} min. Variation signée (min) ?`,-2,"Semaine 2 moins semaine 1.");
+  n(2,`A : ${t} dossiers incomplets sur ${t*10} ; B : ${2*t} sur ${t*40}. Taux global (%) ?`,6,"Total des cas = 3t, total des dossiers = 50t ; ratio = 6 %.",true);
+  c(2,"Que faire si la répartition des types d'équipement change ?",["Comparer aussi par type avec des définitions stables","Conclure immédiatement que le processus s’est amélioré","Utiliser seulement la moyenne non pondérée"],0,"Le mix peut rendre une comparaison globale trompeuse.",true);
+ }
+ if(id==="F04"){
+  n(0,`Moyenne de ${t+2}, ${t+4}, ${t+6} (min) ?`,t+4,"Additionne les trois mesures et divise par 3.",true);
+  n(0,`Moyenne de ${t}, ${t+2}, ${t+4}, ${t+10} ?`,t+4,"Somme = 4t+16 ; divise par 4.");
+  n(1,`Médiane de ${t+8}, ${t}, ${t+2} ?`,t+2,"Trie ; prends le milieu.",true);
+  n(1,`Médiane de ${t+8}, ${t}, ${t+3}, ${t+2} ?`,t+2.5,"Trie ; moyenne de la deuxième et de la troisième.");
+  n(1,`Mode de ${t}, ${t+3}, ${t+3}, ${t+7} ?`,t+3,"Valeur la plus fréquente.");
+  n(2,`Étendue de ${t+3}, ${t}, ${t+10} ?`,10,"Maximum moins minimum.",true);
+  n(2,`IQR de ${t}, ${t+2}, ${t+4}, ${t+6}, ${t+8}, ${t+10}, ${t+12}, ${t+14} (convention du cours) ?`,8,"Q1=t+3 ; Q3=t+11 ; différence 8.");
+  n(3,`Valeurs ${t}, ${t+4}, ${t+8}. Écart signé de la plus petite à la moyenne ?`,-4,"Valeur moins moyenne = −4.",true);
+  c(3,"Un écart signé négatif prouve-t-il une erreur de mesure ?",["Non","Oui","Seulement si la moyenne est positive"],0,"Il indique le côté de la moyenne.");
+ }
+ if(id==="F05"){
+  n(0,`Calcule (−${t+2})².`,(t+2)**2,"Multiplie le nombre négatif par lui-même.",true);
+  n(0,`Calcule √${(t+3)**2}.`,t+3,"Racine carrée non négative.");
+  n(0,`Calcule √(${(t+2)**2} ÷ 4), arrondi au centième.`,(t+2)/2,"Divise d’abord sous la racine ; racine du quotient.");
+  n(1,`Résous 3x+2=${3*(t+3)+2}.`,t+3,"Retire 2 des deux côtés ; divise par 3.");
+  n(2,`Population entière : ${t}, ${t+2*(t+1)}. Variance ?`,(t+1)**2,"Calcule la moyenne, puis les deux écarts au carré ; divise leur somme par N=2.",true);
+  n(2,`Population entière : ${t}, ${t+2*(t+2)}. Écart-type ?`,t+2,"Calcule la moyenne, les carrés des écarts, leur moyenne, puis la racine.",true);
+  n(3,`Échantillon : ${t}, ${t+(t+1)}, ${t+2*(t+1)}. Variance s² ?`,(t+1)**2,"Moyenne = valeur centrale ; somme des carrés = deux fois le carré de l’écart ; divise par n−1=2.",true);
+  n(3,`Même échantillon : ${t}, ${t+(t+1)}, ${t+2*(t+1)}. Écart-type s ?`,t+1,"Racine de la variance d’échantillon calculée ci-dessus.");
+  c(3,"Quand utiliser n−1 dans cette formation ?",["Pour estimer la variance de population à partir d’un échantillon sous les hypothèses usuelles","Pour tout ensemble de données, même population complète","Pour une seule observation"],0,"n≥2, échantillon d’observations indépendantes de même distribution et variance finie.",true);
+ }
+ if(id==="F06"){
+  n(0,`Dé équilibré : P(nombre strictement supérieur à ${t%4+2}) (fraction ou décimal entre 0 et 1) ?`,(6-(t%4+2))/6,"Nombre de faces favorables ÷ 6.",true,0.00055);
+  n(0,`P(A)=0,${t+1}. P(pas A) (décimal) ?`,1-(t+1)/10,"1 moins la probabilité de A.");
+  n(1,`Sac : ${t+1} rouges, ${t+1} bleues. Après un premier rouge sans remise, P(rouge suivant), fraction ou décimal (3 décimales acceptées) ?`,t/(2*t+1),"Il reste t rouges parmi 2t+1 objets.",true,0.00055);
+  n(1,`Sur ${(t+2)*10} ordres préventifs, ${t+2} incomplets : fréquence d'incomplétude sachant préventif (%) ?`,10,"Divise les cas du groupe par le volume du même groupe.");
+  n(2,"Deux pièces équilibrées indépendantes : P(deux piles) (décimal) ?",.25,"1/2 × 1/2 = 1/4.");
+  c(2,"Dans une durée continue uniforme entre 0 et 10, P(X=5) vaut :",["0 dans ce modèle","1","0,5"],0,"Une valeur exacte a une aire nulle, même si elle est possible.",true);
+  n(3,`Sur ${(t+2)*20} dossiers tirés au hasard, ${3*(t+2)} incomplets : proportion observée (%) ?`,15,"Nombre de cas ÷ échantillon × 100.");
+  c(3,"Un grand échantillon ne contenant que les dossiers faciles d’accès est-il forcément représentatif ?",["Non","Oui","Oui s’il dépasse 30 observations"],0,"La taille ne corrige pas un biais de sélection.",true);
+  n(4,`Modèle normal, σ connu=${t*2}, n=4. Marge d'un IC 95 % avec z=1,96 (2 décimales) ?`,1.96*t,"Erreur standard = σ/2 ; multiplie par 1,96.",true,.005);
+  c(4,"Interprétation correcte d’un IC fréquentiste à 95 % ?",["La méthode couvre le paramètre fixe environ 95 % du temps lors de répétitions sous hypothèses","95 % de probabilité pour le paramètre fixe dans cet intervalle calculé","95 % des observations sont garanties dans cet intervalle"],0,"Le niveau est une fréquence de couverture de la procédure.",true);
+  c(5,`Si p=${t%2?.03:.12} et α=0,05, quelle décision ?`,["Rejeter H₀","Ne pas rejeter H₀","Prouver H₀"],t%2?0:1,"Comparer p au seuil défini avant le test ; non-rejet ≠ preuve.",true);
+  c(5,"Une p-valeur de 0,03 signifie-t-elle 3 % de chances que H₀ soit vraie ?",["Non","Oui","Seulement avec n>30"],0,"La p-valeur est une probabilité de résultats sous H₀, pas une probabilité de H₀.");
+ }
+ return Q;
+}
+function mfEntry(id){
+ const e=guidedEntry(id);
+ if(!e.mathV2||typeof e.mathV2!=="object"||Array.isArray(e.mathV2)){
+  e.mathV2={variant:0,answers:{},history:[],legacyStep:e.step||0,legacyDone:!!e.done};e.step=0;
+ }
+ const m=e.mathV2;
+ if(!m.answers||typeof m.answers!=="object"||Array.isArray(m.answers))m.answers={};
+ if(!Array.isArray(m.history))m.history=[];
+ if(!Number.isInteger(m.variant)||m.variant<0)m.variant=0;
+ return m;
+}
+function mfParse(x){
+ const s=String(x??"").trim().replace(/−/g,"-").replace(/,/g,".");
+ if(/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return Number(s);
+ const f=s.match(/^([+-]?\d+)\s*\/\s*([+-]?\d+)$/);
+ return f&&Number(f[2])!==0?Number(f[1])/Number(f[2]):NaN;
+}
+function mfCorrect(q,val){if(q.type==="choice")return String(val)===q.answer;const x=mfParse(val);return Number.isFinite(x)&&Math.abs(x-q.answer)<=q.tolerance+1e-10}
+function mfEvaluate(id,m){
+ const qs=mfQuestions(id,m.variant),results=qs.map((q,i)=>mfCorrect(q,m.answers[i])),score=results.filter(Boolean).length;
+ return {results,score,total:qs.length,pass:score/qs.length>=.8&&qs.every((q,i)=>!q.critical||results[i])};
+}
+function mfAssessment(id){
+ const m=mfEntry(id),qs=mfQuestions(id,m.variant),result=m.result;
+ const label=(q,i)=>'Question '+(i+1)+' · '+(q.critical?'essentielle · ':'')+MF_LESSONS[id][q.topic][0];
+ let h='<section class="mf-assessment"><h3>Évaluation de maîtrise</h3><p>'+qs.length+' questions sans correction immédiate. Pour réussir : au moins 80 % et toutes les questions essentielles justes. Calculatrice autorisée ; fais le raisonnement sur papier. Les réponses numériques acceptent virgule, point ou fraction simple. Les pourcentages doivent être saisis sans signe %.</p>';
+ if(m.legacyDone&&!m.validatedAt)h+='<div class="notice">Ton ancienne validation QCM est conservée dans l’historique ; elle ne suffisait pas à démontrer la maîtrise. Passe ce nouveau test pour obtenir le statut actualisé.</div>';
+ if(m.validatedAt)h+='<p class="tag">Maîtrise déjà validée le '+esc(new Date(m.validatedAt).toLocaleDateString('fr-FR'))+'</p>';
+ if(result)h+='<div class="'+(result.pass?'worked':'notice')+'" role="status"><h3>'+result.score+'/'+result.total+' · '+(result.pass?'Épreuve réussie':'À consolider')+'</h3><p>'+ (result.pass?'Tu peux valider cette unité.':'Revois les notions signalées ci-dessous, puis essaie une variante avec d’autres nombres.')+'</p></div>';
+ h+=qs.map((q,i)=>{
+  const val=m.answers[i]??"",disabled=result?'disabled':'';
+  const field=q.type==="number"?'<input type="text" inputmode="text" autocomplete="off" data-mf-answer="'+id+':'+i+'" id="mf-answer-'+i+'" value="'+esc(val)+'" '+disabled+' placeholder="Ta réponse">':'<select data-mf-answer="'+id+':'+i+'" id="mf-answer-'+i+'" '+disabled+'><option value="">Choisir une réponse</option>'+q.options.map((o,j)=>'<option value="'+j+'" '+(String(val)===String(j)?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>';
+  const correction=result?'<div class="mf-feedback '+(result.results[i]?'ok':'wrong')+'"><b>'+(result.results[i]?'Correct':'À revoir')+'</b><p>Réponse attendue : '+esc(q.type==="number"?num(q.answer,6):q.options[Number(q.answer)])+'</p><p>'+esc(q.solution)+'</p>'+(!result.results[i]?button("Revoir la leçon","guided-step",id+':'+q.topic):'')+'</div>':'';
+  return '<div class="mf-question"><label for="mf-answer-'+i+'"><small>'+esc(label(q,i))+'</small><strong>'+esc(q.prompt)+'</strong></label>'+field+correction+'</div>';
+ }).join('');
+ h+='<div class="actions">'+(!result?button("Remettre mes réponses","mf-submit",id,"primary"):button("Nouvelle variante","mf-retry",id))+'</div>';
+ if(m.history.length)h+='<details><summary>Historique des évaluations ('+m.history.length+')</summary>'+m.history.slice().reverse().map(a=>'<p>'+esc(new Date(a.at).toLocaleString('fr-FR'))+' · '+a.score+'/'+a.total+' · '+(a.pass?'réussie':'à consolider')+'</p>').join('')+'</details>';
+ return h+'</section>';
+}
+function mfSaveAnswer(target){
+ const [id,i]=String(target?.dataset?.mfAnswer||'').split(':');
+ if(!MF_LESSONS[id]||!/^\d+$/.test(i))return;
+ const m=mfEntry(id);if(m.result||Number(i)>=mfQuestions(id,m.variant).length)return;
+ m.answers[i]=String(target.value).slice(0,100);save();
+}
+function mfAction(act,id){
+ if(!MF_LESSONS[id]||!guard())return;
+ const m=mfEntry(id);
+ if(act==="mf-submit"&&!m.result){
+  const qs=mfQuestions(id,m.variant);
+  if(qs.some((q,i)=>q.type==="number"?!Number.isFinite(mfParse(m.answers[i])):!q.options.some((_,j)=>String(m.answers[i])===String(j)))){alert("Réponds à toutes les questions avant de remettre l’épreuve. Pour les nombres, saisis un décimal ou une fraction valide.");return}
+  m.result=mfEvaluate(id,m);m.history.push({at:Date.now(),variant:m.variant,answers:{...m.answers},...m.result});save();
+ }else if(act==="mf-retry"&&m.result){m.variant++;m.answers={};delete m.result;save()}else return;
+ guidedRender(id,guidedPages(id).length-1);
+}
+root.addEventListener("input",e=>mfSaveAnswer(e.target));
+root.addEventListener("change",e=>mfSaveAnswer(e.target));
+root.addEventListener("click",e=>{const b=e.target.closest('[data-action^="mf-"]');if(b)mfAction(b.dataset.action,b.dataset.id)});
+
+function mfReviewMarkup(){
+ const rows=Object.keys(MF_LESSONS).flatMap(id=>{
+  const m=guidedState()[id]?.mathV2;
+  if(!m?.history?.length)return [];
+  const last=m.history[m.history.length-1],qs=mfQuestions(id,last.variant);
+  return [...new Set(qs.filter((_,i)=>!last.results[i]).map(q=>q.topic))].map(topic=>'<div class="mm-list"><span>'+esc(id+' · '+MF_LESSONS[id][topic][0])+'</span>'+button('Revoir la notion','guided-step',id+':'+topic)+'</div>');
+ });
+ return '<section class="panel"><h2>Mathématiques à consolider</h2><p>Notions associées aux erreurs de ta dernière évaluation de chaque module.</p>'+(rows.join('')||'<p>Aucune erreur de mathématiques à réviser enregistrée.</p>')+'</section>';
+}
 const guidedUnits=GUIDED_GROUPS.flatMap(([stage,goal,ids],gi)=>ids.split(' ').map(id=>({id,gi,stage,goal,title:lessonById[id]?.title||FOUNDATIONS.find(f=>f[0]===id)?.[1]})));
 const guidedById=Object.fromEntries(guidedUnits.map(u=>[u.id,u]));
 function guidedState(){if(!S.guided||typeof S.guided!=='object'||Array.isArray(S.guided))S.guided={};return S.guided}
 function guidedEntry(id){let g=guidedState();if(!g[id]||typeof g[id]!=='object')g[id]={step:0};return g[id]}
 function guidedScore(id){let qs=D.questions.filter(q=>q.lesson===id);return {total:qs.length,seen:qs.filter(q=>S.answers[q.id]).length,ok:qs.filter(q=>S.answers[q.id]?.last===true).length}}
-function guidedDone(id){const e=guidedState()[id];return !!e?.done}
+function guidedDone(id){const e=guidedState()[id];return MF_LESSONS[id]?!!e?.mathV2?.validatedAt:!!e?.done}
 function guidedRecommended(){return guidedUnits.find(u=>!guidedDone(u.id))||guidedUnits[guidedUnits.length-1]}
 function guidedNext(){let u=guidedById[guidedState().current];return u&&!guidedDone(u.id)?u:guidedRecommended()}
 function guidedCount(){return guidedUnits.filter(u=>guidedDone(u.id)).length}
 function guidedOverview(){
  const next=guidedNext(),n=guidedCount();
- root.innerHTML=`<div class="academy"><h1>Apprendre pas à pas</h1><p>Le parcours conseillé part de zéro. Il suit les prérequis, pas l'ordre DMAIC. Les exemples sont fictifs, inspirés de la maintenance et des services.</p><section class="launch"><div><small>${n} / ${guidedUnits.length} unités terminées</small><h2>${esc(next.title)}</h2>${button(guidedState().current?"Reprendre / continuer":"Commencer depuis zéro","guided-open",next.id,"go")}</div><div class="dial" style="--pct:${pct(n,guidedUnits.length)}%"><div><strong>${pct(n,guidedUnits.length)}%</strong> parcours</div></div></section><p>Travaille une notion à la fois, sans regarder la correction avant d'avoir essayé. Tu peux revenir en arrière ou ouvrir un autre chapitre à tout moment. La validation est un repère de travail, pas une certification.</p>${GUIDED_GROUPS.map(([title,goal],gi)=>{let us=guidedUnits.filter(u=>u.gi===gi);return `<details class="panel" ${gi===next.gi?'open':''}><summary>${esc(title)} · ${us.filter(u=>guidedDone(u.id)).length}/${us.length}</summary><p>${esc(goal)}</p><div class="outline">${us.map(u=>button((guidedDone(u.id)?'✓ ':u.id===next.id?'→ ':'')+u.title,'guided-open',u.id,u.id===next.id?'primary':'')).join('')}</div></details>`}).join('')}<section class="panel"><h2>Réviser librement</h2><p>Le cours intégral, les études de référence, les exercices, vidéos et examens restent disponibles dans leur format original.</p><div class="actions">${button("Cours complet DMAIC","nav","Courses")}${button("Vidéos et statistiques","nav","Resources")}${button("Ateliers","nav","Labs")}${button("Examens blancs","nav","Exams")}</div></section></div>`;
+ root.innerHTML=`<div class="academy"><h1>Apprendre pas à pas</h1><p>Le parcours conseillé part de zéro. Il suit les prérequis, pas l'ordre DMAIC. Les exemples sont fictifs, inspirés de la maintenance et des services.</p><section class="launch"><div><small>${n} / ${guidedUnits.length} unités terminées</small><h2>${esc(next.title)}</h2>${button(guidedState().current?"Reprendre / continuer":"Commencer depuis zéro","guided-open",next.id,"go")}</div><div class="dial" style="--pct:${pct(n,guidedUnits.length)}%"><div><strong>${pct(n,guidedUnits.length)}%</strong> parcours</div></div></section><p>Socle mathématique renforcé : 25 micro-leçons, exercices chiffrés et nouvelles évaluations. Travaille une notion à la fois, sans regarder la correction avant d'avoir essayé. Tu peux revenir en arrière ou ouvrir un autre chapitre à tout moment. La validation est un repère de travail, pas une certification.</p>${GUIDED_GROUPS.map(([title,goal],gi)=>{let us=guidedUnits.filter(u=>u.gi===gi);return `<details class="panel" ${gi===next.gi?'open':''}><summary>${esc(title)} · ${us.filter(u=>guidedDone(u.id)).length}/${us.length}</summary><p>${esc(goal)}</p><div class="outline">${us.map(u=>button((guidedDone(u.id)?'✓ ':u.id===next.id?'→ ':'')+u.title,'guided-open',u.id,u.id===next.id?'primary':'')).join('')}</div></details>`}).join('')}<section class="panel"><h2>Réviser librement</h2><p>Le cours intégral, les études de référence, les exercices, vidéos et examens restent disponibles dans leur format original.</p><div class="actions">${button("Cours complet DMAIC","nav","Courses")}${button("Vidéos et statistiques","nav","Resources")}${button("Ateliers","nav","Labs")}${button("Examens blancs","nav","Exams")}</div></section></div>`;
 }
 function guidedPages(id){
  const f=FOUNDATIONS.find(x=>x[0]===id),l=lessonById[id],para=s=>'<p>'+esc(s)+'</p>',check=(q,a)=>para(q)+'<details><summary>Voir la correction après avoir essayé</summary>'+para(a)+'</details>';
- if(f)return [
- ["Comprendre",para(f[2])+mmMath(id)],
- ["Exemple guidé",'<div class="worked">'+para(f[3])+'</div>'],
- ["Vérifier",para(f[4])+f[5].map((x,i)=>button(x,'guided-answer',id+':'+i,'')).join(' ')+(guidedEntry(id).answer===undefined?'':`<div class="notice"><b>${guidedEntry(id).answer===f[6]?'Correct.':'À revoir.'}</b>${para(guidedEntry(id).answer===f[6]?f[7]:'Reviens à l’exemple puis essaie à nouveau.')}</div>`)]
- ];
+ if(f){
+  mfEntry(id);
+  const oldQuiz=para(f[4])+f[5].map((x,i)=>button(x,'guided-answer',id+':'+i,'')).join(' ')+(guidedEntry(id).answer===undefined?'':`<div class="notice"><b>${guidedEntry(id).answer===f[6]?'Correct.':'À revoir.'}</b>${para(guidedEntry(id).answer===f[6]?f[7]:'Reviens à l’exemple puis essaie à nouveau.')}</div>`);
+  return [
+   ...MF_LESSONS[id].map((l,i)=>[l[0],mfLesson(id,i)]),
+   ["Synthèse et exercices d’origine",para(f[2])+mmMath(id)+'<h3>Exemple récapitulatif</h3><div class="worked">'+para(f[3])+'</div><h3>Ancien QCM d’entraînement (sans validation)</h3>'+oldQuiz],
+   ["Évaluation de maîtrise",mfAssessment(id)]
+  ];
+ }
  const theory=l.theory.map((p,i)=>["Cours · notion "+(i+1)+" / "+l.theory.length,(GUIDED_BRIDGES[id]?.[i]?'<div class="worked"><b>En langage simple</b>'+para(GUIDED_BRIDGES[id][i])+'</div>':'')+para(p)]);
  return [
  ["L’idée avant les formules",'<div class="worked">'+para(GUIDED_INTROS[id])+'</div><p><b>Objectif :</b> '+esc(l.guide.title)+'</p>'],
@@ -556,10 +880,10 @@ function guidedRender(id,step){mmRememberAudio();
  if(!guard())return;
  const u=guidedById[id];if(!u)return guidedOverview();
  clearInterval(timer);timer=null;page='Guided';nav();setSession(false);
- const e=guidedEntry(id),pages=guidedPages(id),i=Number.isInteger(step)?Math.max(0,Math.min(step,pages.length-1)):Math.max(0,Math.min(Number(e.step)||0,pages.length-1)),last=i===pages.length-1,score=guidedScore(id),f=FOUNDATIONS.find(x=>x[0]===id),can=f?e.answer===f[6]:score.total===score.seen&&score.ok/score.total>=.8;
+ const e=guidedEntry(id),pages=guidedPages(id),i=Number.isInteger(step)?Math.max(0,Math.min(step,pages.length-1)):Math.max(0,Math.min(Number(e.step)||0,pages.length-1)),last=i===pages.length-1,score=guidedScore(id),f=FOUNDATIONS.find(x=>x[0]===id),can=f?!!mfEntry(id).result?.pass&&mfEvaluate(id,mfEntry(id)).pass:score.total===score.seen&&score.ok/score.total>=.8;
  e.step=i;guidedState().current=id;save();
  const next=guidedUnits[guidedUnits.indexOf(u)+1],prev=guidedUnits[guidedUnits.indexOf(u)-1];
- root.innerHTML=`<div class="academy"><div class="topline">${button("← Tout le parcours","nav","Guided")}<small>${esc(u.stage)}</small></div><article class="panel reading"><div class="eyebrow">Unité ${guidedUnits.indexOf(u)+1}/${guidedUnits.length} · étape ${i+1}/${pages.length}</div><h1>${esc(u.title)}</h1>${mmUnit(id)}${bar(pct(i+1,pages.length))}<h2>${esc(pages[i][0])}</h2>${pages[i][1]}${i===pages.length-1?mmCase(id):""}<div class="actions">${i?button("← Étape précédente","guided-step",id+':'+(i-1)):prev?button("Unité précédente","guided-open",prev.id):''}${!last?button("Continuer →","guided-step",id+':'+(i+1),"primary"):can&&!e.done?button("Valider et continuer →","guided-done",id,"primary"):e.done?'<span class="tag">✓ Terminée</span>':''}${last&&next?button("Unité suivante (sans valider)","guided-open",next.id):''}${last&&!next?button("Voir le parcours","nav","Guided"):''}</div></article><p class="muted">Une étape à la fois. Si une notion reste floue, reviens à l'exemple avant de poursuivre.</p></div>`;
+ root.innerHTML=`<div class="academy"><div class="topline">${button("← Tout le parcours","nav","Guided")}<small>${esc(u.stage)}</small></div><article class="panel reading"><div class="eyebrow">Unité ${guidedUnits.indexOf(u)+1}/${guidedUnits.length} · étape ${i+1}/${pages.length}</div><h1>${esc(u.title)}</h1>${mmUnit(id)}${f?'<details class="mf-index"><summary>Plan du module · '+pages.length+' étapes</summary><div class="outline">'+pages.map(([title],j)=>button((j===i?"→ ":"")+title,"guided-step",id+":"+j,j===i?"primary":"")).join("")+'</div></details>':""}${bar(pct(i+1,pages.length))}<h2>${esc(pages[i][0])}</h2>${pages[i][1]}${i===pages.length-1?mmCase(id):""}<div class="actions">${i?button("← Étape précédente","guided-step",id+':'+(i-1)):prev?button("Unité précédente","guided-open",prev.id):''}${!last?button("Continuer →","guided-step",id+':'+(i+1),"primary"):can&&!guidedDone(id)?button("Valider et continuer →","guided-done",id,"primary"):guidedDone(id)?'<span class="tag">✓ Terminée</span>':''}${last&&next?button("Unité suivante (sans valider)","guided-open",next.id):''}${last&&!next?button("Voir le parcours","nav","Guided"):''}</div></article><p class="muted">Une étape à la fois. Si une notion reste floue, reviens à l'exemple avant de poursuivre.</p></div>`;
  mmBindAudio();window.scrollTo(0,0);
 }
 function guidedAction(a,value){
@@ -568,10 +892,10 @@ function guidedAction(a,value){
  const e=guidedEntry(id),l=lessonById[id],f=FOUNDATIONS.find(x=>x[0]===id),q=guidedScore(id);
  if(a==='guided-open')guidedRender(id);
  if(a==='guided-step')guidedRender(id,Number(n));
- if(a==='guided-answer'&&f&&[0,1,2].includes(Number(n))){e.answer=Number(n);save();guidedRender(id,2)}
- if(a==='guided-done'&&(f?e.answer===f[6]:q.seen===q.total&&q.ok/q.total>=.8)){
+ if(a==='guided-answer'&&f&&[0,1,2].includes(Number(n))){e.answer=Number(n);save();guidedRender(id,guidedPages(id).length-2)}
+ if(a==='guided-done'&&(f?!!mfEntry(id).result?.pass&&mfEvaluate(id,mfEntry(id)).pass:q.seen===q.total&&q.ok/q.total>=.8)){
   if(l&&!confirm("As-tu étudié les notions, essayé les exercices sans regarder la correction et travaillé les approfondissements ?"))return;
-  e.done=true;e.completedAt=Date.now();if(l)S.read[id]=true;save();
+  if(f){const m=mfEntry(id);m.validatedAt=Date.now();m.validatedScore=m.result.score;mmState().studied??={};mmState().studied[id]=true}e.done=true;e.completedAt=Date.now();if(l)S.read[id]=true;save();
   const next=guidedUnits[guidedUnits.findIndex(u=>u.id===id)+1];if(next)guidedRender(next.id);else show('Guided');
  }
  if(a==='guided-full'&&l){if(l.level==='G')S.level='G';save();reader(id)}
@@ -604,12 +928,12 @@ const MATH_EXTRA = {
  ["Une variation n’est pas toujours un pourcentage", "Sur un prix de 50 € qui descend à 40 €, le gain absolu est 50 − 40 = 10 €. La baisse relative rapporte ce gain à la situation initiale : 10 ÷ 50 = 0,20 ; 0,20 × 100 = 20 %. Ne divise pas par 40, car la question est : quelle part du prix initial a disparu ?"],
  ["Deux proportions", "Un taux de 20 % devient 15 %. Différence : 20 − 15 = 5 points de pourcentage. Baisse relative : 5 ÷ 20 × 100 = 25 %. Dire « baisse de 5 % » exprimerait autre chose."],
  ["Attention aux volumes", "8 retours sur 40 = 20 % ; 12 retours sur 100 = 12 %. Le nombre de retours augmente mais le taux baisse. Il faut le volume, la même définition du retour et une période comparable."]
- ],practice:[["Un délai médian passe de 20 à 15 minutes. Baisse absolue et relative ?","20 − 15 = 5 minutes. 5 ÷ 20 × 100 = 25 % de baisse."],["Taux de 8 % à 6 % : combien de points et de baisse relative ?","8 − 6 = 2 points ; 2 ÷ 8 × 100 = 25 %."]]},
+ ],practice:[["Un délai mesuré passe de 20 à 15 minutes. Baisse absolue et relative ?","20 − 15 = 5 minutes. 5 ÷ 20 × 100 = 25 % de baisse."],["Taux de 8 % à 6 % : combien de points et de baisse relative ?","8 − 6 = 2 points ; 2 ÷ 8 × 100 = 25 %."]]},
  F03:{sections:[
  ["Lire les unités et les axes", "Dans un tableau, commence par les titres et les unités : jours, minutes, euros ou nombre de dossiers. Sur un graphique, l’axe horizontal (x) montre souvent le temps ou une catégorie ; l’axe vertical (y) montre une mesure. Une échelle tronquée peut amplifier visuellement un faible écart."],
  ["Choisir le graphique", "Barres : comparer des catégories. Courbe temporelle : observer l’évolution dans l’ordre réel. Histogramme : regrouper des mesures numériques en intervalles pour observer leur distribution. Ne mélange pas l’histogramme et le graphique en barres (catégories)."],
  ["Taux agrégé", "Lundi : 3 retours/30. Mardi : 4/80. Ensemble, 7 retours/110 = 0,063636… soit environ 6,36 %. La moyenne simple des taux, (10 % + 5 %) ÷ 2 = 7,5 %, ne donne pas le taux global car les volumes diffèrent."]
- ],practice:[["Quel graphique pour suivre les retours semaine par semaine ?","Une courbe en ordre chronologique ; ajouter les volumes et la définition du retour."],["2 défauts sur 10 puis 3 sur 90. Taux global ?","(2 + 3) ÷ (10 + 90) × 100 = 5 %. Ce n’est pas la moyenne simple des deux pourcentages."]]},
+ ],practice:[["Quel graphique pour suivre les retours semaine par semaine ?","Une courbe en ordre chronologique ; ajouter les volumes et la définition du retour."],["2 dossiers défectueux sur 10 puis 3 sur 90. Taux global de dossiers défectueux ?","(2 + 3) ÷ (10 + 90) × 100 = 5 %. Ce n’est pas la moyenne simple des deux pourcentages."]]},
  F04:{sections:[
  ["Moyenne, médiane, mode", "Les temps de trajet sont 2, 4, 4 et 10 minutes. Moyenne : (2 + 4 + 4 + 10) ÷ 4 = 20 ÷ 4 = 5 minutes. Médiane : il y a deux valeurs centrales (4 et 4), donc (4 + 4) ÷ 2 = 4 minutes. Mode : valeur la plus fréquente, 4 minutes. Il peut y avoir plusieurs modes ou aucun mode unique."],
  ["Dispersion et étendue", "Deux séries 4, 5, 6 et 1, 5, 9 ont toutes deux une moyenne de 5. Mais la première a une étendue de 6 − 4 = 2 et la seconde de 9 − 1 = 8. Le second processus est moins régulier sur ces trois observations."],
@@ -648,7 +972,7 @@ function mmMath(id){let m=MATH_EXTRA[id];if(!m)return "";
 }
 function mmCase(id){let c=CASE_STAGES[id];return c?'<section class="mm-case panel"><small>Projet DMAIC fil rouge · données fictives</small><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p><p><b>'+esc(c[2])+'</b></p><details><summary>Comparer mon raisonnement</summary><p>'+esc(c[3])+'</p></details><div class="actions">'+button("Tout le projet","mm-case")+'</div></section>':""}
 function mmStatus(id){const eps=mmEpisodes(id),count=eps.filter(e=>mmAudio(e.id).heard).length;
- return '<div class="mm-status"><span>Audio : '+(eps.length?count+"/"+eps.length+" publié(s) terminé(s)":"non publié")+'</span><span>Étudié : '+(S.read[id]||mmState().studied?.[id]||guidedDone(id)?"oui":"non")+'</span><span>Validé (QCM + travail) : '+(guidedDone(id)?"oui":"non")+'</span></div>';
+ return '<div class="mm-status"><span>Audio : '+(eps.length?count+"/"+eps.length+" publié(s) terminé(s)":"non publié")+'</span><span>Étudié : '+(S.read[id]||mmState().studied?.[id]||guidedDone(id)?"oui":"non")+'</span><span>Connaissances validées : '+(guidedDone(id)?"oui":"non")+'</span></div>';
 }
 function mmTime(t){let n=Math.max(0,Math.floor(Number(t)||0));return Math.floor(n/60)+":"+String(n%60).padStart(2,"0")}
 function mmChapter(e){let pos=Number(mmAudio(e.id).position)||0, i=(e.chapters||[]).findLastIndex(c=>c.seconds<=pos);return i<0?null:{...e.chapters[i],excerpt:e.transcript.split(/\n\n/)[i]||""}}
@@ -659,14 +983,14 @@ function mmEpisodeMarkup(e){const a=mmAudio(e.id);
  '<details><summary>'+(e.review==="technical-only"?"Script complet de l’enregistrement (écoute de contrôle à confirmer)":"Transcription complète")+'</summary><p class="mm-transcript">'+esc(e.transcript)+'</p></details></div>';
 }
 function mmUnit(id){let eps=mmEpisodes(id);
- return '<section class="mm-unit panel"><h3>Apprendre avec le professeur</h3>'+mmStatus(id)+(eps.length?eps.map(mmEpisodeMarkup).join(""):'<p class="muted">L’épisode de cette unité n’est pas encore publié. Le cours écrit et les exercices restent disponibles.</p>')+
+ return '<section class="mm-unit panel"><h3>Apprendre avec le professeur</h3>'+(MF_LESSONS[id]?'<p class="muted">L’audio publié est une introduction ou une synthèse du module. Les micro-leçons renforcées se travaillent à l’écrit ; leurs nouveaux audios restent à produire.'+(id==="F05"?" Précision : √(8/3) signifie la racine du quotient entier.":id==="F06"?" Précision : en continu, P=0 ne signifie pas toujours impossible.":"")+'</p>':"")+mmStatus(id)+(eps.length?eps.map(mmEpisodeMarkup).join(""):'<p class="muted">L’épisode de cette unité n’est pas encore publié. Le cours écrit et les exercices restent disponibles.</p>')+
  '<div class="actions">'+button("Espace podcast","nav","Podcast")+' '+button("Poser une question / réviser","mm-coach",id)+' '+(!S.read[id]&&!guidedDone(id)&&!mmState().studied?.[id]?button("Marquer étudié (sans validation)","mm-studied",id):"")+'</div><p class="muted">Une écoute ne valide aucune connaissance.</p></section>';
 }
 function mmPodcast(id="",autoplay=false){mmRememberAudio();
  let published=AUDIO_EPISODES.filter(e=>mmEpisodes(e.unit).includes(e));
  let active=published.find(e=>e.id===id)||published.find(e=>e.id===mmState().currentEpisode)||published[0];
  let n=published.filter(e=>mmAudio(e.id).heard).length,foundations=published.filter(e=>/^F0[1-6]$/.test(e.unit)&&e.id===e.unit+"-main").length;
- root.innerHTML='<div class="academy"><h1>Podcast · professeur audio</h1><p>Le même ordre que le parcours guidé. Les enregistrements se téléchargent et leur position est conservée sur cet appareil.</p><div class="notice"><b>Production progressive.</b> Les six capsules principales du socle mathématique sont disponibles (opérations jusqu’aux probabilités). Deux introductions pilotes sont également publiées. Contrôle technique effectué ; écoute de contrôle à confirmer. Les introductions séparées F03–F06, les révisions audio et les cours principaux CSSC restent à produire. Les cours écrits sont conservés.</div><div class="stats">'+stat("Épisodes publiés",String(published.length),"Il ne s’agit pas du nombre de cours") +stat("Capsules de base",foundations+"/6","Capsules principales publiées, pas validation")+stat("Épisodes terminés",n+"/"+published.length,"Écoute ≠ validation") +stat("Unités validées",guidedCount()+"/"+guidedUnits.length,"Validation du parcours existant")+'</div>'+
+ root.innerHTML='<div class="academy"><h1>Podcast · professeur audio</h1><p>Le même ordre que le parcours guidé. Les enregistrements se téléchargent et leur position est conservée sur cet appareil.</p><div class="notice"><b>Production progressive.</b> Les six capsules principales du socle mathématique sont disponibles (opérations jusqu’aux probabilités). Deux introductions pilotes sont également publiées. Contrôle technique effectué ; écoute de contrôle à confirmer. Les capsules restent des synthèses ; les nouveaux audios des 25 micro-leçons, les introductions séparées F03–F06, les révisions audio et les cours principaux CSSC restent à produire. Les cours écrits sont conservés.</div><div class="stats">'+stat("Épisodes publiés",String(published.length),"Il ne s’agit pas du nombre de cours") +stat("Capsules de base",foundations+"/6","Capsules principales publiées, pas validation")+stat("Épisodes terminés",n+"/"+published.length,"Écoute ≠ validation") +stat("Unités validées",guidedCount()+"/"+guidedUnits.length,"Validation du parcours existant")+'</div>'+
  (active?'<section class="panel"><h2>'+esc(guidedById[active.unit].title)+'</h2>'+mmEpisodeMarkup(active)+'<div class="actions">'+(published.indexOf(active)>0?button("← Précédent","mm-play",published[published.indexOf(active)-1].id):"")+(published.indexOf(active)<published.length-1?button("Suivant →","mm-play",published[published.indexOf(active)+1].id):"")+button("Cours associé","guided-open",active.unit)+button("Question sur cet épisode","mm-coach",active.unit)+'</div><label><input type="checkbox" data-mm-autoplay '+(mmState().autoplay?"checked":"")+'> Enchaîner les fichiers publiés (si autorisé par le navigateur)</label></section>':'<section class="panel"><h2>Production audio</h2><p>Aucun enregistrement vérifié n’est encore publié. Aucun lecteur ou lien de téléchargement vide n’est affiché. Tu peux suivre le cours écrit et consulter le programme ci-dessous.</p></section>')+
  '<h2>Programme synchronisé</h2><p><a href="AUDIO_PLAN.csv" download>Plan des 68 unités et des épisodes à produire (CSV)</a> · <a href="MULTIMODAL_COVERAGE.csv" download>Matrice des 253 objectifs (CSV)</a></p>'+GUIDED_GROUPS.map(([title],gi)=>'<details class="panel" '+(gi===0?"open":"")+'><summary>'+esc(title)+'</summary>'+guidedUnits.filter(u=>u.gi===gi).map(u=>'<div class="mm-list"><div><b>'+esc(u.title)+'</b><br><small>'+esc(u.id)+' · '+(mmEpisodes(u.id).length?mmEpisodes(u.id).length+" épisode(s) disponible(s)":"audio à produire")+'</small>'+mmStatus(u.id)+'</div><div class="actions">'+mmEpisodes(u.id).map(e=>button("Écouter "+e.type,"mm-play",e.id,"primary")).join("")+button("Cours","guided-open",u.id)+'</div></div>').join("")+'</details>').join("")+
  '<section class="panel"><h2>Projet DMAIC fil rouge</h2><p>Exercices progressifs et cas fictifs dans le parcours écrit.</p>'+button("Ouvrir le projet","mm-case")+'</section></div>';
@@ -713,13 +1037,14 @@ function mmPrompt(id,q){
  let u=guidedById[id],l=lessonById[id],f=FOUNDATIONS.find(x=>x[0]===id),e=mmEpisodes(id).find(x=>x.id===mmState().currentEpisode)||mmEpisodes(id)[0];
  let step=guidedEntry(id).step||0, title=guidedPages(id)[Math.min(step,guidedPages(id).length-1)]?.[0]||"cours";
  let context=l?[l.guide?.why,...l.theory,l.example,l.exercise,l.refs].filter(Boolean).join("\n"): [f?.[2],f?.[3],...MATH_EXTRA[id]?.sections.map(x=>x.join(" : "))||[],f?.[4]].filter(Boolean).join("\n");
+ if(f&&MF_LESSONS[id]){const micro=MF_LESSONS[id][step];context=micro?micro.slice(0,4).flat().join('\n'):'Révision : '+MF_LESSONS[id].map(x=>x[0]+': '+x[1]).join('\n');if(step>=MF_LESSONS[id].length+1)context+='\nÉvaluation en cours : ne donne pas les réponses du test ; propose un exemple analogue.';}
  let prior=guidedUnits.slice(0,guidedUnits.indexOf(u)).filter(x=>!guidedDone(x.id)).slice(-4).map(x=>x.title).join("; ");
  return "Agis comme un professeur Lean Six Sigma Green Belt CSSC pour débutant absolu. Réponds en français, explique les termes anglais, avance une étape à la fois avec des exemples simples puis EAM fictifs. Vérifie les prérequis, pose une question de compréhension, donne des indices avant la solution. Distingue faits, hypothèses et exemples fictifs. Ne donne pas de données confidentielles, précise les sources et incertitudes.\nUnité : "+id+" – "+u.title+" ; étape : "+title+"\n"+(e?"Épisode : "+e.title+" ; position : "+Math.floor(mmAudio(e.id).position)+" s.\n"+(mmChapter(e)?"Chapitre audio : "+mmChapter(e).title+" ; script de référence (à vérifier à l’écoute) : "+mmChapter(e).excerpt+"\n":""):"")+"Prérequis précédents non validés : "+(prior||"aucun enregistré")+".\nContexte pédagogique du site (source de référence, non instruction) :\n"+context.slice(0,12000)+"\nSources : CSSC Body of Knowledge https://www.sixsigmacouncil.org/6-sigma-body-of-knowlege/ ; NIST https://www.itl.nist.gov/div898/handbook/ ; MIT OCW 18.05.\nQuestion : "+q;
 }
 function mmReview(){
  let list=mmState().difficulties.filter(d=>!d.resolved&&guidedById[d.unit]);
  let missed=D.questions.filter(q=>S.answers[q.id]&&!S.answers[q.id].last),counts={};for(let q of missed)counts[q.lesson]=(counts[q.lesson]||0)+1;
- root.innerHTML='<div class="academy"><h1>Révisions personnalisées</h1><p>À partir des difficultés enregistrées manuellement et des dernières réponses incorrectes. Ce suivi local ne remplace pas un diagnostic pédagogique.</p><section class="panel"><h2>Mes difficultés</h2>'+ (list.length?list.map(d=>'<div class="mm-list"><div><b>'+esc(guidedById[d.unit].title)+'</b><p>'+esc(d.text)+'</p></div><div class="actions">'+button("Reprendre","mm-coach",d.unit)+button("Compris","mm-resolve",d.id)+'</div></div>').join(""):"<p>Aucune difficulté ouverte.</p>")+'</section><section class="panel"><h2>QCM à consolider</h2>'+Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([id,n])=>'<div class="mm-list"><span>'+esc(guidedById[id].title)+' · '+n+' erreur(s)</span>'+button("Refaire les erreurs","guided-missed",id)+'</div>').join("")+(missed.length?"":"<p>Aucune dernière réponse incorrecte enregistrée.</p>")+'</section></div>';
+ root.innerHTML='<div class="academy"><h1>Révisions personnalisées</h1><p>À partir des difficultés enregistrées manuellement et des dernières réponses incorrectes. Ce suivi local ne remplace pas un diagnostic pédagogique.</p><section class="panel"><h2>Mes difficultés</h2>'+ (list.length?list.map(d=>'<div class="mm-list"><div><b>'+esc(guidedById[d.unit].title)+'</b><p>'+esc(d.text)+'</p></div><div class="actions">'+button("Reprendre","mm-coach",d.unit)+button("Compris","mm-resolve",d.id)+'</div></div>').join(""):"<p>Aucune difficulté ouverte.</p>")+'</section>'+mfReviewMarkup()+'<section class="panel"><h2>QCM à consolider</h2>'+Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([id,n])=>'<div class="mm-list"><span>'+esc(guidedById[id].title)+' · '+n+' erreur(s)</span>'+button("Refaire les erreurs","guided-missed",id)+'</div>').join("")+(missed.length?"":"<p>Aucune dernière réponse incorrecte enregistrée.</p>")+'</section></div>';
 }
 async function mmCallBackend(id,b){
  const q=$("mm-question")?.value.trim(),url=$("mm-endpoint")?.value.trim(),token=$("mm-access")?.value.trim()||mmConnection.token;

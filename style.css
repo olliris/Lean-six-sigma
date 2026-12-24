@@ -505,3 +505,37 @@ details.lesson>summary{font-size:15px}
 @media(max-width:600px){.mm-status{gap:.3rem}.mm-status span{font-size:.78rem}.mm-list .actions{width:100%;flex-wrap:wrap}.mm-unit .actions{flex-wrap:wrap}.mm-controls{font-size:.9rem}}
 #mm-ai-result{white-space:pre-wrap;overflow-wrap:anywhere}
 
+
+/* Socle mathématique v2 : exercices et figures lisibles sur petits écrans */
+.mf-formula{padding:1rem;margin:1rem 0;border:1px solid var(--line,#8b9aaa);border-radius:12px;background:var(--surface2,var(--card,transparent));overflow-wrap:anywhere}
+.mf-formula h3,.mf-feedback p,.mf-practice p{margin:.35rem 0}
+.mf-practice,.mf-question{padding:1rem 0;border-bottom:1px solid var(--line,#8b9aaa)}
+.mf-question label{display:grid;gap:.45rem;margin-bottom:.6rem}
+.mf-question label small{font-weight:500;opacity:.8}
+.mf-question input,.mf-question select{width:100%;max-width:38rem;min-height:44px;font-size:1rem;box-sizing:border-box}
+.mf-question input::placeholder{opacity:.7}
+.mf-feedback{margin:.65rem 0;padding:.75rem;border-left:4px solid #d59a33;background:var(--surface2,transparent);overflow-wrap:anywhere}
+.mf-feedback.ok{border-color:#1b9f82}
+.mf-index{margin:1rem 0}
+.mf-index .outline{display:grid;gap:.4rem;margin-top:.7rem}
+.mf-index button{text-align:left;white-space:normal;overflow-wrap:anywhere}
+.mf-figure{margin:1rem 0;padding:1rem;border:1px solid var(--line,#8b9aaa);border-radius:12px;max-width:100%;box-sizing:border-box}
+.mf-figure figcaption{font-weight:650;margin-bottom:.75rem}
+.mf-fraction{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.mf-fraction span{padding:1rem .2rem;text-align:center;border:1px solid #789;background:transparent;border-radius:4px}
+.mf-fraction .filled{background:#187b69;color:white}
+.mf-chart{display:flex;gap:.3rem;min-width:0;max-width:42rem;--chart-height:132px}
+.mf-axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:.75rem;height:var(--chart-height);min-width:1.75rem}
+.mf-bars{display:flex;gap:.6rem;flex:1;min-width:0;align-items:flex-start}
+.mf-bar-col{flex:1;min-width:0;text-align:center;display:flex;flex-direction:column;gap:.3rem}
+.mf-bar-track{display:flex;height:var(--chart-height);align-items:flex-end;justify-content:center;border-bottom:1px solid currentColor}
+.mf-bar{background:#187b69;width:65%;min-width:0;border-radius:4px 4px 0 0;position:relative}
+.mf-bar span{position:absolute;top:-1.25rem;left:0;right:0;font-size:.8rem;color:inherit}
+.mf-hist .mf-bars{gap:1px}.mf-hist .mf-bar{width:100%;border-radius:0}
+.mf-bar-label{font-size:.77rem;overflow-wrap:anywhere}
+.mf-line{width:100%;max-width:36rem;height:auto;display:block}
+.mf-dot-row{display:flex;align-items:center;gap:.6rem;margin:.5rem 0}
+.mf-dots{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));width:100%;border-bottom:1px solid #8195a2}
+.mf-dots div{display:grid;text-align:center;min-width:0}.mf-dots b{color:#1b9f82;font-size:1.2rem}.mf-dots small{font-size:.75rem}
+.mf-tree{padding-left:1rem}.mf-tree ul{padding-left:1rem}
+.mf-sources{overflow-wrap:anywhere}.mf-sources a{display:inline}

@@ -11,7 +11,7 @@ const { chromium }=require("playwright"),assert=require("node:assert/strict"),ht
   await p.getByRole("heading",{name:"Podcast · professeur audio"}).waitFor();
   let published=await p.locator("audio[data-mm-audio]").count(); if(!published){assert(await p.getByText("Aucun enregistrement vérifié", {exact:false}).count());assert.equal(await p.locator("audio").count(),0)}
   await p.getByRole("button",{name:"Cours",exact:true}).first().click();await p.getByRole("heading",{name:"Compter, diviser, calculer un pourcentage"}).waitFor();
-  assert(await p.getByText("Les quatre opérations",{exact:true}).isVisible());
+  assert(await p.getByRole("heading",{name:"Nombres, unités et opérations",exact:true}).isVisible());
   await p.getByRole("button",{name:"Poser une question / réviser",exact:true}).click();
   await p.locator("#mm-question").fill("Pourquoi diviser avant de multiplier par 100 ?");
   await p.getByRole("button",{name:"Préparer le contexte pour ChatGPT"}).click();

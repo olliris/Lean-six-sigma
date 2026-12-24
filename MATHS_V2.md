@@ -1,0 +1,31 @@
+# Socle mathématique v2 — suite à l'audit du 24 décembre 2026
+
+## Périmètre
+25 micro-leçons, 75 exemples résolus originaux et 50 exercices corrigés, répartis dans les six unités F01–F06 du parcours existant. Les 62 leçons CSSC et 514 QCM d'origine, les six QCM historiques du socle, les anciens compléments, les huit MP3 et leurs scripts sont conservés. Les exemples sont fictifs, non des données professionnelles réelles.
+
+| Unité | Micro-leçons | Compétences | Épreuve |
+|---|---:|---|---:|
+| F01 | 5 | Opérations, unités, décimales, fractions, signes, proportionnalité | 10 |
+| F02 | 3 | Variations signées et relatives, points, volumes | 9 |
+| F03 | 3 | Tableaux, graphiques et agrégation | 8 |
+| F04 | 4 | Moyenne, médiane, mode, dispersion, quartiles et écarts | 9 |
+| F05 | 4 | Puissances, racines, équations, variance population/échantillon | 9 |
+| F06 | 6 | Probabilités conditionnelles, distributions, échantillonnage, IC et tests | 12 |
+
+Chaque épreuve a sept variantes (nombres modifiés et choix tournants ; certaines réponses numériques peuvent rester identiques entre variantes). 57 questions par série, 399 clés de réponse contrôlées. Validation : au moins 80 % sans aucune erreur sur les questions essentielles. Ne pas répondre au hasard, préparer les calculs sur papier ; correction seulement après soumission complète, nouvelle variante et liens vers les leçons associées aux erreurs. Le test vérifie les réponses, non un raisonnement oral ni une compétence professionnelle certifiée. Les variantes sont déterministes, non un examen surveillé.
+
+Les anciennes validations fondées sur un QCM unique restent dans les données locales (avec l'ancienne étape, réponse et date). Elles ne sont plus comptabilisées comme maîtrise v2. Les statuts d'écoute et d'étude sont indépendants ; la sauvegarde, l'export/import et les révisions existants continuent d'utiliser le même stockage.
+
+Les graphiques et tableaux sont originaux : fractions illustrées, tableaux et barres, courbe chronologique, histogramme à classes égales, points de dispersion, tableau des écarts au carré, arbre de probabilités et distribution discrète.
+
+Les sources sont citées à chaque micro-leçon : OpenStax *Prealgebra 2e* (2020), NIST/SEMATECH e-Handbook (histogramme, position, dispersion, intervalles et tests), MIT OCW 18.05 (printemps 2022). Le cours écrit d'inférence utilise un modèle normal simplifié avec écart-type de population connu, puis un test binomial unilatéral exact ; les chapitres CSSC avancés restent nécessaires.
+
+## Contrôles
+- `node qa.cjs` : PASS, 62 leçons, 514 questions, régression des examens et fonctions simulées.
+- `node qa_multimodal_unit.cjs` : PASS, 8 MP3, lecture simulée et séparation de progression.
+- `python audit_foundations.py` : 68 contrôles numériques historiques, 8 fichiers/durées.
+- `node qa_math_v2.cjs` : PASS pour les 399 clés, migration, test incomplet, échec malgré 90 % avec notion essentielle incorrecte, nouvelle variante, historique, validation et révision ciblée. Le lancement Chromium dans l'environnement local est bloqué (exécutable absent) ; la partie navigateur automatisée n'a pas pu être exécutée.
+- Les exemples résolus sont conçus et relus mais ces tests n'établissent pas une vérification automatique exhaustive de chaque phrase. Aucun test d'apprentissage réel chez un élève.
+
+## Audio et professeur
+Les MP3 existants restent des introductions/synthèses. Aucune modification du script d'un fichier audio existant. Nouveaux enregistrements à réaliser pour les micro-leçons ; contrôle auditif exact des anciens fichiers toujours non confirmé. Le contexte transmis manuellement à ChatGPT inclut désormais la micro-leçon courante ; aucune API payante activée. L'architecture optionnelle d'API existante n'a pas été modifiée.
