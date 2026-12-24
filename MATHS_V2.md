@@ -52,3 +52,10 @@ Contrôles du lot : 101 calculs contrôlés (dont 33 nouveaux), 13 fichiers audi
 15 micro-leçons sur 25 sont couvertes par un approfondissement. Les 10 dernières concernent les symboles, la variance, les probabilités et l’inférence. Exemples vérifiés, dont le paradoxe de Simpson (changement de mélange des groupes) ; contrôle auditif non confirmé.
 
 Contrôles du lot F03–F04 : 136 calculs sélectionnés réussis (+35), 15 fichiers audio et durées vérifiés, tests de régression et de navigation simulée réussis. La mise en ligne de F01–F02 (13 épisodes) a été vérifiée sur Pages : les trois nouveaux MP3 ont été chargés par le navigateur sans erreur.
+
+
+### Compléments F05-puissances-equations, F05-variance-ecart-type
+- Puissances, racines et équations : calculer pas à pas (6 min 03 s) — 12 chapitres, micro-leçons 1, 2 de F05 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+- Variance et écart-type : population et échantillon (7 min 10 s) — 15 chapitres, micro-leçons 3, 4 de F05 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+
+19/25 micro-leçons approfondies, 17 fichiers audio disponibles ; durée cumulée 96.9 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.

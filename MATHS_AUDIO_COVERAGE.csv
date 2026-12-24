@@ -14,10 +14,10 @@ F04,1,Moyenne arithmétique : partager le total,publié,F04-position-dispersion,
 F04,2,Médiane et mode : deux autres façons de résumer,publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
 F04,3,"Dispersion, étendue et quartiles",publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
 F04,4,Lire et interpréter les écarts signés,publié,F04-position-dispersion,publié,409.152,"QC technique, écoute non confirmée"
-F05,1,"Puissances, racines et parenthèses",publié,,à produire,,
-F05,2,Équations : garder la balance équilibrée,publié,,à produire,,
-F05,3,Variance de population : construire le calcul,publié,,à produire,,
-F05,4,Échantillon : pourquoi diviser par n−1 ?,publié,,à produire,,
+F05,1,"Puissances, racines et parenthèses",publié,F05-puissances-equations,publié,363.024,"QC technique, écoute non confirmée"
+F05,2,Équations : garder la balance équilibrée,publié,F05-puissances-equations,publié,363.024,"QC technique, écoute non confirmée"
+F05,3,Variance de population : construire le calcul,publié,F05-variance-ecart-type,publié,430.032,"QC technique, écoute non confirmée"
+F05,4,Échantillon : pourquoi diviser par n−1 ?,publié,F05-variance-ecart-type,publié,430.032,"QC technique, écoute non confirmée"
 F06,1,"Probabilité, fréquence et événement",publié,,à produire,,
 F06,2,Probabilités conditionnelles et arbre,publié,,à produire,,
 F06,3,Distributions discrètes et continues,publié,,à produire,,

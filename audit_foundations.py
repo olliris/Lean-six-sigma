@@ -73,6 +73,19 @@ cases += [
 ('audio F04 exercise median',median([3,4,4,8,12]),4),('audio F04 exercise mode',multimode([3,4,4,8,12]),[4]),
 ('audio F04 exercise range',12-3,9),('audio F04 exercise mean',mean([3,4,4,8,12]),6.2)
 ]
+# Supplementary F05 examples.
+cases += [
+('F05 audio square',3**2,9),('F05 audio cube',2**3,8),('F05 audio negative square',(-3)**2,9),('F05 audio opposite square',-(3**2),-9),
+('F05 audio square root',sqrt(25),5),('F05 audio root of sum',sqrt(9+16),5),('F05 audio root quotient',round(sqrt(8/3),3),1.633),
+('F05 audio exercise square',(-4)**2,16),('F05 audio exercise root',sqrt(49),7),
+('F05 audio equation 1',10-3,7),('F05 audio equation 2',F(20,4),5),('F05 audio equation 3',F(17-2,3),5),
+('F05 audio equation exercise',F(40-10,5),6),('F05 audio maintenance',F(52-12,4),10),
+('F05 audio mean A',mean([5,5,5]),5),('F05 audio mean B',mean([1,5,9]),5),
+('F05 audio variance zero',pvariance([5,5,5]),0),('F05 audio population variance',pvariance([F(2),F(4),F(6)]),F(8,3)),
+('F05 audio population variance exact',pvariance([F(2),F(4),F(6)]),F(8,3)),('F05 audio population std',sqrt(pvariance([2,6])),2),
+('F05 audio sample variance',variance([2,4,6]),4),('F05 audio sample std',sqrt(variance([2,4,6])),2),
+('F05 audio exercise sample std',sqrt(variance([1,3,5])),2)
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)
