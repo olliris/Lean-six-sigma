@@ -86,6 +86,17 @@ cases += [
 ('F05 audio sample variance',variance([2,4,6]),4),('F05 audio sample std',sqrt(variance([2,4,6])),2),
 ('F05 audio exercise sample std',sqrt(variance([1,3,5])),2)
 ]
+# Supplementary F06 probability and sampling examples.
+cases += [
+('F06 audio even die',F(3,6),F(1,2)),('F06 audio frequency',F(6,10),F(3,5)),('F06 audio complement',1-F(2,10),F(4,5)),
+('F06 audio not six',F(5,6),1-F(1,6)),('F06 audio conditional preventive',F(8,40),F(1,5)),('F06 audio intersection',F(8,100),F(2,25)),
+('F06 audio first red',F(2,5),F(2,5)),('F06 audio second red conditional',F(1,4),F(1,4)),('F06 audio red red no replacement',F(2,5)*F(1,4),F(1,10)),
+('F06 audio red red replacement',F(2,5)**2,F(4,25)),('F06 audio red blue',F(2,5)*F(3,4),F(3,10)),('F06 audio blue red',F(3,5)*F(1,2),F(3,10)),
+('F06 audio exactly one red',F(2,5)*F(3,4)+F(3,5)*F(1,2),F(3,5)),('F06 audio global defects',F(8+3,100),F(11,100)),('F06 audio corrective defects',F(3,60),F(1,20)),
+('F06 audio discrete sum',F(1,4)+F(1,2)+F(1,4),1),('F06 audio uniform 2-5',F(5-2,10),F(3,10)),('F06 audio normal one sd',(20-2,20+2),(18,22)),
+('F06 audio normal two sd',(20-4,20+4),(16,24)),('F06 audio uniform 5-10',F(10-5,20),F(1,4)),('F06 audio one head',F(2,4),F(1,2)),
+('F06 audio sample p',F(2,20),F(1,10)),('F06 audio sample smaller',F(1,20),F(5,100)),('F06 audio sample larger',F(3,20),F(15,100)),('F06 audio sampling exercise',F(12,80),F(15,100))
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)

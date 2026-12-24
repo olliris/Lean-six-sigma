@@ -59,3 +59,10 @@ Contrôles du lot F03–F04 : 136 calculs sélectionnés réussis (+35), 15 fich
 - Variance et écart-type : population et échantillon (7 min 10 s) — 15 chapitres, micro-leçons 3, 4 de F05 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
 
 19/25 micro-leçons approfondies, 17 fichiers audio disponibles ; durée cumulée 96.9 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.
+
+
+### Compléments F06-probabilites, F06-distributions-echantillons
+- Probabilités, événements et arbres de probabilités (6 min 59 s) — 14 chapitres, micro-leçons 1, 2 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+- Distributions et échantillonnage : comprendre les données et le hasard (7 min 20 s) — 15 chapitres, micro-leçons 3, 4 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
+
+23/25 micro-leçons approfondies, 19 fichiers audio disponibles ; durée cumulée 111.2 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.

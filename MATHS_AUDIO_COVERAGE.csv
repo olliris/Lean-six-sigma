@@ -18,9 +18,9 @@ F05,1,"Puissances, racines et parenthèses",publié,F05-puissances-equations,pub
 F05,2,Équations : garder la balance équilibrée,publié,F05-puissances-equations,publié,363.024,"QC technique, écoute non confirmée"
 F05,3,Variance de population : construire le calcul,publié,F05-variance-ecart-type,publié,430.032,"QC technique, écoute non confirmée"
 F05,4,Échantillon : pourquoi diviser par n−1 ?,publié,F05-variance-ecart-type,publié,430.032,"QC technique, écoute non confirmée"
-F06,1,"Probabilité, fréquence et événement",publié,,à produire,,
-F06,2,Probabilités conditionnelles et arbre,publié,,à produire,,
-F06,3,Distributions discrètes et continues,publié,,à produire,,
-F06,4,Échantillonnage et biais,publié,,à produire,,
+F06,1,"Probabilité, fréquence et événement",publié,F06-probabilites,publié,419.04,"QC technique, écoute non confirmée"
+F06,2,Probabilités conditionnelles et arbre,publié,F06-probabilites,publié,419.04,"QC technique, écoute non confirmée"
+F06,3,Distributions discrètes et continues,publié,F06-distributions-echantillons,publié,440.04,"QC technique, écoute non confirmée"
+F06,4,Échantillonnage et biais,publié,F06-distributions-echantillons,publié,440.04,"QC technique, écoute non confirmée"
 F06,5,Intervalles de confiance : de l’estimation à l’incertitude,publié,,à produire,,
 F06,6,Tests d’hypothèses : décider sans surinterpréter,publié,,à produire,,
