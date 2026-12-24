@@ -28,4 +28,10 @@ Les sources sont citées à chaque micro-leçon : OpenStax *Prealgebra 2e* (2020
 - Les exemples résolus sont conçus et relus mais ces tests n'établissent pas une vérification automatique exhaustive de chaque phrase. Aucun test d'apprentissage réel chez un élève.
 
 ## Audio et professeur
-Les MP3 existants restent des introductions/synthèses. Aucune modification du script d'un fichier audio existant. Nouveaux enregistrements à réaliser pour les micro-leçons ; contrôle auditif exact des anciens fichiers toujours non confirmé. Le contexte transmis manuellement à ChatGPT inclut désormais la micro-leçon courante ; aucune API payante activée. L'architecture optionnelle d'API existante n'a pas été modifiée.
+Les MP3 existants restent des introductions/synthèses. Aucune modification du script d'un fichier audio existant. Nouveaux enregistrements à réaliser pour les micro-leçons non couvertes dans la matrice ; contrôle auditif exact des anciens fichiers toujours non confirmé. Le contexte transmis manuellement à ChatGPT inclut désormais la micro-leçon courante ; aucune API payante activée. L'architecture optionnelle d'API existante n'a pas été modifiée.
+
+## Capsules complémentaires publiées
+- Les décimales et les fractions, vraiment depuis zéro (6 min 12 s) — 15 chapitres, étapes 2, 3 de F01; fichier MP3 décodé et contrôlé sur le plan technique. Script fourni au moteur vocal, pas une transcription vérifiée à l’oreille.
+- Nombres négatifs, écarts et ordre des opérations (6 min 49 s) — 16 chapitres, étapes 4 de F01; fichier MP3 décodé et contrôlé sur le plan technique. Script fourni au moteur vocal, pas une transcription vérifiée à l’oreille.
+
+Voir `MATHS_AUDIO_COVERAGE.csv` pour distinguer précisément la couverture écrite et l’audio approfondi. Aucun ancien MP3 remplacé.
