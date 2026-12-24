@@ -110,6 +110,24 @@ cases += [
 ('F06 audio five bilateral',2*F(1,32),F(1,16)),('F06 audio six heads',F(1,2)**6,F(1,64)),('F06 audio six decision',F(1,64)<=F(5,100),True),
 ('F06 audio six rounded percent',round(100/64,2),1.56),('F06 audio p12 decision',F(12,100)<=F(5,100),False)
 ]
+# Révisions actives F01–F06: nouveaux exemples de calcul.
+cases += [
+('review F01 filters',3*8+5-4,25),('review F01 minutes',60+45,105),('review F01 decimal',F(6,10),F(3,5)),('review F01 fraction',F(3,4)*20,15),
+('review F01 priorities',6-2*4,-2),('review F01 parentheses',(6-2)*4,16),('review F01 defective percent',F(4,25)*100,16),('review F01 price',F(15,5)*8,24),
+('review F02 delta',30-40,-10),('review F02 relative',F(30-40,40)*100,-25),('review F02 points',12-16,-4),('review F02 relative rate',F(12-16,16)*100,-25),
+('review F02 consecutive',200*F(11,10)*F(9,10),198),('review F02 team A',F(6,30)*100,20),('review F02 team B',F(8,80)*100,10),('review F02 target',150*F(8,100),12),
+('review F03 Monday',F(5,50)*100,10),('review F03 Tuesday',F(5,100)*100,5),('review F03 total',round(100*10/150,2),6.67),('review F03 arithmetic mean',mean([10,5]),7.5),
+('review F03 histogram',[sum(a<=x<b for x in [2,4,5,6,9,11]) for a,b in [(0,4),(4,8),(8,12)]],[1,3,2]),
+('review F04 mean',mean([9,2,4,4,6]),5),('review F04 median',median([9,2,4,4,6]),4),('review F04 mode',multimode([9,2,4,4,6]),[4]),
+('review F04 range',9-2,7),('review F04 Q1',median([1,2,3,4]),2.5),('review F04 Q3',median([5,6,7,8]),6.5),('review F04 IQR',6.5-2.5,4),
+('review F04 deviations',[x-mean([9,2,4,4,6]) for x in [9,2,4,4,6]],[4,-3,-1,-1,1]),('review F04 zero sum',sum([4,-3,-1,-1,1]),0),('review F04 median outlier',median([49,2,4,4,6]),4),
+('review F05 square',(-5)**2,25),('review F05 root',sqrt(36),6),('review F05 equation',F(36-8,4),7),('review F05 mean',mean([4,6,8]),6),
+('review F05 sum sq',sum((x-6)**2 for x in [4,6,8]),8),('review F05 population variance',pvariance([F(4),F(6),F(8)]),F(8,3)),('review F05 sample variance',variance([4,6,8]),4),
+('review F05 sample std',sqrt(variance([4,6,8])),2),('review F06 die',F(2,6),F(1,3)),('review F06 complement',1-F(2,6),F(2,3)),
+('review F06 blue blue',F(2,5)*F(1,4),F(1,10)),('review F06 uniform',F(6-3,12),F(1,4)),('review F06 proportion',F(7,50),F(14,100)),
+('review F06 standard error',6/sqrt(36),1),('review F06 lower',30-1.96,28.04),('review F06 upper',30+1.96,31.96),
+('review F06 p04',F(4,100)<=F(5,100),True),('review F06 p08',F(8,100)<=F(5,100),False)
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)

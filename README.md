@@ -2,7 +2,7 @@
 
 ## Formation multimodale · 24 décembre 2026 · premier lot
 
-Deux introductions audio pilotes F01 et F02 et six capsules principales du socle mathématique F01–F06 (voix identique, contrôle auditif à confirmer), parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). L’interface redesign, les contenus, QCM et sauvegardes antérieurs sont préservés. Les principales leçons audio restent à produire.
+Deux introductions audio pilotes F01 et F02 et six capsules principales du socle mathématique F01–F06 (voix identique, contrôle auditif à confirmer), parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). L’interface redesign, les contenus, QCM et sauvegardes antérieurs sont préservés. Les 25 micro-leçons mathématiques ont des approfondissements audio. 6/6 révisions actives sont disponibles. Voir [état du socle mathématique](MATHS_V2.md) et [couverture audio](MATHS_AUDIO_COVERAGE.csv). Les principales leçons audio CSSC restent à produire.
 
 
 ## Parcours guidé et ressources universitaires · 23 décembre 2026

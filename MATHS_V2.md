@@ -73,3 +73,14 @@ Contrôles du lot F03–F04 : 136 calculs sélectionnés réussis (+35), 15 fich
 - Tests d'hypothèses : p-valeur, seuil et décision (7 min 17 s) — 14 chapitres, micro-leçons 6 de F06 ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal. Script fourni à la génération, non transcription vérifiée à l’oreille.
 
 25/25 micro-leçons approfondies, 21 fichiers audio disponibles ; durée cumulée 124.7 min. Les révisions audio et les cours principaux CSSC restent à produire. Aucun enregistrement précédent modifié.
+
+
+### Révisions actives et exercices oraux
+- Révision active F01 : les outils de calcul (2 min 58 s) — 6 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+- Révision active F02 : comparer taux, volumes et variations (3 min 03 s) — 6 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+- Révision active F03 : lire les données et pondérer (3 min 04 s) — 6 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+- Révision active F04 : moyenne, médiane et dispersion (3 min 04 s) — 6 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+- Révision active F05 : équations, variance et écart-type (3 min 04 s) — 6 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+- Révision active F06 : probabilités et inférence (3 min 46 s) — 7 chapitres avec questions, pauses et corrections orales ; voix originale française identique, MP3 décodable et contrôles de durée, niveau et signal.
+
+6/6 révisions publiées, 25/25 micro-leçons approfondies, 27 fichiers audio disponibles ; durée cumulée 143.7 min. Les scripts ne sont pas des transcriptions vérifiées à l’oreille. Les révisions renforcent les acquis sans remplacer les épreuves de maîtrise. Les introductions distinctes F03–F06 restent à produire ; les six capsules générales existantes assurent déjà une introduction/synthèse. Aucun cours théorique Green Belt ajouté.
