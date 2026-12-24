@@ -707,7 +707,7 @@ function mfQuestions(id,variant){
   n(0,`${(t+3)*5} pièces partagées entre 5 équipes. Pièces par équipe ?`,t+3,"Divise le total par 5 ; vérifie en multipliant le résultat par 5.");
   n(1,`${t},25 h en minutes ?`,t*60+15,`${t}×60 + 0,25×60 = ${t*60+15} min.`,true);
   n(1,`Arrondis ${t},237 au centième.`,t+.24,`Le troisième chiffre après la virgule vaut 7 : ${t},24.`);
-  n(2,`Écris ${t}/8 sous forme décimale.`,t/8,"Divise le numérateur par 8 (1/8 = 0,125).",true);
+  n(2,`Écris ${t}/8 sous forme décimale (sans fraction).`,t/8,"Divise le numérateur par 8 (1/8 = 0,125). La réponse doit être un nombre décimal.",true); Q[Q.length-1].decimalOnly=true;
   n(2,`Calcule 1/2 + ${t}/8 (fraction ou décimal).`,(4+t)/8,"1/2=4/8 ; additionne ensuite les numérateurs.");
   n(3,`Calcule ${t} − ${t+5}.`,-5,"Soustraire un nombre plus grand donne −5.");
   n(3,`Calcule ${t}+3×4.`,t+12,"Multiplie avant d’additionner.");
@@ -791,7 +791,7 @@ function mfParse(x){
  const f=s.match(/^([+-]?\d+)\s*\/\s*([+-]?\d+)$/);
  return f&&Number(f[2])!==0?Number(f[1])/Number(f[2]):NaN;
 }
-function mfCorrect(q,val){if(q.type==="choice")return String(val)===q.answer;const x=mfParse(val);return Number.isFinite(x)&&Math.abs(x-q.answer)<=q.tolerance+1e-10}
+function mfCorrect(q,val){if(q.type==="choice")return String(val)===q.answer;if(q.decimalOnly&&String(val).includes("/"))return false;const x=mfParse(val);return Number.isFinite(x)&&Math.abs(x-q.answer)<=q.tolerance+1e-10}
 function mfEvaluate(id,m){
  const qs=mfQuestions(id,m.variant),results=qs.map((q,i)=>mfCorrect(q,m.answers[i])),score=results.filter(Boolean).length;
  return {results,score,total:qs.length,pass:score/qs.length>=.8&&qs.every((q,i)=>!q.critical||results[i])};
@@ -799,7 +799,7 @@ function mfEvaluate(id,m){
 function mfAssessment(id){
  const m=mfEntry(id),qs=mfQuestions(id,m.variant),result=m.result;
  const label=(q,i)=>'Question '+(i+1)+' · '+(q.critical?'essentielle · ':'')+MF_LESSONS[id][q.topic][0];
- let h='<section class="mf-assessment"><h3>Évaluation de maîtrise</h3><p>'+qs.length+' questions sans correction immédiate. Pour réussir : au moins 80 % et toutes les questions essentielles justes. Calculatrice autorisée ; fais le raisonnement sur papier. Les réponses numériques acceptent virgule, point ou fraction simple. Les pourcentages doivent être saisis sans signe %.</p>';
+ let h='<section class="mf-assessment"><p>'+qs.length+' questions sans correction immédiate. Pour réussir : au moins 80 % et toutes les questions essentielles justes. Calculatrice autorisée ; fais le raisonnement sur papier. Les réponses numériques acceptent virgule, point ou fraction simple, sauf si une écriture décimale est demandée. Les pourcentages doivent être saisis sans signe %.</p>';
  if(m.legacyDone&&!m.validatedAt)h+='<div class="notice">Ton ancienne validation QCM est conservée dans l’historique ; elle ne suffisait pas à démontrer la maîtrise. Passe ce nouveau test pour obtenir le statut actualisé.</div>';
  if(m.validatedAt)h+='<p class="tag">Maîtrise déjà validée le '+esc(new Date(m.validatedAt).toLocaleDateString('fr-FR'))+'</p>';
  if(result)h+='<div class="'+(result.pass?'worked':'notice')+'" role="status"><h3>'+result.score+'/'+result.total+' · '+(result.pass?'Épreuve réussie':'À consolider')+'</h3><p>'+ (result.pass?'Tu peux valider cette unité.':'Revois les notions signalées ci-dessous, puis essaie une variante avec d’autres nombres.')+'</p></div>';

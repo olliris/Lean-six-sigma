@@ -38,7 +38,7 @@ for(let v=0;v<7;v++){
 }
 assert.equal(questionCount,57);
 console.log("PASS",checks,"answer keys across seven variant sets;",questionCount,"questions per full set; 25 lessons / 75 resolved examples / 50 practice prompts.");
-ev(`assert.equal(mfParse(" 1,25 "),1.25);assert.equal(mfParse("3/4"),.75);assert.equal(mfParse("−3"),-3);assert(Number.isNaN(mfParse("")));assert(Number.isNaN(mfParse("1/0")));assert(Number.isNaN(mfParse("2+2")));
+ev(`assert.equal(mfParse(" 1,25 "),1.25);assert.equal(mfParse("3/4"),.75);assert.equal(mfParse("−3"),-3);assert(Number.isNaN(mfParse("")));assert(Number.isNaN(mfParse("1/0")));assert(Number.isNaN(mfParse("2+2")));assert(!mfCorrect(mfQuestions("F01",0)[4],"1/8"));assert(mfCorrect(mfQuestions("F01",0)[4],"0,125"));
 S.guided={F01:{step:2,answer:1,done:true,completedAt:1}};mmAudio("F01-intro").heard=true;mmAudio("F01-intro").position=35;assert(!guidedDone("F01"));
 guidedRender("F01");assert.equal(mfEntry("F01").legacyStep,2);assert(mfEntry("F01").legacyDone);assert.equal(guidedEntry("F01").answer,1);assert.equal(guidedEntry("F01").completedAt,1);
 guidedAction("guided-done","F01");assert(!guidedDone("F01"));

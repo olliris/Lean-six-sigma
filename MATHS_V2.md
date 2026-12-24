@@ -24,7 +24,7 @@ Les sources sont citées à chaque micro-leçon : OpenStax *Prealgebra 2e* (2020
 - `node qa.cjs` : PASS, 62 leçons, 514 questions, régression des examens et fonctions simulées.
 - `node qa_multimodal_unit.cjs` : PASS, 8 MP3, lecture simulée et séparation de progression.
 - `python audit_foundations.py` : 68 contrôles numériques historiques, 8 fichiers/durées.
-- `node qa_math_v2.cjs` : PASS pour les 399 clés, migration, test incomplet, échec malgré 90 % avec notion essentielle incorrecte, nouvelle variante, historique, validation et révision ciblée. Le lancement Chromium dans l'environnement local est bloqué (exécutable absent) ; la partie navigateur automatisée n'a pas pu être exécutée.
+- `node qa_math_v2.cjs` : PASS pour les 399 clés, migration, test incomplet, échec malgré 90 % avec notion essentielle incorrecte, nouvelle variante, historique, validation et révision ciblée. Le lancement Chromium dans l'environnement local est bloqué (exécutable absent) ; la partie navigateur automatisée n'a pas pu être exécutée. Vérification sur GitHub Pages par navigateur distant : sommaire renforcé, F01, illustration des fractions et affichage des 10 champs de l'évaluation ; aucune fausse validation déposée dans la progression de l'utilisateur.
 - Les exemples résolus sont conçus et relus mais ces tests n'établissent pas une vérification automatique exhaustive de chaque phrase. Aucun test d'apprentissage réel chez un élève.
 
 ## Audio et professeur
