@@ -1,0 +1,52 @@
+"""Reproduce the selected arithmetic checks from the 2026-12-24 audit.
+This does not prove mastery, scan every numeric statement, or transcribe audio.
+Run: python audit_foundations.py (ffprobe optional for media checks).
+"""
+from fractions import Fraction as F
+from statistics import mean, median, multimode, pvariance, variance
+from math import sqrt, isclose
+from pathlib import Path
+import json
+import shutil
+import subprocess
+
+cases=[
+('addition',6+4,10),('soustraction',10-3,7),('multiplication',3*4,12),('division',F(12,3),4),
+('fraction',F(3,4),F(75,100)),('dossiers 5/20',F(5,20)*100,25),('dossiers 6/24',F(6,24)*100,25),
+('proportion repas',F(8,4)*6,12),('prix 7 filtres',F(20,4)*7,35),('priorité opérations',3*4+2,14),
+('parenthèses',(3+2)*4,20),('prix 8 pièces',F(30,5)*8,48),('exemple 6/40',F(6,40)*100,15),('quiz 8/50',F(8,50)*100,16),
+('F02 différence prix',50-40,10),('baisse prix',F(50-40,50)*100,20),('variations successives',100*F(110,100)*F(90,100),99),
+('points',20-15,5),('réduction relative',F(20-15,20)*100,25),('relative 5%',20*F(95,100),19),
+('taux avant',F(8,40)*100,20),('taux après',F(12,100)*100,12),('réduction taux',F(20-12,20)*100,40),
+('baseline EAM',F(90,500)*100,18),('cible EAM',500*F(7,100),35),('retours évités',90-35,55),
+('quiz F02',F(10-8,10)*100,20),('exercice F02',F(8-6,8)*100,25),('variation délai',F(20-15,20)*100,25),
+('F03 lundi',F(3,30)*100,10),('F03 mardi',F(4,80)*100,5),('taux global',F(7,110)*100,F(70,11)),('moyenne simple',F(10+5,2),F(15,2)),('exercice F03',F(2+3,10+90)*100,5),
+('F04 moyenne',mean([2,4,4,10]),5),('médiane',median([2,4,4,10]),4),('mode',multimode([2,4,4,10]),[4]),
+('médiane impair',median([2,5,8]),5),('médiane tri',median([9,2,5,4]),4.5),
+('colis exceptionnel moyenne',mean([2,4,4,50]),15),('colis exceptionnel médiane',median([2,4,4,50]),4),
+('dispersion A',max([4,5,6])-min([4,5,6]),2),('dispersion B',max([1,5,9])-min([1,5,9]),8),
+('exercice moyenne',mean([3,5,5,7]),5),('exercice médiane',median([3,5,5,7]),5),('exercice mode',multimode([3,5,5,7]),[5]),('exercice étendue',7-3,4),
+('F05 carré',(-2)**2,4),('racine carrée',sqrt(9),3),('équation 1',10-3,7),('équation 2',F(20,4),5),('équation 3',F(40,8),5),
+('variance population',pvariance([F(2),F(4),F(6)]),F(8,3)),('variance échantillon',variance([2,4,6]),4),('écart-type population',sqrt(pvariance([2,4,6])),sqrt(8/3)),('écart-type échantillon',sqrt(variance([2,4,6])),2),
+('F05 population exercice',pvariance([F(1),F(3),F(5)]),F(8,3)),('F05 échantillon exercice',variance([1,3,5]),4),('F05 quiz',sqrt(16),4),
+('F06 pile',F(1,2),F(50,100)),('fréquence observée',F(6,10),F(60,100)),('complément',100-20,80),('indépendance',F(1,2)**2,F(1,4)),('distribution somme',F(1,4)+F(2,4)+F(1,4),1),
+('taux échantillon',F(2,20)*100,10),('variation échantillon faible',F(1,20)*100,5),('variation échantillon haute',F(3,20)*100,15),('dé',round(float(F(1,6)*100),1),16.7)]
+for label, result, expected in cases:
+    ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
+    assert ok, (label, result, expected)
+print(f"{len(cases)} selected numerical checks: PASS")
+root = Path(__file__).resolve().parent
+app = (root / "app.js").read_text(encoding="utf-8")
+episodes = json.JSONDecoder().raw_decode(app.split("const AUDIO_EPISODES = ", 1)[1])[0]
+assert len(episodes) >= 8
+assert {f"F{i:02}" for i in range(1,7)} <= {e["unit"] for e in episodes}
+probe = shutil.which("ffprobe")
+for episode in episodes:
+    path = root / episode["src"]
+    assert path.is_file() and path.stat().st_size > 0, path
+    assert episode["transcript"].strip(), episode["id"]
+    if probe:
+        duration = float(subprocess.check_output([probe,"-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(path)], text=True))
+        assert abs(duration - episode["duration"]) < 0.15, (episode["id"], duration, episode["duration"])
+print(f"{len(episodes)} audio files and scripts present. Duration checks: {'PASS' if probe else 'SKIPPED (ffprobe absent)'}.")
+print("No speech recognition or pedagogical mastery test performed.")
