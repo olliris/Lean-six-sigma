@@ -31,6 +31,25 @@ cases=[
 ('F05 population exercice',pvariance([F(1),F(3),F(5)]),F(8,3)),('F05 échantillon exercice',variance([1,3,5]),4),('F05 quiz',sqrt(16),4),
 ('F06 pile',F(1,2),F(50,100)),('fréquence observée',F(6,10),F(60,100)),('complément',100-20,80),('indépendance',F(1,2)**2,F(1,4)),('distribution somme',F(1,4)+F(2,4)+F(1,4),1),
 ('taux échantillon',F(2,20)*100,10),('variation échantillon faible',F(1,20)*100,5),('variation échantillon haute',F(3,20)*100,15),('dé',round(float(F(1,6)*100),1),16.7)]
+# Examples from the three supplemental podcasts F01 operations / proportions / F02.
+cases += [
+('audio apples',7+5-3,9),('audio keys',4*6,24),('audio sharing',F(24,3),8),
+('audio times',2*60+30,150),('audio filters',6*8+3,51),('audio joints',5*4+2,22),
+('audio sharing joints',F(22,2),11),('audio egg fraction',F(5,20)*100,25),
+('audio 15 percent',F(15,100)*80,12),('audio unit price',F(20,4)*7,35),
+('audio fixed fees',7*5+10,45),('audio nonconforming units',F(3,15)*100,20),
+('audio EAM baseline',F(90,500)*100,18),('audio EAM target',500*F(7,100),35),
+('audio EAM avoided',90-35,55),('audio incomplete',F(9,60)*100,15),
+('audio projection',200*F(15,100),30),('audio price delta',40-50,-10),
+('audio price relative',F(40-50,50)*100,-20),('audio trip increase',F(25-20,20)*100,25),
+('audio trip reversal',F(20-25,25)*100,-20),('audio points',15-20,-5),
+('audio relative percent',F(15-20,20)*100,-25),('audio successive change',100*F(110,100)*F(90,100),99),
+('audio workshop A',F(8,40)*100,20),('audio workshop B',F(12,100)*100,12),
+('audio defect units',F(2,10)*100,20),('audio defects per unit',F(6,10),F(3,5)),
+('audio EAM target points',7-18,-11),('audio EAM relative reduction rounding',round(100*11/18,1),61.1),
+('audio exercise points',9-12,-3),('audio exercise relative',F(9-12,12)*100,-25),
+('audio exercise volume',200*F(9,100),18)
+]
 for label, result, expected in cases:
     ok = isclose(result, expected, rel_tol=1e-10, abs_tol=1e-10) if isinstance(result, float) else result == expected
     assert ok, (label, result, expected)

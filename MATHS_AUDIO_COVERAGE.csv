@@ -1,12 +1,12 @@
 unité,étape,micro-leçon,écrit,capsule ciblée,statut,durée_s,qualité audio
-F01,1,"Nombres, unités et opérations",publié,,à produire,,
+F01,1,"Nombres, unités et opérations",publié,F01-operations,publié,231.048,"QC technique, écoute non confirmée"
 F01,2,Comprendre les décimales et l’arrondi,publié,F01-fractions,publié,372.552,"QC technique, écoute non confirmée"
 F01,3,"Fractions : partager, simplifier, calculer",publié,F01-fractions,publié,372.552,"QC technique, écoute non confirmée"
 F01,4,Nombres signés et ordre des opérations,publié,F01-signs,publié,409.056,"QC technique, écoute non confirmée"
-F01,5,Pourcentages et proportionnalité,publié,,à produire,,
-F02,1,Comparer en unités et en pourcentage,publié,,à produire,,
-F02,2,Points de pourcentage et variations successives,publié,,à produire,,
-F02,3,Comparer des volumes et des définitions,publié,,à produire,,
+F01,5,Pourcentages et proportionnalité,publié,F01-proportion,publié,283.248,"QC technique, écoute non confirmée"
+F02,1,Comparer en unités et en pourcentage,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
+F02,2,Points de pourcentage et variations successives,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
+F02,3,Comparer des volumes et des définitions,publié,F02-variations,publié,398.952,"QC technique, écoute non confirmée"
 F03,1,"Lire un tableau : titres, unités et dénominateurs",publié,,à produire,,
 F03,2,"Lire les graphiques : barres, courbes, histogrammes",publié,,à produire,,
 F03,3,Taux global : pourquoi pondérer ?,publié,,à produire,,

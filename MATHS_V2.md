@@ -35,3 +35,12 @@ Les MP3 existants restent des introductions/synthèses. Aucune modification du s
 - Nombres négatifs, écarts et ordre des opérations (6 min 49 s) — 16 chapitres, étapes 4 de F01; fichier MP3 décodé et contrôlé sur le plan technique. Script fourni au moteur vocal, pas une transcription vérifiée à l’oreille.
 
 Voir `MATHS_AUDIO_COVERAGE.csv` pour distinguer précisément la couverture écrite et l’audio approfondi. Aucun ancien MP3 remplacé.
+
+### Compléments F01 et F02
+- Compter, comprendre les unités et calculer (3 min 51 s) — 10 chapitres, étapes 1 de F01 ; fichier MP3 décodable, contrôle des durées, niveaux et silences.
+- Les pourcentages et la règle de trois (4 min 43 s) — 12 chapitres, étapes 5 de F01 ; fichier MP3 décodable, contrôle des durées, niveaux et silences.
+- Mesurer une amélioration : écarts, points et taux (6 min 38 s) — 16 chapitres, étapes 1, 2, 3 de F02 ; fichier MP3 décodable, contrôle des durées, niveaux et silences.
+
+Les 8 micro-leçons de F01–F02 ont désormais un approfondissement dédié ; 17 restent à couvrir précisément en F03–F06. Les synthèses précédentes sont conservées et positionnées après les approfondissements de F01 et F02. Chaque épisode a un titre explicite dans le catalogue. Les scripts originaux fournis sont conservés comme référence, l’écoute de vérification des mots et de la voix n’a pas pu être effectuée.
+
+Contrôles du lot : 101 calculs contrôlés (dont 33 nouveaux), 13 fichiers audio et durées, 62 leçons et 514 QCM conservés ; tests multimodaux et tests de maîtrise simulés réussis. Le navigateur Chromium local reste indisponible.
