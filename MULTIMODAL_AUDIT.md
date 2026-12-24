@@ -42,3 +42,13 @@ Pilotes : environ 1,29 Mo total, dans le dépôt, chargement metadata seulement.
 
 ## Critères d'acceptation pour les lots suivants
 Pour chaque unité : cours écrit intact, prérequis vérifiés, introduction + principal + révision audio originaux, au moins un exercice progressif et évaluation, transcription vérifiée, chapitres, audio réellement décodable, test sur iPhone + Android, ligne de matrice mise à jour. Pour l'IA : test d'autorisation, coût avec usage réel, réponses contextualisées et citations, refus de révéler les secrets, conservation/effacement des difficultés, consentement micro et limites de facture. Aucun indicateur ne sera déclaré terminé sans preuve.
+
+
+## Lot 2 — capsules principales F01 et F02
+- F01-main : 371,06 s (6 min 11 s), opérations, fractions, proportions, règle de trois, taux, pièges, exercice et correction.
+- F02-main : 380,16 s (6 min 20 s), différence absolue, variation relative, points de pourcentage, comparaison à volumes variables, cas EAM fictif et exercice corrigé.
+- 32 sections originales générées avec la même voix autorisée, WAV et fichiers de continuation conservés en privé. Encodage mono MP3 48 kbit/s et normalisation par section, décodage vérifié. Chapitres alignés sur les limites d'assemblage (pas de reconnaissance vocale). Scripts de génération complets signalés comme non vérifiés mot à mot ; contrôle auditif indispensable pour confirmer prononciations, fidélité des mots et continuité de la voix. Mesures : crête avant encodage ≤ −3,1 dBFS ; pause jusqu'à 7,66 s dans l'exercice F02, correspondant à une plage de signal faible, non vérifiée à l'oreille.
+- Les deux introductions demeurent disponibles. Deux sur six capsules de fondations sont produites ; les révisions audio, autres fondations et cours principaux CSSC restent à produire. Matrice officielle inchangée : **0/253 objectifs CSSC couverts par des cours audio complets** (ces deux capsules enseignent des prérequis, pas l'intégralité d'un objectif du registre).
+- Professeur sans API : contexte préparé localement pour l'abonnement ChatGPT Plus, avec chapitre et extrait du script de référence. Aucun appel API ni frais API supplémentaires. Le backend optionnel reste non déployé. L'écoute n'est jamais une validation.
+- Correction de reprise en présence de plusieurs lecteurs : ne pas écraser la position mémorisée si la piste n'a pas chargé ses métadonnées ; uniformiser les sélecteurs de vitesse. Nouveaux tests de chapitres, ordre de lecture, progression et contexte.
+- Stockage cumulatif des quatre fichiers : environ 5,79 Mo. Aucun hébergement payant ajouté ; stockage objet à envisager avant la production à grande échelle.

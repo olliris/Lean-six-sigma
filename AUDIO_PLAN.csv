@@ -1,6 +1,6 @@
 ordre,palier,unit_id,titre,intro_id,intro_statut,episode_principal_id,type,duree_cible_min,statut_principal,revision_id,statut_revision,evaluation
-1,Se lever · Les outils de base,F01,Compter et pourcentages,F01-intro,pilote publié — QC technique uniquement,F01-main,capsule maths,5–15,à produire,F01-revision,à produire,QCM de fondations existant et nouveaux exercices
-2,Se lever · Les outils de base,F02,Comparer les taux,F02-intro,pilote publié — QC technique uniquement,F02-main,capsule maths,5–15,à produire,F02-revision,à produire,QCM de fondations existant et nouveaux exercices
+1,Se lever · Les outils de base,F01,Compter et pourcentages,F01-intro,pilote publié — QC technique uniquement,F01-main,capsule maths,5–15,capsule publiée (6 min 11 s) — QC technique uniquement,F01-revision,à produire,QCM de fondations existant et nouveaux exercices
+2,Se lever · Les outils de base,F02,Comparer les taux,F02-intro,pilote publié — QC technique uniquement,F02-main,capsule maths,5–15,capsule publiée (6 min 20 s) — QC technique uniquement,F02-revision,à produire,QCM de fondations existant et nouveaux exercices
 3,Se lever · Les outils de base,F03,Tableaux et graphiques,F03-intro,à produire,F03-main,capsule maths,5–15,à produire,F03-revision,à produire,QCM de fondations existant et nouveaux exercices
 4,Se lever · Les outils de base,F04,Moyenne médiane dispersion,F04-intro,à produire,F04-main,capsule maths,5–15,à produire,F04-revision,à produire,QCM de fondations existant et nouveaux exercices
 5,Se lever · Les outils de base,F05,Symboles et calculs,F05-intro,à produire,F05-main,capsule maths,5–15,à produire,F05-revision,à produire,QCM de fondations existant et nouveaux exercices

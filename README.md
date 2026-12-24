@@ -2,7 +2,7 @@
 
 ## Formation multimodale · 24 décembre 2026 · premier lot
 
-Deux introductions audio pilotes sur F01 et F02, parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). L’interface redesign, les contenus, QCM et sauvegardes antérieurs sont préservés. Les principales leçons audio restent à produire.
+Deux introductions audio pilotes et deux capsules principales sur F01 et F02 (environ 12 min 31 s de capsules, voix identique, contrôle auditif à confirmer), parcours podcast synchronisé, mathématiques renforcées, projet DMAIC fil rouge et aide contextualisée vers ChatGPT. Le professeur OpenAI direct est préparé en backend, non déployé. Voir [audit de livraison](MULTIMODAL_AUDIT.md), [matrice](MULTIMODAL_COVERAGE.csv), [plan de production](AUDIO_PLAN.csv) et [intégration sécurisée](tutor-worker/README.md). L’interface redesign, les contenus, QCM et sauvegardes antérieurs sont préservés. Les principales leçons audio restent à produire.
 
 
 ## Parcours guidé et ressources universitaires · 23 décembre 2026
