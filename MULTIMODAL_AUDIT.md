@@ -69,3 +69,8 @@ Pour chaque unité : cours écrit intact, prérequis vérifiés, introduction + 
 - Les révisions sont des exercices originaux de récupération active, avec consigne de mettre le lecteur en pause avant correction. Le compteur « Révisions audio » mesure la disponibilité, pas la maîtrise. Les deux introductions historiques et les six capsules initiales sont conservées ; les introductions distinctes F03–F06 ne sont pas ajoutées dans ce lot car les capsules existantes jouent déjà ce rôle de synthèse.
 - Les scripts d’enregistrement sont disponibles avec les chapitres et constituent des scripts de référence, non des transcriptions vérifiées à l’oreille. Six séquences de révision présentaient des plages de quasi-silence anormales et ont été corrigées avec le même profil vocal ; les fichiers finaux sont décodables et leurs durées, niveaux et signal sont contrôlés. L'écoute effective reste à effectuer.
 - Tests : 254 calculs sélectionnés, 27 MP3 et métadonnées, tests simulés de navigation et reprise, séparation de la progression d’écoute et de maîtrise, 62 leçons et 514 QCM préservés (2 030 choix). Le test navigateur Chromium local demeure indisponible. Les cours principaux CSSC restent à produire : aucun podcast théorique n’a été ajouté dans ce lot.
+
+
+## Démarrage du parcours audio théorique — D01
+- Introduction, quatre parties principales (33 min 35 s) et révision, dans l’ordre du parcours. Les 36 entrées du registre exclusivement associées à D01 sont marquées audio publié. Le compteur « Cours théoriques complets » exige l’ensemble des parties. Aucun contenu écrit ou QCM modifié.
+- Même profil vocal francophone autorisé, scripts et chapitres de référence, contrôles techniques. Voir `AUDIO_THEORY_LOG.md`.

@@ -1,25 +1,25 @@
 ordinal,scope,chapter,theme,candidate_lessons,evidence,question,review,white_prerequisite,written_lesson,exercise_in_lesson,audio_main_target,audio_revision_target,audio_published
-B001,Y+G,1,Décider sur preuve,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B002,Y+G,1,Intuition et limites,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B003,Y+G,1,Essai contrôlé,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B004,Y+G,1,Échelle sigma,D01,D01 §2,Trace-C1-J,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B005,Y+G,1,Impact du volume,D01,D01 §2,Trace-C1-C,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B006,Y+G,1,Conversion,D01,D01 §2,Trace-C1-A,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B007,Y+G,1,Choix des priorités,D01,D01 §3,Trace-C1-E,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B008,Y+G,1,Principes,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B009,Y+G,1,Besoins clients,D01,D01 §3,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B010,Y+G,1,Flux de valeur,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B011,Y+G,1,Amélioration continue,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B012,Y+G,1,Dispersion,D01,D01 §4,Field-D01-2,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B013,Y+G,1,Étapes inutiles,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B014,Y+G,1,Transfert de compétence,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B015,Y+G,1,Surveillance,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B016,Y+G,1,Obstacles,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B017,Y+G,1,Soutien,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B018,Y+G,1,Moyens,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B019,Y+G,1,Exécution,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B020,Y+G,1,Données accessibles,D01,D01 §1,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B021,Y+G,1,Transposition aux services,D01,D01 §4,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B001,Y+G,1,Décider sur preuve,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B002,Y+G,1,Intuition et limites,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B003,Y+G,1,Essai contrôlé,D01,D01 §1,Trace-C1-B,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B004,Y+G,1,Échelle sigma,D01,D01 §2,Trace-C1-J,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B005,Y+G,1,Impact du volume,D01,D01 §2,Trace-C1-C,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B006,Y+G,1,Conversion,D01,D01 §2,Trace-C1-A,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B007,Y+G,1,Choix des priorités,D01,D01 §3,Trace-C1-E,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B008,Y+G,1,Principes,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B009,Y+G,1,Besoins clients,D01,D01 §3,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B010,Y+G,1,Flux de valeur,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B011,Y+G,1,Amélioration continue,D01,D01 §4,Trace-C1-I,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B012,Y+G,1,Dispersion,D01,D01 §4,Field-D01-2,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B013,Y+G,1,Étapes inutiles,D01,D01 §4,Trace-C1-F,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B014,Y+G,1,Transfert de compétence,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B015,Y+G,1,Surveillance,D01,D01 §4,Trace-C1-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B016,Y+G,1,Obstacles,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B017,Y+G,1,Soutien,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B018,Y+G,1,Moyens,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B019,Y+G,1,Exécution,D01,D01 §4,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B020,Y+G,1,Données accessibles,D01,D01 §1,Trace-C1-G,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B021,Y+G,1,Transposition aux services,D01,D01 §4,Trace-C1-H,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
 B022,Y+G,2,Origines des cartes de contrôle,D13,"CSSC ch. 2 p. 12–14 · Cartes, z, PDCA et PDSA",C6-2-A,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
 B023,Y+G,2,Système Toyota,D13,CSSC ch. 2 p. 15–16 · Flux et jidoka,C6-2-B,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
 B024,Y+G,2,Réduction des défauts chez Motorola,D13,CSSC ch. 2 p. 16–17 · Définition et dénominateur,C6-2-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
@@ -41,11 +41,11 @@ B039,Y+G,3,Niveaux Rummler-Brache,D13,CSSC ch. 3 p. 26–28 · Neuf cases et six
 B040,Y+G,3,Cycle Scrum,D13,CSSC ch. 3 p. 28 · Sprint et qualité,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
 B041,Y+G,3,Expérience client,D13,CSSC ch. 3 p. 29 · Parcours et délais,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
 B042,Y+G,3,Approche JumpStart,D13,CSSC ch. 3 p. 29–30 · Atelier et limites,C6-3-C,reviewed,oui (chap. 1–3),D13,exercice + étude de référence,D13-main,D13-revision,non — à produire
-B043,Y+G,3,Critères de choix,D01,CSSC ch. 3 p. 30–31 · Critères de lancement,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B044,Y+G,3,Causes incertaines,D01,CSSC ch. 3 p. 30 · Alerte et mesure,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B045,Y+G,3,Périmètre flou,D01,CSSC ch. 3 p. 30–31 · Périmètre et arbitrage,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B046,Y+G,3,Dépendances complexes,D01,CSSC ch. 3 p. 31 · Interactions et stratification,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B047,Y+G,3,Pertes liées au procédé,D01,CSSC ch. 3 p. 31 · Coût unitaire et projection,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B043,Y+G,3,Critères de choix,D01,CSSC ch. 3 p. 30–31 · Critères de lancement,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B044,Y+G,3,Causes incertaines,D01,CSSC ch. 3 p. 30 · Alerte et mesure,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B045,Y+G,3,Périmètre flou,D01,CSSC ch. 3 p. 30–31 · Périmètre et arbitrage,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B046,Y+G,3,Dépendances complexes,D01,CSSC ch. 3 p. 31 · Interactions et stratification,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B047,Y+G,3,Pertes liées au procédé,D01,CSSC ch. 3 p. 31 · Coût unitaire et projection,C6-3-D,reviewed,oui (chap. 1–3),D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
 B048,Y+G,5,Repérer les sept pertes,D02,CSSC ch. 5 p. 51–61 · Trajet du kit,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
 B049,Y+G,5,Produire trop tôt,D02,CSSC ch. 5 p. 52–53 · Lancement excédentaire,LSS-057,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
 B050,Y+G,5,Corriger et refaire,D02,CSSC ch. 5 p. 54–55 · Prévention et reroutage,C6-5-A,reviewed,non,D02,exercice + étude de référence,D02-main,D02-revision,non — à produire
@@ -81,7 +81,7 @@ B079,Y+G,6,Défauts par million,D08,"p. 84–85 · Défauts, dossiers atteints e
 B080,Y+G,6,Défauts par unité,D08,"p. 84–85 · Défauts, dossiers atteints et rendement réel · Défauts par unité",LSS-128,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
 B081,Y+G,6,Réussite sans reprise,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Réussite sans reprise",LSS-136,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
 B082,Y+G,6,Rendement sur plusieurs étapes,D08,"p. 85–87 · Défauts, dossiers atteints et rendement réel · Rendement sur plusieurs étapes",LSS-136,reviewed,non,D08,exercice + étude de référence,D08-main,D08-revision,non — à produire
-B083,Y+G,7,Modéliser les facteurs de Y,D01,p. 88–89 · Construire un modèle de retard que l’on peut contredire · Modéliser les facteurs de Y,C6-7-Y,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B083,Y+G,7,Modéliser les facteurs de Y,D01,p. 88–89 · Construire un modèle de retard que l’on peut contredire · Modéliser les facteurs de Y,C6-7-Y,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
 B084,Y+G,7,Remonter la chaîne causale,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Remonter la chaîne causale,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
 B085,Y+G,7,Limites des pourquoi,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Limites des pourquoi,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
 B086,Y+G,7,Animer un questionnement,M06,p. 89–92 · Animer les cinq pourquoi sans inventer la cause · Animer un questionnement,LSS-016,reviewed,non,M06,exercice + étude de référence,M06-main,M06-revision,non — à produire
@@ -139,15 +139,15 @@ B137,Y+G,11,Calcul du chemin critique,D12,"p. 149–151 · Calendrier, marges, p
 B138,Y+G,11,Revue de jalon,D12,"p. 151–152 · Revue de jalon, contrôles intermédiaires et décision du sponsor",C6-11-B,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
 B139,Y+G,11,Budget du projet,D12,"p. 152–153 · Revue de jalon, engagements, trésorerie et coûts complets",C6-11-B,reviewed,non,D12,exercice + étude de référence,D12-main,D12-revision,non — à produire
 B140,Y+G,11,Critères de réussite,D06,"p. 153 · Convenir du succès, cible conjointe disponibilité et preuves",LSS-065,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
-B141,Y+G,12,Améliorer ou concevoir,D01,"p. 154–158 · DMADV, décision de reconception et révision du mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B142,Y+G,12,Accord sur le problème,D01,"p. 155–156 et 158–159 · DMAIC, trajet, indicateur, SIPOC et mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B143,Y+G,12,État initial,D01,"p. 156 et 159–160 · DMAIC, demandes uniques et comparaison des codages",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B144,Y+G,12,Mécanisme causal,D01,"p. 156 et 160–161 · DMAIC, hypothèse, comparaison et reproduction du défaut",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B145,Y+G,12,Essai du changement,D01,"p. 157 et 161–162 · DMAIC, essai contrôlé et biais de composition",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B146,Y+G,12,Maintien du gain,D01,"p. 157 et 162–163 · DMAIC, réaction simulée, transfert et capitalisation",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B147,Y+G,12,Conception,D01,"p. 157 et 163–164 · DMADV, construction hors ligne et optimisation",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B148,Y+G,12,Vérification du besoin,D01,"p. 164–165 · DMADV, exigences et preuve de conservation du reçu",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
-B149,Y+G,12,Fractionnement en projets,D01,"p. 165 · DMADV, découpage par phases et preuve inter-lots",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,non — à produire
+B141,Y+G,12,Améliorer ou concevoir,D01,"p. 154–158 · DMADV, décision de reconception et révision du mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B142,Y+G,12,Accord sur le problème,D01,"p. 155–156 et 158–159 · DMAIC, trajet, indicateur, SIPOC et mandat",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B143,Y+G,12,État initial,D01,"p. 156 et 159–160 · DMAIC, demandes uniques et comparaison des codages",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B144,Y+G,12,Mécanisme causal,D01,"p. 156 et 160–161 · DMAIC, hypothèse, comparaison et reproduction du défaut",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B145,Y+G,12,Essai du changement,D01,"p. 157 et 161–162 · DMAIC, essai contrôlé et biais de composition",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B146,Y+G,12,Maintien du gain,D01,"p. 157 et 162–163 · DMAIC, réaction simulée, transfert et capitalisation",C6-12-B,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B147,Y+G,12,Conception,D01,"p. 157 et 163–164 · DMADV, construction hors ligne et optimisation",C6-12-A,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B148,Y+G,12,Vérification du besoin,D01,"p. 164–165 · DMADV, exigences et preuve de conservation du reçu",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
+B149,Y+G,12,Fractionnement en projets,D01,"p. 165 · DMADV, découpage par phases et preuve inter-lots",C6-12-C,reviewed,non,D01,exercice + étude de référence,D01-main,D01-revision,"oui — D01, cours complet 4 parties et révision publiés ; QC technique, écoute non confirmée"
 B150,G,13,Construire la charte,D06,"p. 166–167 · Charte, négociation et mandat progressif",Field-D06-1,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
 B151,G,13,Gabarit commun,D06,"p. 167 et 176–177 · Charte, gabarit commun et annexes",Field-D06-1,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
 B152,G,13,Contenu indispensable,D06,"p. 167–170 · Charte, clients, moyens, engagement de temps et gain attendu",LSS-006,reviewed,non,D06,exercice + étude de référence,D06-main,D06-revision,non — à produire
