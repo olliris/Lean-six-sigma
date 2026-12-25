@@ -1,6 +1,6 @@
 # Journal de production audio théorique
 
-La voix du professeur francophone est conservée à l’identique depuis F01. Les enregistrements sont générés avec le même profil vocal sauvegardé dans Sound, sans musique. Le profil de continuation reste privé. La [configuration vocale historique](AUDIO_VOICE_CONFIG.json) et le [registre de reprise](AUDIO_PRODUCTION.md) documentent la continuité. Les lecteurs, chapitres et scripts sont synchronisés avec les unités existantes.
+Un même profil vocal Sound a été documenté, sans musique ; cela ne prouve pas une voix acoustiquement identique. Le 25 décembre 2026, Olivier signale plusieurs voix, masculines et féminines. La continuité vocale n’est donc pas validée et la production est suspendue ; voir le registre de reprise. Le profil de continuation reste privé. La [configuration vocale historique](AUDIO_VOICE_CONFIG.json) et le [registre de reprise](AUDIO_PRODUCTION.md) documentent la continuité. Les lecteurs, chapitres et scripts sont synchronisés avec les unités existantes.
 
 ## D01 — Lean, Six Sigma et choix de méthode
 
@@ -49,4 +49,4 @@ Cours principal : **26 min 43 s**, trois parties, introduction et révision acti
 
 Total : 30 min 49 s. [Script complet horodaté](audio/scripts/D04.md). Le cours écrit et ses questions sont inchangés. Les 22 objectifs exclusifs B092–B104 et B108–B116 sont associés au cours principal et à la révision. Références : CSSC Green Belt, ch. 8, p. 97–113 ; MIT 16.660J (2012), Lean Thinking II, diapo 13 ; NIST MEP Value Stream Mapping ; NPTEL Six Sigma, SIPOC.
 
-52 segments générés avec le profil Sound historique et la cadence cible ~116 mots/min, plus un remplacement unique du passage présentant 29 s de quasi-silence. Les fichiers sources et continuations restent privés. Contrôle numérique et pédagogique du script, durée, niveau, absence de clipping et décodage vérifiés. Écoute mot à mot et version interne du modèle non vérifiables ; aucune nouvelle voix créée. Prochain module : D05.
+52 segments générés avec le profil Sound historique et la cadence cible ~116 mots/min, plus un remplacement unique du passage présentant 29 s de quasi-silence. Les fichiers sources et continuations restent privés. Contrôle numérique et pédagogique du script, durée, niveau, absence de clipping et décodage vérifiés. Écoute mot à mot et version interne du modèle non vérifiables ; aucune nouvelle voix créée. D05 ne peut être repris qu’après résolution de la non-conformité vocale.

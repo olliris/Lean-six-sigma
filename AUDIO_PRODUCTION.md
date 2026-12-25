@@ -10,7 +10,13 @@ Lot D02 : commit de publication 4520db7e5d1df6c9eee63a571ddf2cc88dc9742b, déplo
 - [Couverture des 25 micro-leçons mathématiques](MATHS_AUDIO_COVERAGE.csv) et [matrice CSSC/ASQ](MULTIMODAL_COVERAGE.csv) : couverture documentaire, pas preuve de maîtrise.
 - [Journal théorique](AUDIO_THEORY_LOG.md) ; [scripts D02](audio/scripts/D02.md) et [scripts D04](audio/scripts/D04.md).
 
-## État après le lot D04
+## BLOCAGE DE PRODUCTION — 25 décembre 2026
+
+**Non-conformité vocale signalée par l'apprenant : plusieurs voix (homme/femme), avec des changements de voix dans le parcours.** La localisation précise des passages reste à confirmer. Les 43 enregistrements restent disponibles afin de préserver le travail, mais aucun n'est considéré comme validé sur le critère de continuité vocale. La disponibilité du profil Sound et l'identité de son identifiant ne prouvent pas l'identité acoustique des rendus.
+
+**ARRÊT IMMÉDIAT** : ne pas lancer D05, ne pas générer de nouveaux épisodes, ne pas choisir une autre voix, ne pas écraser les MP3 ou supprimer de contenu. Conserver les manuscrits, sources et tests. La prochaine étape est l'audit d'écoute des 43 enregistrements, la sélection par Olivier d'un extrait de référence existant, puis la qualification d'une méthode de narration effectivement constante avec comparaison auditive sur plusieurs passages. La méthode et le rendu pilote doivent être acceptés avant la reprise. La mesure de hauteur (F0), le niveau, la durée et les empreintes de fichier sont seulement des outils de triage, pas une preuve d'identité du narrateur. Ne pas déclarer une voix constante sans contrôle auditif positif. Si aucune méthode ne permet de reproduire la voix de référence avec certitude, maintenir le blocage.
+
+## État après le lot D04 — disponibilité uniquement
 
 | Parcours | Audios | Durée | Statut |
 |---|---:|---:|---|
@@ -44,4 +50,4 @@ La copie du projet au point d'arrêt a été comparée aux 69 objets Git de la b
 
 ## Reprise suivante
 
-**D05 — VOC, VOB, VOE, CTQ et Kano.** Le socle F01–F06, D01, D02 et D04 sont à conserver ; ne pas créer de doublons. Respecter l’ordre de AUDIO_PLAN.csv. Construire le manuscrit D05 à partir du programme écrit et des références pertinentes ; utiliser les exemples de services et de maintenance. Utiliser exclusivement le profil Sound sauvegardé et décrit dans AUDIO_VOICE_CONFIG.json (aucune substitution) et la cadence pédagogique historique. La version interne du moteur n’est pas exposée ; la demande de poursuivre avec le profil exact a été confirmée après cette limite. Effectuer un contrôle auditif si possible, encoder, mettre à jour le catalogue, les lecteurs, les registres et tests. Ne compter un épisode comme publié que si le fichier et le lien du site fonctionnent. Conserver les audios intermédiaires et continuations en privé dans Sound, pas dans le dépôt accessible publiquement.
+**Première étape : résoudre la non-conformité vocale, pas D05.** D05 (VOC, VOB, VOE, CTQ et Kano) reste le prochain module théorique après levée explicite du blocage et correction des fichiers non conformes. Ne jamais substituer une voix. Les audios intermédiaires et continuations restent privés.

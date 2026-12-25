@@ -1,5 +1,5 @@
 {
-  "status": "profil historique retrouvé et confirmé disponible dans Sound le 2026-12-25",
+  "status": "NON-CONFORMITÉ VOCALE signalée le 2026-12-25 : production bloquée ; profil historique accessible mais identité acoustique NON validée",
   "engine": "OpenAI Sound",
   "speech_method": "extend_audio avec voice_id sauvegardé, un seul narrateur",
   "voice_id": "voice_6b2cb0999bb8819198f888f0bffd6a38",
@@ -15,7 +15,7 @@
   "model_version": "non exposée par Sound ; ne pas inventer ni prétendre verrouiller une version interne",
   "seed_or_sampling": "paramètres numériques historiques non documentés ; récupérer si disponibles avant toute modification",
   "reference_access": "profil privé du même espace Sound ; cet identifiant ne confère pas d'accès",
-  "continuity_rule": "Vérifier que le voice_id est toujours disponible et conserver ce profil. Ne jamais substituer une voix. En cas d’indisponibilité ou de changement de modèle connu, arrêter la génération et documenter le blocage. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches.",
+  "continuity_rule": "ARRÊT : ne pas générer, ne pas substituer de voix ni écraser les MP3. Choisir avec Olivier un extrait de référence existant, auditer les 43 enregistrements, qualifier un rendu acoustiquement stable et le faire accepter après écoute comparative. Identifier et corriger seulement les fichiers non conformes ; conserver les scripts et les fichiers existants avant correction. Un voice_id identique ne garantit pas la voix réelle. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches.",
   "latest_production": {
     "module": "D04",
     "date": "2026-12-25",
@@ -26,5 +26,14 @@
     "targeted_replacement_for_detected_quasi_silence": 1,
     "internal_model_version": "non exposée",
     "audio_ear_check": "non confirmé ; contrôle signal, durées et décodage effectué"
+  },
+  "auditory_validation": {
+    "status": "blocked",
+    "signalement": "plusieurs voix homme/femme rapportées par l’apprenant",
+    "reference_excerpt": "à confirmer par Olivier (épisode et horodatage)",
+    "scope": "43 enregistrements à auditer",
+    "synthesis_engine_version": "non exposée",
+    "next_step": "validation auditive comparative d’une méthode constante avant production",
+    "no_new_voice_without_approval": true
   }
 }
