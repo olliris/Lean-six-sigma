@@ -79,3 +79,8 @@ Pour chaque unité : cours écrit intact, prérequis vérifiés, introduction + 
 ## Parcours audio théorique — D02
 - Introduction, trois parties principales (24 min 40 s) et révision, dans l’ordre du parcours. Les 15 entrées B048–B062 exclusivement associées à D02 sont marquées audio publié. D01 conservé ; aucun contenu écrit ou QCM modifié.
 - Même profil vocal francophone autorisé, scripts et chapitres de référence, contrôles techniques. Voir `AUDIO_THEORY_LOG.md`.
+
+
+## Parcours audio théorique — D04
+- Introduction, trois parties principales (26 min 43 s) et révision, dans l’ordre du parcours. 22 objectifs exclusifs B092–B104 et B108–B116 sont associés à la production audio. Les 62 leçons, 514 QCM et 68 unités sont inchangés.
+- Même profil Sound, 52 segments et une correction ciblée d’un quasi-silence détecté. Contrôles de durée, niveau, décodage et calculs ; écoute mot à mot non confirmée. Voir [script](audio/scripts/D04.md) et [journal](AUDIO_THEORY_LOG.md).

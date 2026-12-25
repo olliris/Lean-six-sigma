@@ -1,6 +1,6 @@
 # D04 — Processus, SIPOC, cartographie et VSM
 
-**Statut : manuscrit préparatoire, aucun audio.** Ne pas afficher dans le catalogue comme épisode publié. Ce texte constitue un support à valider avant synthèse. Ne pas modifier le cours écrit, ses exemples ni les QCM.
+**Archive du manuscrit avant synthèse.** La version de référence des cinq enregistrements, avec horodatages et liens, est [D04.md](D04.md). Ne pas produire de doublon à partir de cette archive.
 
 ## Objectifs à maîtriser
 

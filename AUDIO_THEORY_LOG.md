@@ -36,3 +36,17 @@ Contrôle technique des MP3 et de leur intégration, exactitude du script contr�
 Le commit 4520db7e5d1df6c9eee63a571ddf2cc88dc9742b a publié les cinq MP3 précédemment générés ; déploiement Pages réussi. Catalogue et cinq MP3 publics identiques aux fichiers locaux. Lecteur D02-intro démarré et progression d’écoute observée, puis lecture arrêtée. Aucune nouvelle voix utilisée. L’écoute intégrale de contrôle reste non confirmée.
 
 D04 : [manuscrit préparatoire](audio/scripts/D04-draft.md) sauvegardé, contrôles numériques exacts, aucune piste audio générée. Reprendre en utilisant exclusivement le profil Sound documenté dans AUDIO_VOICE_CONFIG.json. Ne pas créditer D04 comme publié avant ses fichiers réels et leur validation.
+
+## D04 — Processus, SIPOC, cartographie et VSM
+
+Cours principal : **26 min 43 s**, trois parties, introduction et révision actives distinctes.
+
+- [Introduction D04 — Du gaspillage au processus](audio/D04-intro.mp3) — 01 min 15 s ; 1 chapitres.
+- [D04 · Partie 1 — Comprendre et délimiter le processus](audio/D04-main.mp3) — 08 min 28 s ; 9 chapitres.
+- [D04 · Partie 2 — Construire un SIPOC et choisir la bonne carte](audio/D04-main-02.mp3) — 08 min 06 s ; 9 chapitres.
+- [D04 · Partie 3 — Mesurer et améliorer le flux](audio/D04-main-03.mp3) — 10 min 09 s ; 10 chapitres.
+- [Révision active D04 — Exercices et corrigés](audio/D04-revision.mp3) — 02 min 51 s ; 5 chapitres.
+
+Total : 30 min 49 s. [Script complet horodaté](audio/scripts/D04.md). Le cours écrit et ses questions sont inchangés. Les 22 objectifs exclusifs B092–B104 et B108–B116 sont associés au cours principal et à la révision. Références : CSSC Green Belt, ch. 8, p. 97–113 ; MIT 16.660J (2012), Lean Thinking II, diapo 13 ; NIST MEP Value Stream Mapping ; NPTEL Six Sigma, SIPOC.
+
+52 segments générés avec le profil Sound historique et la cadence cible ~116 mots/min, plus un remplacement unique du passage présentant 29 s de quasi-silence. Les fichiers sources et continuations restent privés. Contrôle numérique et pédagogique du script, durée, niveau, absence de clipping et décodage vérifiés. Écoute mot à mot et version interne du modèle non vérifiables ; aucune nouvelle voix créée. Prochain module : D05.

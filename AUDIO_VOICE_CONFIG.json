@@ -15,5 +15,16 @@
   "model_version": "non exposée par Sound ; ne pas inventer ni prétendre verrouiller une version interne",
   "seed_or_sampling": "paramètres numériques historiques non documentés ; récupérer si disponibles avant toute modification",
   "reference_access": "profil privé du même espace Sound ; cet identifiant ne confère pas d'accès",
-  "continuity_rule": "Vérifier que le voice_id est toujours disponible et conserver ce profil. Ne jamais substituer une voix. En cas d’indisponibilité ou de changement de modèle connu, arrêter la génération et documenter le blocage. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches."
+  "continuity_rule": "Vérifier que le voice_id est toujours disponible et conserver ce profil. Ne jamais substituer une voix. En cas d’indisponibilité ou de changement de modèle connu, arrêter la génération et documenter le blocage. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches.",
+  "latest_production": {
+    "module": "D04",
+    "date": "2026-12-25",
+    "same_profile_confirmed": true,
+    "new_voice_created": false,
+    "target_script_words_per_minute": 116,
+    "segments": 52,
+    "targeted_replacement_for_detected_quasi_silence": 1,
+    "internal_model_version": "non exposée",
+    "audio_ear_check": "non confirmé ; contrôle signal, durées et décodage effectué"
+  }
 }
