@@ -30,3 +30,9 @@ Cours principal : **24 min 40 s**, trois parties. Introduction et révision acti
 Le module écrit D02 et ses questions sont inchangés. Les 15 entrées de couverture B048–B062 associées exclusivement à D02 disposent maintenant du cours oral principal et de la révision. Références : CSSC Green v2, chapitre 5, p. 51–66 et ASQ CSSGB, section I.B (références du cours D02). Exemples fictifs ; contrôle de cohérence numérique de la troncature du calcul des p. 56–57, activités nécessaires et supprimables, flux tiré, Gemba, limites du juste-à-temps et théorie des contraintes.
 
 Contrôle technique des MP3 et de leur intégration, exactitude du script contrôlée ; contrôle auditif mot à mot non effectué. [Scripts D02](audio/scripts/D02.md). Le module suivant dans le parcours est D04 (voir AUDIO_PLAN.csv).
+
+## Reprise du 25 décembre 2026
+
+Le commit 4520db7e5d1df6c9eee63a571ddf2cc88dc9742b a publié les cinq MP3 précédemment générés ; déploiement Pages réussi. Catalogue et cinq MP3 publics identiques aux fichiers locaux. Lecteur D02-intro démarré et progression d’écoute observée, puis lecture arrêtée. Aucune nouvelle voix utilisée. L’écoute intégrale de contrôle reste non confirmée.
+
+D04 : [manuscrit préparatoire](audio/scripts/D04-draft.md) sauvegardé, contrôles numériques exacts, aucune piste audio générée. Reprendre en utilisant exclusivement le profil Sound documenté dans AUDIO_VOICE_CONFIG.json. Ne pas créditer D04 comme publié avant ses fichiers réels et leur validation.
