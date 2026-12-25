@@ -1,0 +1,19 @@
+{
+  "status": "profil historique retrouvé et confirmé disponible dans Sound le 2026-12-25",
+  "engine": "OpenAI Sound",
+  "speech_method": "extend_audio avec voice_id sauvegardé, un seul narrateur",
+  "voice_id": "voice_6b2cb0999bb8819198f888f0bffd6a38",
+  "locale": "fr-FR",
+  "profile": "Voix originale fictive de professeur particulier francophone (français de France neutre), homme adulte, chaleureux sans exagération, diction claire et naturelle comme une conversation pédagogique enregistrée de près. Timbre posé, légèrement grave mais lumineux, rythme calme, variations naturelles d’intonation, pauses pour laisser réfléchir, articulation précise du vocabulaire scientifique et des nombres. Sans musique, sans effet, sans imitation d’une personne réelle.",
+  "delivery": "voix seule, narration pédagogique posée, articulation précise des chiffres, continuité naturelle, pauses de réflexion, aucune musique ni effet",
+  "measured_script_words_per_minute": {
+    "F01_F06": "environ 102 à 119, pauses incluses",
+    "D01": "environ 116 à 117",
+    "D02": "environ 122 à 132 (variabilité documentée ; ne pas accélérer davantage)",
+    "future_target": "environ 112 à 118 avec pauses ; ne pas forcer une cadence si le texte devient peu intelligible"
+  },
+  "model_version": "non exposée par Sound ; ne pas inventer ni prétendre verrouiller une version interne",
+  "seed_or_sampling": "paramètres numériques historiques non documentés ; récupérer si disponibles avant toute modification",
+  "reference_access": "profil privé du même espace Sound ; cet identifiant ne confère pas d'accès",
+  "continuity_rule": "Vérifier que le voice_id est toujours disponible et conserver ce profil. Ne jamais substituer une voix. En cas d’indisponibilité ou de changement de modèle connu, arrêter la génération et documenter le blocage. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches."
+}

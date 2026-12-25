@@ -74,3 +74,8 @@ Pour chaque unité : cours écrit intact, prérequis vérifiés, introduction + 
 ## Démarrage du parcours audio théorique — D01
 - Introduction, quatre parties principales (33 min 35 s) et révision, dans l’ordre du parcours. Les 36 entrées du registre exclusivement associées à D01 sont marquées audio publié. Le compteur « Cours théoriques complets » exige l’ensemble des parties. Aucun contenu écrit ou QCM modifié.
 - Même profil vocal francophone autorisé, scripts et chapitres de référence, contrôles techniques. Voir `AUDIO_THEORY_LOG.md`.
+
+
+## Parcours audio théorique — D02
+- Introduction, trois parties principales (24 min 40 s) et révision, dans l’ordre du parcours. Les 15 entrées B048–B062 exclusivement associées à D02 sont marquées audio publié. D01 conservé ; aucun contenu écrit ou QCM modifié.
+- Même profil vocal francophone autorisé, scripts et chapitres de référence, contrôles techniques. Voir `AUDIO_THEORY_LOG.md`.

@@ -41,7 +41,8 @@ for e in d01:
  subprocess.run(['ffmpeg','-v','error','-i',str(p),'-f','null','-'],check=True)
 with (root/'MULTIMODAL_COVERAGE.csv').open() as f: coverage=list(csv.DictReader(f))
 assert len([r for r in coverage if r['candidate_lessons']=='D01' and r['audio_published'].startswith('oui')])==36
-assert all(not r['audio_published'].startswith('oui') for r in coverage if r['candidate_lessons']!='D01')
+published_ids={e['id'] for e in episodes}
+assert all(r['audio_main_target'] in published_ids and r['audio_revision_target'] in published_ids for r in coverage if r['audio_published'].startswith('oui'))
 course=json.loads((root/'course.json').read_text());assert len(course['lessons'])==62 and len(course['questions'])==514
 print(f'PASS {len(checks)} D01 numerical checks, 6 MP3 decoded and duration checked, 36 mapped D01 objectives, 62 lessons/514 questions remain.')
 print('Technical validation; no word-by-word listening or learner mastery test.')

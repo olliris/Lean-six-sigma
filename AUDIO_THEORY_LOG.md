@@ -1,6 +1,6 @@
 # Journal de production audio théorique
 
-La voix du professeur francophone est conservée à l’identique depuis F01. Les enregistrements sont générés avec le même profil vocal sauvegardé dans Sound, sans musique. Le profil de continuation reste privé. Les lecteurs, chapitres et scripts sont synchronisés avec les unités existantes.
+La voix du professeur francophone est conservée à l’identique depuis F01. Les enregistrements sont générés avec le même profil vocal sauvegardé dans Sound, sans musique. Le profil de continuation reste privé. La [configuration vocale historique](AUDIO_VOICE_CONFIG.json) et le [registre de reprise](AUDIO_PRODUCTION.md) documentent la continuité. Les lecteurs, chapitres et scripts sont synchronisés avec les unités existantes.
 
 ## D01 — Lean, Six Sigma et choix de méthode
 
@@ -16,3 +16,17 @@ Cours principal : **33 min 35 s**, quatre parties. Introduction et révision act
 Le module écrit D01 et ses questions sont inchangés. Les 36 entrées de couverture associées exclusivement à D01, dont les chapitres 1, 3, 7 et 12, disposent maintenant du cours oral principal et de la révision. Ces entrées sont un registre pédagogique interne, pas une certification. Références : CSSC Green v2.0, chap. 1, 3, 7, 12 ; ASQ CSSGB Body of Knowledge, sections I.A et I.C.1 (voir les références du cours D01). Les exemples pédagogiques sont fictifs.
 
 Les MP3 sont décodables et leurs durées, niveaux et pauses ont été contrôlés ; les scripts ne sont pas des transcriptions vérifiées à l’oreille. Le contrôle auditif exact reste à effectuer. Le lecteur ne confond pas écoute et maîtrise. Le module suivant dans le parcours est D02.
+
+## D02 — Valeur, gaspillage, Gemba et flux
+
+Cours principal : **24 min 40 s**, trois parties. Introduction et révision actives distinctes.
+
+- [Introduction D02 — Reconnaître la valeur et les pertes](audio/D02-intro.mp3) — 1 min 06 s ; 2 chapitres.
+- [D02 · Partie 1 — Valeur et familles de gaspillage](audio/D02-main.mp3) — 8 min 22 s ; 13 chapitres.
+- [D02 · Partie 2 — Mesurer les pertes et observer le Gemba](audio/D02-main-02.mp3) — 8 min 25 s ; 13 chapitres.
+- [D02 · Partie 3 — Flux, juste-à-temps et théorie des contraintes](audio/D02-main-03.mp3) — 7 min 53 s ; 12 chapitres.
+- [Révision active D02 — Classer, mesurer et améliorer les pertes](audio/D02-revision.mp3) — 4 min 37 s ; 8 chapitres.
+
+Le module écrit D02 et ses questions sont inchangés. Les 15 entrées de couverture B048–B062 associées exclusivement à D02 disposent maintenant du cours oral principal et de la révision. Références : CSSC Green v2, chapitre 5, p. 51–66 et ASQ CSSGB, section I.B (références du cours D02). Exemples fictifs ; contrôle de cohérence numérique de la troncature du calcul des p. 56–57, activités nécessaires et supprimables, flux tiré, Gemba, limites du juste-à-temps et théorie des contraintes.
+
+Contrôle technique des MP3 et de leur intégration, exactitude du script contrôlée ; contrôle auditif mot à mot non effectué. [Scripts D02](audio/scripts/D02.md). Le module suivant dans le parcours est D04 (voir AUDIO_PLAN.csv).
