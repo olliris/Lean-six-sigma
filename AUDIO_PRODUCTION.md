@@ -12,6 +12,8 @@ Lot D02 : commit de publication 4520db7e5d1df6c9eee63a571ddf2cc88dc9742b, déplo
 
 ## BLOCAGE DE PRODUCTION — 25 décembre 2026
 
+[Triage vocal et transitions à écouter](AUDIO_VOICE_AUDIT.md) ; [mesures de hauteur approximatives](AUDIO_VOICE_TRIAGE.csv).
+
 **Non-conformité vocale signalée par l'apprenant : plusieurs voix (homme/femme), avec des changements de voix dans le parcours.** La localisation précise des passages reste à confirmer. Les 43 enregistrements restent disponibles afin de préserver le travail, mais aucun n'est considéré comme validé sur le critère de continuité vocale. La disponibilité du profil Sound et l'identité de son identifiant ne prouvent pas l'identité acoustique des rendus.
 
 **ARRÊT IMMÉDIAT** : ne pas lancer D05, ne pas générer de nouveaux épisodes, ne pas choisir une autre voix, ne pas écraser les MP3 ou supprimer de contenu. Conserver les manuscrits, sources et tests. La prochaine étape est l'audit d'écoute des 43 enregistrements, la sélection par Olivier d'un extrait de référence existant, puis la qualification d'une méthode de narration effectivement constante avec comparaison auditive sur plusieurs passages. La méthode et le rendu pilote doivent être acceptés avant la reprise. La mesure de hauteur (F0), le niveau, la durée et les empreintes de fichier sont seulement des outils de triage, pas une preuve d'identité du narrateur. Ne pas déclarer une voix constante sans contrôle auditif positif. Si aucune méthode ne permet de reproduire la voix de référence avec certitude, maintenir le blocage.

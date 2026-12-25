@@ -1,0 +1,32 @@
+# Audit de continuité vocale — 25 décembre 2026
+
+**Statut : BLOQUÉ.** Olivier rapporte la présence de plusieurs voix (homme/femme) dans la formation. Cela invalide la précédente hypothèse de continuité acoustique. Le profil de narration historique reste accessible, mais le rendu ne peut pas être accepté sur ce seul critère. Aucun nouvel audio n'a été généré à la suite du signalement.
+
+## Triage du signal (pas d'identification de locuteur)
+
+Les 43 MP3 publiés et les 52 segments source D04 ont fait l'objet d'une estimation de fréquence fondamentale (F0). Le tableau [AUDIO_VOICE_TRIAGE.csv](AUDIO_VOICE_TRIAGE.csv) contient les résultats : médiane des trames voisées, p10/p90 et extrêmes des médianes de fenêtres de cinq secondes. Les segments source D04 sont repérés par leur position approximative dans le MP3 assemblé. Les fichiers sources eux-mêmes restent privés.
+
+Méthode : décodage FFmpeg mono à 8 kHz, filtrage passe-bande 70–3300 Hz, autocorrélation normalisée sur trames de 50 ms avec pas de 20 ms, recherche de pics de corrélation (lags 20–114 échantillons), seuil 0,65 et exclusion des trames à faible niveau. Une fenêtre de 5 s est retenue si au moins 35 trames sont voisées. Estimateur non validé pour la diarisation : bruit, prosodie, harmoniques et erreurs d'octave peuvent influencer les résultats. Ces mesures ne déterminent ni le nombre de locuteurs, ni leur identité, ni leur genre.
+
+Exemples de transitions à écouter en priorité :
+
+| Fichier public | Vers | F0 médiane du segment précédent → suivant |
+|---|---:|---:|
+| D04-main.mp3 | 0:51 | 138 → 229 Hz |
+| D04-main.mp3 | 5:14 | 121 → 216 Hz |
+| D04-main-03.mp3 | 0:37 | 216 → 129 Hz |
+| D04-main-03.mp3 | 2:34 | 151 → 250 Hz |
+| D04-main-03.mp3 | 3:44 | 242 → 143 Hz |
+
+Les écarts sont compatibles avec un changement de voix mais non suffisants pour le confirmer isolément. **Le constat d'écoute de l'apprenant reste l'élément déterminant.** La cause précise dans le moteur reste inconnue.
+
+## Critères de reprise
+
+1. Choisir et noter un extrait de référence existant, titre et horodatage, confirmé par Olivier.
+2. Auditer l'écoute des 43 fichiers et documenter les passages non conformes, sans déduire le genre de la seule F0.
+3. Vérifier la faisabilité d'une génération acoustiquement constante avec le même narrateur. En l'absence de garantie, ne pas générer les cours suivants.
+4. Si nécessaire, soumettre une méthode alternative et un extrait pilote à Olivier avant toute substitution ; ne pas engager de frais sans autorisation.
+5. Conserver les fichiers originaux, corriger uniquement les enregistrements non conformes, contrôler l'intégralité du rendu corrigé, et mettre à jour le lecteur et le registre après validation.
+6. Reprendre D05 après résolution du défaut, pas avant.
+
+Tous les scripts et le cours écrit sont conservés. Les 43 MP3 disponibles sont marqués **continuité vocale non validée**. Aucun compte d'épisodes publiés ne constitue une validation de qualité vocale.

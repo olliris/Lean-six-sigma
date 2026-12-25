@@ -1,0 +1,96 @@
+fichier_public,scope,debut_s,fin_s,trames_voisees,mediane_hz,p10_hz,p90_hz,mediane_5s_min_hz,mediane_5s_max_hz
+D01-intro.mp3,fichier entier,,,2112,163.3,101.3,275.9,127.0,266.7
+D01-main-02.mp3,fichier entier,,,12361,148.1,103.9,222.2,103.9,285.7
+D01-main-03.mp3,fichier entier,,,13754,170.2,102.6,258.1,102.6,242.4
+D01-main-04.mp3,fichier entier,,,9301,181.8,109.6,266.7,108.1,258.1
+D01-main.mp3,fichier entier,,,11612,173.9,105.3,266.7,95.2,266.7
+D01-revision.mp3,fichier entier,,,6439,200.0,117.3,307.7,114.3,266.7
+D02-intro.mp3,fichier entier,,,1577,186.0,100.0,275.9,121.2,266.7
+D02-main-02.mp3,fichier entier,,,12752,186.0,114.3,296.3,115.9,296.3
+D02-main-03.mp3,fichier entier,,,11748,181.8,112.7,275.9,112.7,275.9
+D02-main.mp3,fichier entier,,,12230,177.8,109.6,266.7,111.1,266.7
+D02-revision.mp3,fichier entier,,,6477,173.9,108.1,266.7,119.4,266.7
+D04-intro.mp3,fichier entier,,,1656,133.3,93.0,195.1,103.9,177.8
+D04-main-02.mp3,fichier entier,,,10618,140.4,98.8,222.2,99.4,266.7
+D04-main-03.mp3,fichier entier,,,14181,166.7,105.3,266.7,106.7,291.0
+D04-main.mp3,fichier entier,,,11737,156.9,103.9,258.1,110.4,333.3
+D04-revision.mp3,fichier entier,,,3642,200.0,117.6,296.3,112.7,262.4
+F01-capsule.mp3,fichier entier,,,8120,186.0,112.7,285.7,101.3,285.7
+F01-fractions.mp3,fichier entier,,,7274,173.9,101.3,275.9,88.9,296.3
+F01-introduction.mp3,fichier entier,,,2499,156.9,101.3,250.0,121.2,250.0
+F01-operations.mp3,fichier entier,,,4795,222.2,145.5,320.0,133.3,285.7
+F01-proportion.mp3,fichier entier,,,6273,216.2,140.4,320.0,136.8,302.0
+F01-revision.mp3,fichier entier,,,3349,190.5,112.7,285.7,117.6,266.7
+F01-signs.mp3,fichier entier,,,8152,153.8,100.0,242.4,105.3,266.7
+F02-capsule.mp3,fichier entier,,,8712,177.8,109.6,275.9,106.7,250.0
+F02-introduction.mp3,fichier entier,,,2128,145.5,100.0,222.2,119.4,235.3
+F02-revision.mp3,fichier entier,,,3550,181.8,112.7,296.3,135.6,266.7
+F02-variations.mp3,fichier entier,,,9210,216.2,148.1,320.0,101.3,275.9
+F03-capsule.mp3,fichier entier,,,7792,160.0,101.3,250.0,105.3,258.1
+F03-revision.mp3,fichier entier,,,3363,156.9,101.3,285.7,102.6,347.8
+F03-tableaux-graphiques.mp3,fichier entier,,,7496,200.0,123.1,307.7,121.2,285.7
+F04-capsule.mp3,fichier entier,,,7153,156.9,100.0,250.0,105.3,250.0
+F04-position-dispersion.mp3,fichier entier,,,8288,200.0,125.0,296.3,111.1,275.9
+F04-revision.mp3,fichier entier,,,3499,145.5,106.7,228.6,111.1,228.6
+F05-capsule.mp3,fichier entier,,,10329,153.8,102.6,242.4,109.6,250.0
+F05-puissances-equations.mp3,fichier entier,,,7345,173.9,108.1,266.7,106.7,285.7
+F05-revision.mp3,fichier entier,,,3322,145.5,101.3,222.2,114.3,250.0
+F05-variance-ecart-type.mp3,fichier entier,,,8743,137.9,97.6,222.2,97.6,266.7
+F06-capsule.mp3,fichier entier,,,9644,177.8,106.7,266.7,114.3,266.7
+F06-distributions-echantillons.mp3,fichier entier,,,9570,148.1,100.0,228.6,105.3,242.4
+F06-intervalles-confiance.mp3,fichier entier,,,8353,137.9,96.4,216.2,103.9,210.5
+F06-probabilites.mp3,fichier entier,,,8360,160.0,102.6,242.4,106.7,275.9
+F06-revision.mp3,fichier entier,,,4492,170.2,106.7,250.0,112.7,250.0
+F06-tests-hypotheses.mp3,fichier entier,,,9743,150.9,102.6,235.3,109.6,258.1
+D04-intro.mp3,segment source D04,0.0,36.7,738,135.6,98.8,210.5,111.1,177.8
+D04-intro.mp3,segment source D04,36.7,74.5,925,129.0,89.9,186.0,93.6,140.4
+D04-main.mp3,segment source D04,0.0,50.7,1186,137.9,102.6,200.0,123.1,163.3
+D04-main.mp3,segment source D04,50.7,97.3,1257,228.6,111.1,307.7,112.7,262.4
+D04-main.mp3,segment source D04,97.3,137.6,958,160.0,115.9,210.5,145.5,173.9
+D04-main.mp3,segment source D04,137.6,158.8,582,148.1,102.6,249.2,125.0,228.6
+D04-main.mp3,segment source D04,158.8,196.0,717,148.1,106.7,200.0,129.0,160.0
+D04-main.mp3,segment source D04,196.0,213.1,442,133.3,102.6,215.6,115.1,139.1
+D04-main.mp3,segment source D04,213.1,265.9,1057,150.9,111.1,205.1,125.0,166.7
+D04-main.mp3,segment source D04,265.9,314.2,921,121.2,92.0,190.5,106.7,135.6
+D04-main.mp3,segment source D04,314.2,332.3,505,216.2,140.4,266.7,145.5,242.4
+D04-main.mp3,segment source D04,332.3,373.2,957,135.6,105.3,205.1,123.1,153.8
+D04-main.mp3,segment source D04,373.2,393.4,395,166.7,108.1,266.7,127.0,228.6
+D04-main.mp3,segment source D04,393.4,432.2,926,168.4,100.0,333.3,113.5,333.3
+D04-main.mp3,segment source D04,432.2,452.4,485,200.0,108.1,292.1,133.3,228.6
+D04-main.mp3,segment source D04,452.4,492.2,997,186.0,106.7,275.9,108.1,235.3
+D04-main.mp3,segment source D04,492.2,507.7,362,129.0,95.2,194.7,123.1,153.8
+D04-main-02.mp3,segment source D04,0.0,39.5,836,200.0,145.5,285.7,186.0,235.3
+D04-main-02.mp3,segment source D04,39.5,91.7,926,129.0,98.8,177.8,109.6,160.0
+D04-main-02.mp3,segment source D04,91.7,128.4,796,128.0,94.1,186.0,115.9,156.9
+D04-main-02.mp3,segment source D04,128.4,151.2,576,186.0,119.4,266.7,142.9,222.2
+D04-main-02.mp3,segment source D04,151.2,204.0,1172,137.9,98.8,200.0,115.1,166.7
+D04-main-02.mp3,segment source D04,204.0,244.9,979,121.2,93.0,173.9,109.6,136.8
+D04-main-02.mp3,segment source D04,244.9,264.6,497,186.0,108.1,266.7,133.3,228.6
+D04-main-02.mp3,segment source D04,264.6,311.7,1042,127.0,95.2,190.5,111.9,163.3
+D04-main-02.mp3,segment source D04,311.7,363.4,1037,153.8,100.0,216.2,137.9,188.3
+D04-main-02.mp3,segment source D04,363.4,404.8,901,131.1,93.0,205.1,100.0,173.9
+D04-main-02.mp3,segment source D04,404.8,423.4,479,131.1,96.4,186.0,115.9,137.9
+D04-main-02.mp3,segment source D04,423.4,465.8,888,131.1,98.8,200.0,109.6,160.0
+D04-main-02.mp3,segment source D04,465.8,485.5,506,186.0,106.7,285.7,137.9,258.1
+D04-main-03.mp3,segment source D04,0.0,36.7,1066,216.2,119.4,307.7,133.3,258.1
+D04-main-03.mp3,segment source D04,36.7,59.5,575,129.0,95.7,186.0,116.2,145.5
+D04-main-03.mp3,segment source D04,59.5,109.7,1038,135.6,98.8,205.1,115.9,148.1
+D04-main-03.mp3,segment source D04,109.7,153.7,915,150.9,98.8,210.5,131.1,170.2
+D04-main-03.mp3,segment source D04,153.7,171.8,506,250.0,186.0,320.0,205.1,258.1
+D04-main-03.mp3,segment source D04,171.8,223.8,1132,242.4,181.8,347.8,210.5,266.7
+D04-main-03.mp3,segment source D04,223.8,264.1,856,142.9,107.4,210.5,129.0,186.0
+D04-main-03.mp3,segment source D04,264.1,306.5,933,163.3,98.8,266.7,108.1,266.7
+D04-main-03.mp3,segment source D04,306.5,358.7,1273,133.3,101.3,216.2,123.1,150.9
+D04-main-03.mp3,segment source D04,358.7,397.0,943,186.0,114.3,275.9,129.0,242.4
+D04-main-03.mp3,segment source D04,397.0,423.4,633,133.3,105.3,200.0,129.0,149.5
+D04-main-03.mp3,segment source D04,423.4,457.8,655,160.0,108.1,232.6,132.2,195.1
+D04-main-03.mp3,segment source D04,457.8,488.8,880,181.8,115.9,266.7,121.2,235.3
+D04-main-03.mp3,segment source D04,488.8,529.7,949,166.7,98.8,242.4,109.6,235.3
+D04-main-03.mp3,segment source D04,529.7,551.9,469,142.9,102.6,217.4,121.2,161.6
+D04-main-03.mp3,segment source D04,551.9,587.6,847,135.6,108.1,186.0,119.4,153.8
+D04-main-03.mp3,segment source D04,587.6,609.3,535,195.1,135.6,266.7,156.9,210.5
+D04-revision.mp3,segment source D04,0.0,31.3,609,222.2,156.9,320.0,200.0,258.1
+D04-revision.mp3,segment source D04,31.3,68.0,807,160.0,104.7,242.4,122.1,228.6
+D04-revision.mp3,segment source D04,68.0,109.4,876,210.5,135.6,307.7,121.2,275.9
+D04-revision.mp3,segment source D04,109.4,131.6,501,205.1,148.1,258.1,170.2,216.2
+D04-revision.mp3,segment source D04,131.6,171.4,864,200.0,112.7,296.3,117.6,258.1
