@@ -58,5 +58,25 @@
     "generated_audio": false,
     "public_files_changed": false,
     "notes": "Sound a bloqué cet extrait. Cause non fournie. Ne pas réessayer ni changer de méthode pour contourner ce blocage."
+  },
+  "latest_comparative_audit": {
+    "date": "2026-12-26",
+    "reference_window_seconds": [
+      0,
+      12
+    ],
+    "reference_window_note": "choix opérationnel : ouverture choisie par Olivier, durée exacte non validée à l’oreille",
+    "files_analyzed": 43,
+    "files_with_priority": 42,
+    "windows_total": 2941,
+    "windows_measurable": 2895,
+    "windows_priority": 764,
+    "windows_review": 444,
+    "windows_no_flag": 1687,
+    "windows_unmeasurable": 46,
+    "verified_narrator_identity": 0,
+    "method": "F0 et enveloppe spectrale, triage heuristique non calibré pour la reconnaissance de locuteur",
+    "report": "AUDIO_VOICE_REFERENCE_REPORT.md",
+    "all_audio_unchanged": true
   }
 }

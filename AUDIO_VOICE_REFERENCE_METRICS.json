@@ -1,0 +1,84 @@
+{
+  "reference": "audio/F01-introduction.mp3",
+  "start_s": 0,
+  "end_s": 12,
+  "f0_median_hz": 140.35087719298247,
+  "f0_p10_hz": 101.26582278481013,
+  "f0_p90_hz": 242.42424242424244,
+  "voiced_frames": 145,
+  "ref_window_f0_min": 108.10810810810811,
+  "ref_window_f0_max": 153.84615384615384,
+  "spectral_distance_ref_max": 0.22672578692436218,
+  "spectral_threshold": 0.45,
+  "pitch_low_semitones": -8.018760217570497,
+  "pitch_high_semitones": 5.089403552283793,
+  "note": "Heuristic acoustic triage; unequal speakers, same speaker, gender and words cannot be inferred. First 12 s chosen as opening proxy, user validated the beginning but not exact 12 s. Overlapping ref windows not independent.",
+  "reference_windows": [
+    {
+      "start_s": 0,
+      "end_s": 5,
+      "f0_median_hz": 142.85714285714286,
+      "spectral_distance": 0.14091090857982635,
+      "voiced_frames": 67
+    },
+    {
+      "start_s": 1,
+      "end_s": 6,
+      "f0_median_hz": 131.14754098360655,
+      "spectral_distance": 0.17295552790164948,
+      "voiced_frames": 63
+    },
+    {
+      "start_s": 2,
+      "end_s": 7,
+      "f0_median_hz": 114.28571428571429,
+      "spectral_distance": 0.17040874063968658,
+      "voiced_frames": 58
+    },
+    {
+      "start_s": 3,
+      "end_s": 8,
+      "f0_median_hz": 108.10810810810811,
+      "spectral_distance": 0.22672578692436218,
+      "voiced_frames": 41
+    },
+    {
+      "start_s": 4,
+      "end_s": 9,
+      "f0_median_hz": 125.03052503052504,
+      "spectral_distance": 0.16363893449306488,
+      "voiced_frames": 42
+    },
+    {
+      "start_s": 5,
+      "end_s": 10,
+      "f0_median_hz": 134.5392877331826,
+      "spectral_distance": 0.14577926695346832,
+      "voiced_frames": 48
+    },
+    {
+      "start_s": 6,
+      "end_s": 11,
+      "f0_median_hz": 150.9433962264151,
+      "spectral_distance": 0.11917015165090561,
+      "voiced_frames": 53
+    },
+    {
+      "start_s": 7,
+      "end_s": 12,
+      "f0_median_hz": 153.84615384615384,
+      "spectral_distance": 0.13475483655929565,
+      "voiced_frames": 59
+    }
+  ],
+  "totals": {
+    "files": 43,
+    "total_windows": 2941,
+    "measurable": 2895,
+    "priority": 764,
+    "review": 444,
+    "no_flag": 1687,
+    "unmeasurable": 46,
+    "files_with_priority": 42
+  }
+}
