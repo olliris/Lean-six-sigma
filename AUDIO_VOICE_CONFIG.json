@@ -1,5 +1,5 @@
 {
-  "status": "NON-CONFORMITÉ VOCALE signalée le 2026-12-25 : production bloquée ; profil historique accessible mais identité acoustique NON validée",
+  "status": "BLOQUÉ — référence vocale historique choisie par Olivier le 2026-12-26 ; essai de continuation bloqué par Sound ; identité acoustique future non qualifiée",
   "engine": "OpenAI Sound",
   "speech_method": "extend_audio avec voice_id sauvegardé, un seul narrateur",
   "voice_id": "voice_6b2cb0999bb8819198f888f0bffd6a38",
@@ -15,7 +15,7 @@
   "model_version": "non exposée par Sound ; ne pas inventer ni prétendre verrouiller une version interne",
   "seed_or_sampling": "paramètres numériques historiques non documentés ; récupérer si disponibles avant toute modification",
   "reference_access": "profil privé du même espace Sound ; cet identifiant ne confère pas d'accès",
-  "continuity_rule": "ARRÊT : ne pas générer, ne pas substituer de voix ni écraser les MP3. Choisir avec Olivier un extrait de référence existant, auditer les 43 enregistrements, qualifier un rendu acoustiquement stable et le faire accepter après écoute comparative. Identifier et corriger seulement les fichiers non conformes ; conserver les scripts et les fichiers existants avant correction. Un voice_id identique ne garantit pas la voix réelle. Ne pas publier de fichiers de continuation privés ni d’identifiants de tâches.",
+  "continuity_rule": "ARRÊT : référence vocale authentifiée (F01-intro, début masculin) et essai de continuation bloqué. Ne pas relancer la génération, ne pas substituer de voix ni écraser les MP3. Reprise seulement avec une méthode autorisée reproduisant la référence et un contrôle auditif positif, puis correction des enregistrements non conformes. Ne jamais publier les fichiers de continuation privés ni les identifiants de tâches.",
   "latest_production": {
     "module": "D04",
     "date": "2026-12-25",
@@ -30,10 +30,33 @@
   "auditory_validation": {
     "status": "blocked",
     "signalement": "plusieurs voix homme/femme rapportées par l’apprenant",
-    "reference_excerpt": "à confirmer par Olivier (épisode et horodatage)",
+    "reference_excerpt": "F01-intro, ‘Comprendre les nombres et les pourcentages’, voix masculine au tout début. Le premier segment source correspond à 0–22 s ; Olivier a choisi le début, pas nécessairement la totalité de ces 22 s.",
     "scope": "43 enregistrements à auditer",
     "synthesis_engine_version": "non exposée",
-    "next_step": "validation auditive comparative d’une méthode constante avant production",
-    "no_new_voice_without_approval": true
+    "next_step": "Maintenir le blocage de production ; aucun nouvel essai de génération ni substitution en réponse au blocage de Sound. Préserver la référence et les scripts. Reprise seulement si une voie autorisée et vérifiable est disponible et que l'identité vocale est validée à l'écoute.",
+    "no_new_voice_without_approval": true,
+    "reference_confirmed_by_user": true
+  },
+  "reference_recording": {
+    "episode_id": "F01-intro",
+    "title": "Comprendre les nombres et les pourcentages",
+    "public_path": "audio/F01-introduction.mp3",
+    "reference_start_seconds": 0,
+    "source_segment_end_seconds": 22,
+    "selection": "voix masculine du début, choisie par Olivier le 2026-12-26",
+    "public_blob_sha": "f71c91ecf67cdd8158c01fce73308a2203e2a4bf",
+    "public_mp3_sha256": "2fc8d475b41a93df8b77b5dade7efc5983ce8cb213a56f0a192c211bc05f0cd1",
+    "original_wav_sha256": "a7d7c10e05f4c319e498daf2d0e0691e3887e038faf1af25b040f65a815be55e",
+    "source_created_at_utc": "2026-12-24T05:43:14.446093Z",
+    "source_verification": "correlation temporelle normalisée 0,99834 sur les 12 premières secondes, alignement 0,0 s ; fichier WAV de 22 s et continuation signée originaux retrouvés dans l’historique Sound. Ni le fichier de continuation ni son identifiant privé ne sont publiés.",
+    "source_identity_reproduction": "non qualifiée"
+  },
+  "latest_reference_test": {
+    "date": "2026-12-26",
+    "method": "continue le premier segment original signé (source_state), une narration de 24 s sur la proportion ; un seul essai",
+    "status": "blocked_by_sound",
+    "generated_audio": false,
+    "public_files_changed": false,
+    "notes": "Sound a bloqué cet extrait. Cause non fournie. Ne pas réessayer ni changer de méthode pour contourner ce blocage."
   }
 }

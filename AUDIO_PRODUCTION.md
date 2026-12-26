@@ -53,3 +53,7 @@ La copie du projet au point d'arrêt a été comparée aux 69 objets Git de la b
 ## Reprise suivante
 
 **Première étape : résoudre la non-conformité vocale, pas D05.** D05 (VOC, VOB, VOE, CTQ et Kano) reste le prochain module théorique après levée explicite du blocage et correction des fichiers non conformes. Ne jamais substituer une voix. Les audios intermédiaires et continuations restent privés.
+
+## Mise à jour du 26 décembre 2026 — référence vocale choisie
+
+**Voix masculine au début de F01-intro**, [Comprendre les nombres et les pourcentages](audio/F01-introduction.mp3), confirmée par Olivier. Segment source original de 22 s retrouvé, corrélation normalisée de 0,99834 sur les 12 premières secondes à 0,0 s ; configuration et empreintes documentées. Le fichier de continuation original est conservé en privé. **Le seul essai de continuation a été bloqué par Sound ; aucune piste n'a été obtenue.** Ne pas relancer ni contourner ce blocage. Ne pas remplacer les fichiers ni avancer vers D05. Voir [audit](AUDIO_VOICE_AUDIT.md) et [configuration](AUDIO_VOICE_CONFIG.json).

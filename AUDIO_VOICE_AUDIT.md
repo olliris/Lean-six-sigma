@@ -30,3 +30,9 @@ Les écarts sont compatibles avec un changement de voix mais non suffisants pour
 6. Reprendre D05 après résolution du défaut, pas avant.
 
 Tous les scripts et le cours écrit sont conservés. Les 43 MP3 disponibles sont marqués **continuité vocale non validée**. Aucun compte d'épisodes publiés ne constitue une validation de qualité vocale.
+
+## Référence confirmée le 26 décembre 2026
+
+Olivier choisit explicitement **la voix masculine du début du premier podcast**, F01-intro, [Comprendre les nombres et les pourcentages](audio/F01-introduction.mp3). Le premier segment original de 22 s a été retrouvé dans l'historique Sound avec son fichier de continuation signé. La corrélation normalisée sur les 12 premières secondes après décodage mono à 8 kHz atteint 0,99834 à 0,0 s : le WAV correspond bien au début du MP3. Le SHA-256 du WAV et celui du MP3, ainsi que l'horodatage de création, sont dans [AUDIO_VOICE_CONFIG.json](AUDIO_VOICE_CONFIG.json). La sélection concerne la voix masculine du début ; aucun jugement d'identité sur le reste de ces 22 s n'est déduit de cette mesure.
+
+Un seul essai court de continuation du segment exact, pour reprendre la deuxième explication de F01 (proportions), a été soumis à Sound : **Sound a bloqué cet extrait.** Aucun résultat audio n'a été produit. Cause non fournie. Aucun nouvel essai, aucune substitution et aucun changement des podcasts. L'identité vocale future n'est pas qualifiée et le blocage de production demeure.
