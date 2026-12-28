@@ -1,0 +1,19 @@
+{
+  "method": "Piper local neural text-to-speech (new narration candidate, not a reconstruction of Sound voice)",
+  "engine_package": "piper-tts",
+  "engine_version": "1.9.2",
+  "voice_id": "fr_FR-tom-medium",
+  "locale": "fr_FR",
+  "required_num_speakers": 1,
+  "model_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx",
+  "model_sha256": "bf65074ccdeeeeaa832e75edb1c0a513c01c9a972bdf085ff8a6e71ea234fd41",
+  "config_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx.json",
+  "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/tom/medium/MODEL_CARD",
+  "length_scale": 1.15,
+  "noise_scale": 0,
+  "noise_w_scale": 0,
+  "volume": 0.8,
+  "sentence_silence": 0.35,
+  "state": "candidate_to_audition",
+  "approval_required": true
+}

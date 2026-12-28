@@ -1,0 +1,33 @@
+name: Single-speaker narration pilot
+on:
+  push:
+    branches: [voice-pilot-piper-20261228]
+    paths:
+      - '.github/workflows/voice-pilot.yml'
+      - 'voice-pilot/**'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Piper
+        run: python -m pip install --disable-pip-version-check piper-tts==1.9.2
+      - name: Generate and verify pilot
+        run: python voice-pilot/generate_pilot.py
+      - name: Save pilot and technical evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-pilot-piper-tom
+          retention-days: 7
+          path: |
+            voice-pilot/result/pilot-piper-tom.mp3
+            voice-pilot/result/qualification.json
+            voice-pilot/result/pilot_script.txt
