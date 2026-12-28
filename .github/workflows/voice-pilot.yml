@@ -28,6 +28,6 @@ jobs:
           name: voice-pilot-piper-tom
           retention-days: 7
           path: |
-            voice-pilot/result/pilot-piper-tom.mp3
+            voice-pilot/result/pilot-piper-tom.wav
             voice-pilot/result/qualification.json
             voice-pilot/result/pilot_script.txt

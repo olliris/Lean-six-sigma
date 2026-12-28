@@ -52,12 +52,7 @@ test_text="Voici une phrase de contrôle pour vérifier la constance du moteur d
 temps=[]
 for i in [1,2]:
     q=out/f'check-{i}.wav';render(test_text,q);_,d,m=measure(q);temps.append((hashlib.sha256(d).hexdigest(),m))
-mp3=out/'pilot-piper-tom.mp3'
-subprocess.run(['ffmpeg','-v','error','-y','-i',str(w),'-ar','24000','-ac','1','-c:a','libmp3lame','-b:a','64k',str(mp3)],check=True)
-subprocess.run(['ffmpeg','-v','error','-i',str(mp3),'-f','null','-'],check=True)
-duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(mp3)],text=True))
-assert abs(duration-qm['duration_s'])<.2
-report={'candidate':CFG,'model_config_sha256':digest(config),'speaker_count':voice.config.num_speakers,'sample_rate':rate,'parts':results,'merged_wav':qm,'mp3_duration_s':duration,'mp3_sha256':digest(mp3),'repeat_identical_pcm':temps[0][0]==temps[1][0],'repeated_pcm_sha256':[x[0] for x in temps],'dependencies':subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True).splitlines(),'validation':'technical_only; user listening approval required'}
+report={'candidate':CFG,'model_config_sha256':digest(config),'speaker_count':voice.config.num_speakers,'sample_rate':rate,'parts':results,'merged_wav':qm,'repeat_identical_pcm':temps[0][0]==temps[1][0],'repeated_pcm_sha256':[x[0] for x in temps],'dependencies':subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True).splitlines(),'validation':'technical_only; user listening approval required'}
 (out/'qualification.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
 (out/'pilot_script.txt').write_text('\n\n'.join(x[0] for x in parts)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='dependencies'},ensure_ascii=False,indent=2))
