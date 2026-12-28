@@ -44,3 +44,7 @@ L'analyse de signal des 43 MP3 par fenêtres de cinq secondes, rapportée aux 12
 ## Qualification d'une nouvelle méthode — 28 décembre 2026
 
 Le changement de procédé est accepté par Olivier. Le candidat distinct [Piper fr_FR-tom-medium](AUDIO_VOICE_CONFIG.json) a été synthétisé et vérifié techniquement ; le nombre de locuteurs déclaré et contrôlé est un, les empreintes des fichiers sont figées et deux rendus de la même phrase possèdent un PCM identique. Le [pilote MP3](https://olliris.github.io/Lean-six-sigma/audio/pilots/piper-tom.mp3) attend une validation auditive de l'apprenant. Aucun clonage de l'ancienne voix ni essai Sound supplémentaire. Le diagnostic historique demeure valable ; ne valider ni remplacer les 43 fichiers historiques tant que le pilote n'est pas accepté.
+
+## Décision de l’apprenant — 28 décembre 2026 (après écoute)
+
+**Pilote Piper fr_FR-tom-medium rejeté : voix jugée robotique et inadaptée à une formation audio.** La stabilité numérique ne constitue pas une validation de la qualité d’écoute. Pilote conservé uniquement pour traçabilité. Ne pas régénérer les 43 podcasts avec Piper. Production suspendue en attente d’une autre solution de narration à voix masculine française fixe, naturelle et validée à l’écoute par Olivier ; aucun frais sans accord. Conserver les 43 MP3, les scripts et la référence historique. Ne pas relancer ni contourner l’essai Sound bloqué. D05 reste suspendu.
