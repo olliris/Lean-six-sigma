@@ -1,0 +1,77 @@
+{
+  "candidate": {
+    "method": "Piper local neural text-to-speech (new narration candidate, not a reconstruction of Sound voice)",
+    "engine_package": "piper-tts",
+    "engine_version": "1.9.2",
+    "voice_id": "fr_FR-tom-medium",
+    "locale": "fr_FR",
+    "required_num_speakers": 1,
+    "model_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx",
+    "model_sha256": "bf65074ccdeeeeaa832e75edb1c0a513c01c9a972bdf085ff8a6e71ea234fd41",
+    "config_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx.json",
+    "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/tom/medium/MODEL_CARD",
+    "length_scale": 1.15,
+    "noise_scale": 0,
+    "noise_w_scale": 0,
+    "volume": 0.8,
+    "sentence_silence": 0.35,
+    "state": "candidate_to_audition",
+    "approval_required": true
+  },
+  "model_config_sha256": "2f7f885ad5a0aad802e3cc24e4f57239febdcb142b4876de5d238094674361cc",
+  "speaker_count": 1,
+  "sample_rate": 44100,
+  "parts": [
+    {
+      "duration_s": 17.35,
+      "peak": 26213,
+      "rms": 2471.1,
+      "sha256": "b7a6503637f308285db8447bb1066a48acea618bb64dbb54a9bc71c9f60e7880"
+    },
+    {
+      "duration_s": 6.358,
+      "peak": 26213,
+      "rms": 2635.9,
+      "sha256": "00c048e09ca2ddf450ec28795bed0a6f323bb80ee90f580fdc765caf05d25cc8"
+    },
+    {
+      "duration_s": 20.401,
+      "peak": 26213,
+      "rms": 2533.9,
+      "sha256": "7c3adede9c5d432d2b3ad2aea67b6fa6cf3a08e7b81586551ad2b2bc517a805e"
+    }
+  ],
+  "merged_wav": {
+    "duration_s": 48.81,
+    "peak": 26213,
+    "rms": 2399.8,
+    "sha256": "4e3777773e64c4df622013d5558a132d34d4dda7b9698524a889bc659565594b"
+  },
+  "repeat_identical_pcm": true,
+  "repeated_pcm_sha256": [
+    "91564efb331c3130c977ea123488021bc4ba0b4a130313b08104ede8e4c3fd91",
+    "91564efb331c3130c977ea123488021bc4ba0b4a130313b08104ede8e4c3fd91"
+  ],
+  "dependencies": [
+    "flatbuffers==26.12.11",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "packaging==26.4",
+    "pathvalidate==3.3.1",
+    "piper-tts==1.9.2",
+    "protobuf==7.37.1"
+  ],
+  "validation": "technical_only; user listening approval required",
+  "mp3": {
+    "path": "audio/pilots/piper-tom.mp3",
+    "duration_s": 48.864,
+    "sha256": "9ebfd0b6068268178827e505435f08df55e51965b745c7d505c2e60890ea7ba5",
+    "bytes": 391148,
+    "encoding": "MP3 mono 24 kHz 64 kb/s",
+    "decoded_successfully": true
+  },
+  "pilot_source_branch": "voice-pilot-piper-20261228",
+  "pilot_source_commit": "a37b06bfeef54db66e6d73da33fa5dfc177354d7",
+  "policy": "Candidat différent, librement choisi après demande de changement du procédé ; ne reproduit pas l’ancienne voix Sound.",
+  "auditory_validation": "à faire par Olivier ; écoute directe indisponible pour l’assistant"
+}

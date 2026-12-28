@@ -1,5 +1,5 @@
 {
-  "status": "BLOQUÉ — référence vocale historique choisie par Olivier le 2026-12-26 ; essai de continuation bloqué par Sound ; identité acoustique future non qualifiée",
+  "status": "Migration de narration autorisée le 2026-12-28 — pilote Piper monolocuteur produit et contrôlé techniquement, écoute et approbation d’Olivier encore requises ; les 43 anciens MP3 ne sont pas modifiés.",
   "engine": "OpenAI Sound",
   "speech_method": "extend_audio avec voice_id sauvegardé, un seul narrateur",
   "voice_id": "voice_6b2cb0999bb8819198f888f0bffd6a38",
@@ -15,7 +15,7 @@
   "model_version": "non exposée par Sound ; ne pas inventer ni prétendre verrouiller une version interne",
   "seed_or_sampling": "paramètres numériques historiques non documentés ; récupérer si disponibles avant toute modification",
   "reference_access": "profil privé du même espace Sound ; cet identifiant ne confère pas d'accès",
-  "continuity_rule": "ARRÊT : référence vocale authentifiée (F01-intro, début masculin) et essai de continuation bloqué. Ne pas relancer la génération, ne pas substituer de voix ni écraser les MP3. Reprise seulement avec une méthode autorisée reproduisant la référence et un contrôle auditif positif, puis correction des enregistrements non conformes. Ne jamais publier les fichiers de continuation privés ni les identifiants de tâches.",
+  "continuity_rule": "La production des cours reste suspendue jusqu’à l’approbation du pilote distinct Piper. Préserver la référence originale Sound et tous les MP3 actuels. Après approbation, régénérer les 43 cours avec le seul modèle Piper fixé (mêmes empreintes, dépendances et réglages). Pas de clonage ou de relance de l’essai Sound bloqué. N’avancer vers D05 qu’après correction du parcours existant.",
   "latest_production": {
     "module": "D04",
     "date": "2026-12-25",
@@ -78,5 +78,52 @@
     "method": "F0 et enveloppe spectrale, triage heuristique non calibré pour la reconnaissance de locuteur",
     "report": "AUDIO_VOICE_REFERENCE_REPORT.md",
     "all_audio_unchanged": true
+  },
+  "replacement_candidate": {
+    "method": "Piper local neural text-to-speech (new narration candidate, not a reconstruction of Sound voice)",
+    "engine_package": "piper-tts",
+    "engine_version": "1.9.2",
+    "voice_id": "fr_FR-tom-medium",
+    "locale": "fr_FR",
+    "required_num_speakers": 1,
+    "model_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx",
+    "model_sha256": "bf65074ccdeeeeaa832e75edb1c0a513c01c9a972bdf085ff8a6e71ea234fd41",
+    "config_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx.json",
+    "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/tom/medium/MODEL_CARD",
+    "length_scale": 1.15,
+    "noise_scale": 0,
+    "noise_w_scale": 0,
+    "volume": 0.8,
+    "sentence_silence": 0.35,
+    "state": "candidate_to_audition",
+    "approval_required": true,
+    "model_config_sha256": "2f7f885ad5a0aad802e3cc24e4f57239febdcb142b4876de5d238094674361cc",
+    "speaker_count_verified": 1,
+    "dependencies_pinned_for_future": [
+      "flatbuffers==26.12.11",
+      "numpy==2.5.5",
+      "onnxruntime==1.32.0",
+      "packaging==26.4",
+      "pathvalidate==3.3.1",
+      "piper-tts==1.9.2",
+      "protobuf==7.37.1"
+    ],
+    "sample_rate_hz": 44100,
+    "pilot_mp3": {
+      "path": "audio/pilots/piper-tom.mp3",
+      "duration_s": 48.864,
+      "sha256": "9ebfd0b6068268178827e505435f08df55e51965b745c7d505c2e60890ea7ba5",
+      "bytes": 391148,
+      "encoding": "MP3 mono 24 kHz 64 kb/s",
+      "decoded_successfully": true
+    },
+    "repeat_identical_pcm": true,
+    "repeat_pcm_sha256": "91564efb331c3130c977ea123488021bc4ba0b4a130313b08104ede8e4c3fd91",
+    "source_commit": "a37b06bfeef54db66e6d73da33fa5dfc177354d7",
+    "qualification_report": "audio/pilots/piper-tom-qualification.json",
+    "auditory_status": "candidate_not_approved",
+    "reference_to_old_voice": "ancienne voix F01 conservée comme référence historique, non clonée",
+    "no_paid_api": true,
+    "strict_production_rule": "Le moteur, modèle ONNX, fichier de configuration, dépendances et paramètres de synthèse doivent être verrouillés. Vérifier les SHA-256 et num_speakers == 1 avant chaque lot. Refuser toute divergence et tout changement de voix ; valider débit et prononciations. Ne publier aucun cours avec ce candidat avant approbation auditive d’Olivier."
   }
 }

@@ -40,3 +40,7 @@ Un seul essai court de continuation du segment exact, pour reprendre la deuxièm
 ## Audit comparatif des 43 enregistrements — 26 décembre 2026
 
 L'analyse de signal des 43 MP3 par fenêtres de cinq secondes, rapportée aux 12 premières secondes de F01-intro, est achevée. 2 895 fenêtres mesurables : 764 prioritaires (26,4 %), 444 autres alertes (15,3 %), 1 687 sans alerte ; 46 non mesurables. 42 MP3 présentent au moins une priorité. D04-intro présente trois autres alertes. Voir [rapport et horodatages](AUDIO_VOICE_REFERENCE_REPORT.md), [synthèse par MP3](AUDIO_VOICE_REFERENCE_SUMMARY.csv) et [mesures par fenêtre](AUDIO_VOICE_REFERENCE_WINDOWS.csv). Ces résultats ne sont ni une identification des narrateurs, ni une validation d'écoute. Aucun fichier audio n'a été changé. Maintenir l'arrêt de production.
+
+## Qualification d'une nouvelle méthode — 28 décembre 2026
+
+Le changement de procédé est accepté par Olivier. Le candidat distinct [Piper fr_FR-tom-medium](AUDIO_VOICE_CONFIG.json) a été synthétisé et vérifié techniquement ; le nombre de locuteurs déclaré et contrôlé est un, les empreintes des fichiers sont figées et deux rendus de la même phrase possèdent un PCM identique. Le [pilote MP3](https://olliris.github.io/Lean-six-sigma/audio/pilots/piper-tom.mp3) attend une validation auditive de l'apprenant. Aucun clonage de l'ancienne voix ni essai Sound supplémentaire. Le diagnostic historique demeure valable ; ne valider ni remplacer les 43 fichiers historiques tant que le pilote n'est pas accepté.

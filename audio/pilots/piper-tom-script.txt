@@ -1,0 +1,5 @@
+Bienvenue dans ce test de narration. Nous allons apprendre à mesurer un processus, en utilisant un exemple de maintenance. Imagine un atelier qui reçoit vingt équipements à contrôler. Trois demandent une intervention supplémentaire.
+
+Quel est le pourcentage d'équipements qui demandent cette intervention ? Prends quelques secondes pour réfléchir.
+
+Divise trois par vingt. Tu obtiens zéro virgule quinze. Multiplie le résultat par cent. Cela représente quinze pour cent. Retenons une idée importante : le pourcentage permet de comparer des groupes de tailles différentes. Mais il faut toujours préciser ce que nous avons compté.
